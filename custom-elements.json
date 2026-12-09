@@ -4,135 +4,6 @@
   "modules": [
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-booking/ds-booking.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Bloc de réservation : onglets Vol / Voiture / Hôtel et formulaire de recherche.\nComposant Figma : `reservation` (149:5639).\n\nLa propriété Figma `reservation` devient l'attribut `reservation`, avec les mêmes valeurs.\nElle reste synchronisée avec le formulaire intérieur : choisir « Aller - retour » dans le\nformulaire passe `reservation` à `vol_a/r`, etc. Motif ARIA « tabs » : flèches gauche / droite,\nDébut / Fin.",
-          "name": "DsBooking",
-          "cssParts": [
-            {
-              "description": "Le bloc bleu.",
-              "name": "booking"
-            },
-            {
-              "description": "La rangée d'onglets.",
-              "name": "tabs"
-            },
-            {
-              "description": "Un onglet.",
-              "name": "tab"
-            },
-            {
-              "description": "La zone du formulaire.",
-              "name": "panel"
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "#count",
-              "privacy": "private",
-              "type": {
-                "text": "number"
-              },
-              "static": true,
-              "default": "0"
-            },
-            {
-              "kind": "method",
-              "name": "_choisir",
-              "parameters": [
-                {
-                  "name": "onglet"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "_onKey",
-              "parameters": [
-                {
-                  "name": "e"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: block; } [part=\"booking\"] { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--booking-gap); padding-inline: var(--booking-padding-inline); padding-block-end: var(--booking-padding-bottom); border-radius: var(--booking-radius); background: var(--booking-bg); } [part=\"tabs\"] { display: flex; gap: var(--booking-tabs-gap); padding-block: var(--booking-tabs-padding-block); } [part=\"tab\"] { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--booking-tab-gap); padding-block: var(--booking-tab-padding-block); padding-inline: var(--booking-tab-padding-inline); border-block-end: var(--booking-tab-underline-width) solid transparent; border-radius: var(--booking-tab-radius); color: var(--booking-tab-text); font-family: var(--booking-tab-font-family); font-size: var(--booking-tab-size); font-weight: var(--booking-tab-weight); line-height: var(--booking-tab-line-height); white-space: nowrap; cursor: pointer; } [part=\"tab\"][aria-selected=\"true\"] { color: var(--booking-tab-text-active); border-block-end-color: var(--booking-tab-underline); cursor: default; } [part=\"tab\"]:focus-visible { outline: medium solid var(--booking-tab-focus-ring); } .icon, .icon svg { display: block; } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsBooking.styles}</style> <section part=\"booking\"> <div part=\"tabs\" role=\"tablist\" aria-label=\"Type de réservation\"> ${ONGLETS.map( (o) => `<button part=\"tab\" role=\"tab\" type=\"button\" id=\"${uid}-${o.id}\" data-onglet=\"${o.id}\" aria-controls=\"${uid}-panel\"> <span class=\"icon\" aria-hidden=\"true\">${o.icone}</span>${o.libelle}</button>`, ).join('')} </div> <div part=\"panel\" role=\"tabpanel\" id=\"${uid}-panel\"><ds-search-form></ds-search-form></div> </section>`"
-            },
-            {
-              "kind": "field",
-              "name": "_tabs",
-              "type": {
-                "text": "array"
-              },
-              "default": "[...root.querySelectorAll('[role=\"tab\"]')]"
-            },
-            {
-              "kind": "field",
-              "name": "_panel"
-            },
-            {
-              "kind": "field",
-              "name": "_form"
-            }
-          ],
-          "events": [
-            {
-              "description": "Relayé depuis le formulaire. `detail: { réservation, valeurs }`.",
-              "name": "search"
-            }
-          ],
-          "attributes": [
-            {
-              "name": "reservation",
-              "type": {
-                "text": "\"vol_aller_simple\"|\"vol_a/r\"|\"voiture_01\"|\"voiture_02\"|\"hotel\""
-              },
-              "description": "Variante Figma."
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-booking",
-          "customElement": true,
-          "summary": "Onglets de réservation et formulaire de recherche."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsBooking",
-          "declaration": {
-            "name": "DsBooking",
-            "module": "src/components/ds-booking/ds-booking.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-booking",
-          "declaration": {
-            "name": "DsBooking",
-            "module": "src/components/ds-booking/ds-booking.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
       "path": "src/components/ds-button/ds-button.js",
       "declarations": [
         {
@@ -231,6 +102,232 @@
           "declaration": {
             "name": "DsButton",
             "module": "src/components/ds-button/ds-button.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-booking/ds-booking.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Bloc de réservation : onglets Vol / Voiture / Hôtel et formulaire de recherche.\nComposant Figma : `reservation` (149:5639).\n\nLa propriété Figma `reservation` devient l'attribut `reservation`, avec les mêmes valeurs.\nElle reste synchronisée avec le formulaire intérieur : choisir « Aller - retour » dans le\nformulaire passe `reservation` à `vol_a/r`, etc. Motif ARIA « tabs » : flèches gauche / droite,\nDébut / Fin.",
+          "name": "DsBooking",
+          "cssParts": [
+            {
+              "description": "Le bloc bleu.",
+              "name": "booking"
+            },
+            {
+              "description": "La rangée d'onglets.",
+              "name": "tabs"
+            },
+            {
+              "description": "Un onglet.",
+              "name": "tab"
+            },
+            {
+              "description": "La zone du formulaire.",
+              "name": "panel"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "#count",
+              "privacy": "private",
+              "type": {
+                "text": "number"
+              },
+              "static": true,
+              "default": "0"
+            },
+            {
+              "kind": "method",
+              "name": "_choisir",
+              "parameters": [
+                {
+                  "name": "onglet"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_onKey",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"booking\"] { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--booking-gap); padding-inline: var(--booking-padding-inline); padding-block-end: var(--booking-padding-bottom); border-radius: var(--booking-radius); background: var(--booking-bg); } [part=\"tabs\"] { display: flex; gap: var(--booking-tabs-gap); padding-block: var(--booking-tabs-padding-block); } [part=\"tab\"] { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--booking-tab-gap); padding-block: var(--booking-tab-padding-block); padding-inline: var(--booking-tab-padding-inline); border-radius: var(--booking-tab-radius); color: var(--booking-tab-text); font-family: var(--booking-tab-font-family); font-size: var(--booking-tab-size); font-weight: var(--booking-tab-weight); line-height: var(--booking-tab-line-height); white-space: nowrap; cursor: pointer; } [part=\"tab\"][aria-selected=\"true\"] { color: var(--booking-tab-text-active); /* Soulignement dessiné à l'intérieur de l'onglet : n'ajoute pas de hauteur (72px comme Figma) */ box-shadow: inset 0 calc(-1 * var(--booking-tab-underline-width)) 0 var(--booking-tab-underline); cursor: default; } [part=\"tab\"]:focus-visible { outline: medium solid var(--booking-tab-focus-ring); } .icon, .icon svg { display: block; } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsBooking.styles}</style> <section part=\"booking\"> <div part=\"tabs\" role=\"tablist\" aria-label=\"Type de réservation\"> ${ONGLETS.map( (o) => `<button part=\"tab\" role=\"tab\" type=\"button\" id=\"${uid}-${o.id}\" data-onglet=\"${o.id}\" aria-controls=\"${uid}-panel\"> <span class=\"icon\" aria-hidden=\"true\">${o.icone}</span>${o.libelle}</button>`, ).join('')} </div> <div part=\"panel\" role=\"tabpanel\" id=\"${uid}-panel\"><ds-search-form></ds-search-form></div> </section>`"
+            },
+            {
+              "kind": "field",
+              "name": "_tabs",
+              "type": {
+                "text": "array"
+              },
+              "default": "[...root.querySelectorAll('[role=\"tab\"]')]"
+            },
+            {
+              "kind": "field",
+              "name": "_panel"
+            },
+            {
+              "kind": "field",
+              "name": "_form"
+            }
+          ],
+          "events": [
+            {
+              "description": "Relayé depuis le formulaire. `detail: { réservation, valeurs }`.",
+              "name": "search"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "reservation",
+              "type": {
+                "text": "\"vol_aller_simple\"|\"vol_a/r\"|\"voiture_01\"|\"voiture_02\"|\"hotel\""
+              },
+              "description": "Variante Figma."
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-booking",
+          "customElement": true,
+          "summary": "Onglets de réservation et formulaire de recherche."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsBooking",
+          "declaration": {
+            "name": "DsBooking",
+            "module": "src/components/ds-booking/ds-booking.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-booking",
+          "declaration": {
+            "name": "DsBooking",
+            "module": "src/components/ds-booking/ds-booking.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-card/ds-card.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Carte de mise en avant (Carte Cadeau, Location Auto, Hôtels…). Composant Figma : `Card` (145:2585).\n\nLa propriété Figma « Property 1 » devient l'attribut `property-1` (les espaces sont\ninterdits dans un nom d'attribut). `Variant2` est l'apparence survolée : elle s'applique\naussi au survol réel et quand le focus clavier est dans la carte.\n\nLa carte prend la largeur et la hauteur de son conteneur.",
+          "name": "DsCard",
+          "cssParts": [
+            {
+              "description": "Le conteneur.",
+              "name": "card"
+            },
+            {
+              "description": "La zone image.",
+              "name": "media"
+            },
+            {
+              "description": "La zone de texte.",
+              "name": "content"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Image du haut (`<img>`), recadrée pour remplir la zone.",
+              "name": "image"
+            },
+            {
+              "description": "Titre (ex. `<h3>`), style Subtitle.",
+              "name": "title"
+            },
+            {
+              "description": "Accroche en gras.",
+              "name": "subtitle"
+            },
+            {
+              "description": "Texte de description.",
+              "name": ""
+            },
+            {
+              "description": "Lien souligné (ex. « À partir de 25€ »).",
+              "name": "link"
+            },
+            {
+              "description": "Bouton d'action (`<ds-button size=\"small\">`).",
+              "name": "action"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; block-size: 100%; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsCard.styles}</style> <article part=\"card\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div part=\"content\"> <div class=\"heading\"><slot name=\"title\"></slot><slot name=\"subtitle\"></slot></div> <div class=\"description\"><slot></slot></div> <div class=\"footer\"><slot name=\"link\"></slot><slot name=\"action\"></slot></div> </div> </article>`"
+            }
+          ],
+          "attributes": [
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma. `Variant2` = survolée.",
+              "name": "property-1"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-card",
+          "customElement": true,
+          "summary": "Carte : image, titre, accroche, texte, lien et bouton d'action."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsCard",
+          "declaration": {
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-card",
+          "declaration": {
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
           }
         }
       ]
@@ -367,50 +464,62 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-card/ds-card.js",
+      "path": "src/components/ds-footer/ds-footer.js",
       "declarations": [
         {
           "kind": "class",
-          "description": "Carte de mise en avant (Carte Cadeau, Location Auto, Hôtels…). Composant Figma : `Card` (145:2585).\n\nLa propriété Figma « Property 1 » devient l'attribut `property-1` (les espaces sont\ninterdits dans un nom d'attribut). `Variant2` est l'apparence survolée : elle s'applique\naussi au survol réel et quand le focus clavier est dans la carte.\n\nLa carte prend la largeur et la hauteur de son conteneur.",
-          "name": "DsCard",
+          "description": "Pied de page. Dans Figma, ce n'est pas un composant mais le cadre `footer` (88:1968)\nde la maquette ACCUEIL.\n\nDeux parties : le bandeau « application mobile » (bleu clair) et le pied sombre\n(colonnes de liens, logo et réseaux sociaux entre deux traits, mentions, copyright).\nLes deux logos sont intégrés, avec des couleurs reliées aux tokens.",
+          "name": "DsFooter",
           "cssParts": [
             {
-              "description": "Le conteneur.",
-              "name": "card"
+              "description": "Le bandeau application.",
+              "name": "app"
             },
             {
-              "description": "La zone image.",
-              "name": "media"
-            },
-            {
-              "description": "La zone de texte.",
-              "name": "content"
+              "description": "Le pied sombre.",
+              "name": "dark"
             }
           ],
           "slots": [
             {
-              "description": "Image du haut (`<img>`), recadrée pour remplir la zone.",
-              "name": "image"
+              "description": "Téléphone arrière (`<img>`), qui dépasse au-dessus du bandeau.",
+              "name": "app-visual"
             },
             {
-              "description": "Titre (ex. `<h3>`), style Subtitle.",
-              "name": "title"
+              "description": "Téléphone avant (`<img>`), décalé vers la droite et vers le bas.",
+              "name": "app-visual-front"
             },
             {
-              "description": "Accroche en gras.",
-              "name": "subtitle"
+              "description": "Titre du bandeau (ex. `<h2>`).",
+              "name": "app-title"
             },
             {
-              "description": "Texte de description.",
+              "description": "Texte du bandeau.",
+              "name": "app-text"
+            },
+            {
+              "description": "Lien « Plus d'informations » (`<a>`) ; le chevron est ajouté par le composant.",
+              "name": "app-link"
+            },
+            {
+              "description": "QR code (SVG ou image).",
+              "name": "app-qr"
+            },
+            {
+              "description": "Colonnes de liens (`<ds-footer-column>`).",
               "name": ""
             },
             {
-              "description": "Lien souligné (ex. « À partir de 25€ »).",
-              "name": "link"
+              "description": "Liens vers les réseaux sociaux (`<a>` contenant une icône SVG en `currentColor`).",
+              "name": "social"
             },
             {
-              "description": "Bouton d'action (`<ds-button size=\"small\">`).",
-              "name": "action"
+              "description": "Liens des mentions légales (`<a>`).",
+              "name": "legal"
+            },
+            {
+              "description": "Texte du copyright.",
+              "name": "copyright"
             }
           ],
           "members": [
@@ -418,46 +527,120 @@
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { display: block; block-size: 100%; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
+              "default": "` :host { display: block; font-family: var(--footer-font-family); font-size: var(--footer-size); line-height: var(--footer-line-height); font-weight: var(--footer-weight); } svg { display: block; } .logo-symbole { fill: var(--footer-logo-symbol); } .logo-texte { fill: var(--footer-logo-text); } a, ::slotted(a) { color: inherit; text-decoration: none; } ::slotted(a:hover) { text-decoration: underline; } ::slotted(a:focus-visible) { outline: medium solid var(--footer-focus-ring); } /* ----- Bandeau application ----- */ /* L'espace où dépassent les téléphones fait partie du pied de page (comme le cadre Figma) */ footer { display: block; padding-block-start: var(--footer-app-visual-overflow); } [part=\"app\"] { padding-block: var(--footer-app-padding-block); background: var(--footer-app-bg); color: var(--footer-app-text); } .app-inner { display: flex; justify-content: center; align-items: center; gap: var(--footer-app-gap); } /* Deux téléphones superposés qui dépassent au-dessus du bandeau, coupés à son bas (comme Figma) */ .visual { position: relative; align-self: stretch; flex: none; inline-size: var(--footer-app-visual-width); margin-block-start: calc(-1 * (var(--footer-app-visual-overflow) + var(--footer-app-padding-block))); margin-block-end: calc(-1 * var(--footer-app-padding-block)); overflow: hidden; } ::slotted([slot^=\"app-visual\"]) { position: absolute; inset-block-start: 0; inset-inline-start: 0; display: block; inline-size: var(--footer-app-phone-width); } ::slotted([slot=\"app-visual-front\"]) { inset-block-start: var(--footer-app-phone-offset-y); inset-inline-start: var(--footer-app-phone-offset-x); } .app-text { display: flex; flex-direction: column; gap: var(--footer-app-text-gap); inline-size: var(--footer-app-text-width); } .app-heading { display: flex; flex-direction: column; gap: var(--footer-app-title-gap); } ::slotted([slot=\"app-title\"]) { margin: 0; font-size: var(--footer-app-title-size); line-height: var(--footer-app-title-line-height); font-weight: var(--footer-app-title-weight); } ::slotted([slot=\"app-text\"]) { margin: 0; font-weight: var(--footer-weight-strong); text-transform: capitalize; } .app-link { display: inline-flex; align-items: center; gap: var(--footer-app-title-gap); } .qr { display: flex; } /* ----- Pied sombre ----- */ [part=\"dark\"] { display: flex; flex-direction: column; align-items: center; gap: var(--footer-dark-gap); padding-block-start: calc(2 * var(--footer-dark-padding-top)); background: var(--footer-dark-bg); color: var(--footer-dark-text); } .columns { display: grid; grid-template-columns: var(--footer-dark-column) var(--footer-dark-column) var(--footer-dark-column-wide); gap: calc(2 * var(--footer-dark-wide-gap)); padding: var(--footer-dark-padding); } .band { align-self: stretch; display: flex; justify-content: center; padding-block: var(--footer-dark-padding); border-block: var(--footer-dark-rule-width) solid var(--footer-dark-rule); } .band-inner { display: flex; justify-content: space-between; align-items: center; inline-size: 100%; max-inline-size: var(--_columns-width, none); } .social { display: flex; align-items: center; gap: var(--footer-dark-social-gap); padding-inline: var(--footer-dark-social-gap); color: var(--footer-dark-social); } ::slotted([slot=\"social\"]) { display: flex; color: inherit; } .legal { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--footer-dark-padding); padding: var(--footer-dark-padding); } ::slotted([slot=\"legal\"]) { white-space: nowrap; } .copyright { display: flex; align-items: center; gap: var(--footer-dark-padding); margin: 0; padding: var(--footer-dark-copyright-padding); color: var(--footer-dark-copyright); } `"
             },
             {
               "kind": "field",
               "name": "innerHTML",
-              "default": "`<style>${DsCard.styles}</style> <article part=\"card\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div part=\"content\"> <div class=\"heading\"><slot name=\"title\"></slot><slot name=\"subtitle\"></slot></div> <div class=\"description\"><slot></slot></div> <div class=\"footer\"><slot name=\"link\"></slot><slot name=\"action\"></slot></div> </div> </article>`"
-            }
-          ],
-          "attributes": [
-            {
-              "type": {
-                "text": "\"Default\"|\"Variant2\""
-              },
-              "description": "Variante Figma. `Variant2` = survolée.",
-              "name": "property-1"
+              "default": "`<style>${DsFooter.styles}</style> <footer> <section part=\"app\"> <div class=\"app-inner\"> <div class=\"visual\"><slot name=\"app-visual\"></slot><slot name=\"app-visual-front\"></slot></div> <div class=\"app-text\"> <div class=\"app-heading\"><slot name=\"app-title\"></slot><slot name=\"app-text\"></slot></div> <span class=\"app-link\"><slot name=\"app-link\"></slot><span class=\"chevrons\" aria-hidden=\"true\">${chevrons}</span></span> </div> <div class=\"qr\"><slot name=\"app-qr\"></slot></div> </div> </section> <div part=\"dark\"> <div class=\"columns\"><slot></slot></div> <div class=\"band\"> <div class=\"band-inner\"> <span class=\"logo\">${logoGrand}</span> <div class=\"social\"><slot name=\"social\"></slot></div> </div> </div> <nav class=\"legal\" aria-label=\"Informations légales\"><slot name=\"legal\"></slot></nav> <p class=\"copyright\"><span class=\"symbole\">${logoSymbole}</span><slot name=\"copyright\"></slot></p> </div> </footer>`"
             }
           ],
           "superclass": {
             "name": "HTMLElement"
           },
-          "tagName": "ds-card",
+          "tagName": "ds-footer",
           "customElement": true,
-          "summary": "Carte : image, titre, accroche, texte, lien et bouton d'action."
+          "summary": "Pied de page : bandeau application, liens, réseaux sociaux, mentions et copyright."
         }
       ],
       "exports": [
         {
           "kind": "js",
-          "name": "DsCard",
+          "name": "DsFooter",
           "declaration": {
-            "name": "DsCard",
-            "module": "src/components/ds-card/ds-card.js"
+            "name": "DsFooter",
+            "module": "src/components/ds-footer/ds-footer.js"
           }
         },
         {
           "kind": "custom-element-definition",
-          "name": "ds-card",
+          "name": "ds-footer",
           "declaration": {
-            "name": "DsCard",
-            "module": "src/components/ds-card/ds-card.js"
+            "name": "DsFooter",
+            "module": "src/components/ds-footer/ds-footer.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-footer-column/ds-footer-column.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Colonne de liens du pied de page (« Réservez et Gérez », « Ryanair », « Aide »).\nDans Figma, ce sont des calques du cadre `footer` (101:2912, 101:2913, 101:2917), pas un composant.",
+          "name": "DsFooterColumn",
+          "cssParts": [
+            {
+              "description": "Le titre.",
+              "name": "title"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Les liens (`<a>`).",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "#count",
+              "privacy": "private",
+              "type": {
+                "text": "number"
+              },
+              "static": true,
+              "default": "0"
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; font-family: var(--footer-column-font-family); } nav { display: flex; flex-direction: column; gap: var(--footer-column-gap); } h2 { margin: 0; color: var(--footer-column-title); font-size: var(--footer-column-title-size); line-height: var(--footer-column-title-line-height); font-weight: var(--footer-column-title-weight); } .links { display: flex; flex-direction: column; } ::slotted(a) { color: var(--footer-column-text); font-size: var(--footer-column-size); line-height: var(--footer-column-line-height); font-weight: var(--footer-column-weight); text-decoration: none; } ::slotted(a:hover) { text-decoration: underline; } ::slotted(a:focus-visible) { outline: medium solid var(--footer-column-focus-ring); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsFooterColumn.styles}</style> <nav aria-labelledby=\"${id}\"><h2 part=\"title\" id=\"${id}\"></h2><div class=\"links\"><slot></slot></div></nav>`"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "title",
+              "type": {
+                "text": "string"
+              },
+              "description": "Titre de la colonne. Il nomme aussi la navigation pour les lecteurs d'écran."
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-footer-column",
+          "customElement": true,
+          "summary": "Titre jaune et liste de liens blancs."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsFooterColumn",
+          "declaration": {
+            "name": "DsFooterColumn",
+            "module": "src/components/ds-footer-column/ds-footer-column.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-footer-column",
+          "declaration": {
+            "name": "DsFooterColumn",
+            "module": "src/components/ds-footer-column/ds-footer-column.js"
           }
         }
       ]
@@ -540,40 +723,25 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-input/ds-input.js",
+      "path": "src/components/ds-nav-link/ds-nav-link.js",
       "declarations": [
         {
           "kind": "class",
-          "description": "Champ de saisie avec libellé intégré (ex. « Départ », « Date de retour »).\nComposant Figma : `espace_à_remplir` (121:3241).\n\nLe champ prend toute la largeur de son conteneur. `taille` (Figma) est reflété en\nattribut : c'est la mise en page (ex. ds-booking) qui donne la largeur correspondante.\nLe champ participe aux formulaires (`<form>`) comme un `<input>` natif.",
-          "name": "DsInput",
+          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
+          "name": "DsNavLink",
           "cssParts": [
             {
-              "description": "Le conteneur (fond blanc arrondi).",
-              "name": "field"
-            },
+              "description": "Le `<a>` natif.",
+              "name": "link"
+            }
+          ],
+          "slots": [
             {
-              "description": "Le libellé.",
-              "name": "label"
-            },
-            {
-              "description": "L'`<input>` natif.",
-              "name": "input"
+              "description": "Texte du lien.",
+              "name": ""
             }
           ],
           "members": [
-            {
-              "kind": "field",
-              "name": "formAssociated",
-              "type": {
-                "text": "boolean"
-              },
-              "static": true,
-              "default": "true"
-            },
-            {
-              "kind": "field",
-              "name": "value"
-            },
             {
               "kind": "method",
               "name": "_sync"
@@ -582,110 +750,57 @@
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { display: block; } [part=\"field\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: var(--input-height); padding-block-start: var(--input-padding-top); padding-inline-start: var(--input-padding-inline-start); border-radius: var(--input-radius); background: var(--input-surface); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); cursor: text; } [part=\"label\"] { color: var(--input-label-inline); white-space: nowrap; } input { all: unset; flex: 1; min-inline-size: 0; color: var(--input-text); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); } input::placeholder { color: var(--input-placeholder); } /* Focus : couleur Figma input/border/focus ; épaisseur non définie dans Figma → valeur par défaut du navigateur */ [part=\"field\"]:focus-within { outline: medium solid var(--input-border-focus); } /* Désactivé : absent des variantes Figma ; fond = variable Figma input/disabled/bg */ :host([disabled]) [part=\"field\"] { background: var(--input-disabled-bg); cursor: default; } `"
-            },
-            {
-              "kind": "field",
-              "name": "_internals"
+              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
             },
             {
               "kind": "field",
               "name": "innerHTML",
-              "default": "`<style>${DsInput.styles}</style> <label part=\"field\"> <span part=\"label\"></span> <input part=\"input\" /> </label>`"
+              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
             },
             {
               "kind": "field",
-              "name": "_label"
-            },
-            {
-              "kind": "field",
-              "name": "_input"
-            }
-          ],
-          "events": [
-            {
-              "description": "À chaque frappe (natif).",
-              "name": "input"
-            },
-            {
-              "description": "À la validation (natif).",
-              "name": "change"
+              "name": "_a"
             }
           ],
           "attributes": [
             {
-              "name": "label",
+              "name": "href",
               "type": {
                 "text": "string"
               },
-              "description": "Libellé affiché dans le champ."
-            },
-            {
-              "name": "value",
-              "type": {
-                "text": "string"
-              },
-              "description": "Valeur."
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "string"
-              },
-              "description": "Type de l'input natif (text, date…). Défaut : text."
-            },
-            {
-              "name": "placeholder",
-              "type": {
-                "text": "string"
-              },
-              "description": "Texte indicatif."
-            },
-            {
-              "name": "disabled",
-              "type": {
-                "text": "boolean"
-              },
-              "description": "Désactive le champ."
-            },
-            {
-              "name": "name",
-              "type": {
-                "text": "string"
-              },
-              "description": "Nom du champ dans le formulaire."
+              "description": "Adresse du lien."
             },
             {
               "type": {
-                "text": "\"large\"|\"base\"|\"small\"|\"xsmall\""
+                "text": "\"Default\"|\"Variant2\""
               },
-              "description": "Taille Figma (largeur dans la grille de réservation).",
-              "name": "taille"
+              "description": "Variante Figma. Variant2 = survolé.",
+              "name": "property-1"
             }
           ],
           "superclass": {
             "name": "HTMLElement"
           },
-          "tagName": "ds-input",
+          "tagName": "ds-nav-link",
           "customElement": true,
-          "summary": "Champ de saisie : libellé en haut, valeur en dessous."
+          "summary": "Lien texte de navigation."
         }
       ],
       "exports": [
         {
           "kind": "js",
-          "name": "DsInput",
+          "name": "DsNavLink",
           "declaration": {
-            "name": "DsInput",
-            "module": "src/components/ds-input/ds-input.js"
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
           }
         },
         {
           "kind": "custom-element-definition",
-          "name": "ds-input",
+          "name": "ds-nav-link",
           "declaration": {
-            "name": "DsInput",
-            "module": "src/components/ds-input/ds-input.js"
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
           }
         }
       ]
@@ -839,90 +954,6 @@
           "declaration": {
             "name": "DsNavMenu",
             "module": "src/components/ds-nav-menu/ds-nav-menu.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-nav-link/ds-nav-link.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
-          "name": "DsNavLink",
-          "cssParts": [
-            {
-              "description": "Le `<a>` natif.",
-              "name": "link"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Texte du lien.",
-              "name": ""
-            }
-          ],
-          "members": [
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
-            },
-            {
-              "kind": "field",
-              "name": "_a"
-            }
-          ],
-          "attributes": [
-            {
-              "name": "href",
-              "type": {
-                "text": "string"
-              },
-              "description": "Adresse du lien."
-            },
-            {
-              "type": {
-                "text": "\"Default\"|\"Variant2\""
-              },
-              "description": "Variante Figma. Variant2 = survolé.",
-              "name": "property-1"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-nav-link",
-          "customElement": true,
-          "summary": "Lien texte de navigation."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsNavLink",
-          "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-nav-link",
-          "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
           }
         }
       ]
@@ -1152,160 +1183,6 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-search-form/ds-search-form.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Formulaire de recherche (vol, voiture, hôtel). Composant Figma : `réservation_recherche` (121:3730).\n\nLa propriété Figma `réservation` devient l'attribut `réservation`, avec les mêmes valeurs.\nLes variantes correspondent à des choix de l'utilisateur : cliquer « Aller simple » passe\nde `avion_a/r` à `avion_aller simple` ; cocher « Je rends la voiture dans une ville différente »\npasse de `voiture_1` à `voiture_2`. Les valeurs saisies sont conservées.\n\nLes textes sont ceux de Figma (coquilles corrigées, voir DECISIONS-MANQUANTES).",
-          "name": "DsSearchForm",
-          "cssParts": [
-            {
-              "description": "Le formulaire (fond jaune).",
-              "name": "form"
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "values",
-              "description": "Valeurs actuelles de tous les champs : { nom: valeur }.",
-              "readonly": true
-            },
-            {
-              "kind": "method",
-              "name": "_render"
-            },
-            {
-              "kind": "method",
-              "name": "_onChange",
-              "parameters": [
-                {
-                  "name": "e"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "_onClick",
-              "parameters": [
-                {
-                  "name": "e"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "#champ",
-              "static": true,
-              "privacy": "private",
-              "parameters": [
-                {
-                  "name": "nom"
-                },
-                {
-                  "name": "label"
-                },
-                {
-                  "name": "taille"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "#paire",
-              "static": true,
-              "privacy": "private",
-              "parameters": [
-                {
-                  "name": "a"
-                },
-                {
-                  "name": "b"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "#filtres",
-              "static": true,
-              "privacy": "private"
-            },
-            {
-              "kind": "method",
-              "name": "#bouton",
-              "static": true,
-              "privacy": "private",
-              "parameters": [
-                {
-                  "name": "texte"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "#variante",
-              "static": true,
-              "privacy": "private",
-              "parameters": [
-                {
-                  "name": "v"
-                }
-              ]
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: block; } [part=\"form\"] { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--search-form-gap); padding: var(--search-form-padding); border-radius: var(--search-form-radius); background: var(--search-form-bg); } .choices { display: flex; flex-wrap: wrap; gap: var(--search-form-choice-gap); padding-block: var(--search-form-choice-padding-block); padding-inline: var(--search-form-choice-padding-inline); } .choices ds-radio, ds-radio.multiline { --radio-height: var(--search-form-choice-height); } ds-radio.multiline { block-size: auto; white-space: normal; } .fields { display: flex; flex-direction: column; gap: var(--search-form-gap); padding-inline-start: var(--search-form-fields-inset); } .route { position: relative; display: flex; flex-direction: column; gap: var(--search-form-gap); } .cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--search-form-column-gap); } .pair { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--search-form-pair-gap); } .travellers { display: grid; grid-template-columns: 1fr auto 2fr; align-items: center; column-gap: var(--search-form-pair-gap); } .travellers ds-filters { margin-inline-start: calc(var(--search-form-column-gap) - var(--search-form-pair-gap)); } /* Bouton d'inversion : cercle gris clair entouré d'un anneau jaune, au centre des deux colonnes */ .swap { all: unset; position: absolute; inset-inline-start: 50%; inset-block-start: 50%; transform: translate(-50%, -50%); box-sizing: content-box; display: grid; place-items: center; inline-size: var(--search-form-swap-size); block-size: var(--search-form-swap-size); border: var(--search-form-swap-ring-width) solid var(--search-form-swap-ring); border-radius: var(--shape-corner-full); background: var(--search-form-swap-bg); color: var(--search-form-swap-icon); cursor: pointer; overflow: hidden; } .swap svg { display: block; inline-size: 100%; } .swap:focus-visible { outline: medium solid var(--search-form-swap-focus-ring); } ds-button.submit { align-self: center; } `"
-            }
-          ],
-          "events": [
-            {
-              "name": "search",
-              "type": {
-                "text": "CustomEvent"
-              },
-              "description": "Au clic sur « Chercher… ». `detail: { réservation, valeurs }` (valeurs = { nom: valeur })."
-            }
-          ],
-          "attributes": [
-            {
-              "name": "réservation",
-              "type": {
-                "text": "\"avion_a/r\"|\"avion_aller simple\"|\"voiture_1\"|\"voiture_2\"|\"hotel\""
-              },
-              "description": "Variante Figma."
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-search-form",
-          "customElement": true,
-          "summary": "Formulaire de recherche de vols, de voitures ou d'hôtels."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsSearchForm",
-          "declaration": {
-            "name": "DsSearchForm",
-            "module": "src/components/ds-search-form/ds-search-form.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-search-form",
-          "declaration": {
-            "name": "DsSearchForm",
-            "module": "src/components/ds-search-form/ds-search-form.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
       "path": "src/components/ds-range/ds-range.js",
       "declarations": [
         {
@@ -1529,6 +1406,160 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-search-form/ds-search-form.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Formulaire de recherche (vol, voiture, hôtel). Composant Figma : `réservation_recherche` (121:3730).\n\nLa propriété Figma `réservation` devient l'attribut `réservation`, avec les mêmes valeurs.\nLes variantes correspondent à des choix de l'utilisateur : cliquer « Aller simple » passe\nde `avion_a/r` à `avion_aller simple` ; cocher « Je rends la voiture dans une ville différente »\npasse de `voiture_1` à `voiture_2`. Les valeurs saisies sont conservées.\n\nLes textes sont ceux de Figma (coquilles corrigées, voir DECISIONS-MANQUANTES).",
+          "name": "DsSearchForm",
+          "cssParts": [
+            {
+              "description": "Le formulaire (fond jaune).",
+              "name": "form"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "values",
+              "description": "Valeurs actuelles de tous les champs : { nom: valeur }.",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "_render"
+            },
+            {
+              "kind": "method",
+              "name": "_onChange",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_onClick",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "#champ",
+              "static": true,
+              "privacy": "private",
+              "parameters": [
+                {
+                  "name": "nom"
+                },
+                {
+                  "name": "label"
+                },
+                {
+                  "name": "taille"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "#paire",
+              "static": true,
+              "privacy": "private",
+              "parameters": [
+                {
+                  "name": "a"
+                },
+                {
+                  "name": "b"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "#filtres",
+              "static": true,
+              "privacy": "private"
+            },
+            {
+              "kind": "method",
+              "name": "#bouton",
+              "static": true,
+              "privacy": "private",
+              "parameters": [
+                {
+                  "name": "texte"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "#variante",
+              "static": true,
+              "privacy": "private",
+              "parameters": [
+                {
+                  "name": "v"
+                }
+              ]
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"form\"] { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--search-form-gap); padding: var(--search-form-padding); border-radius: var(--search-form-radius); background: var(--search-form-bg); } .choices { display: flex; flex-wrap: wrap; gap: var(--search-form-choice-gap); padding-block: var(--search-form-choice-padding-block); padding-inline: var(--search-form-choice-padding-inline); } .choices ds-radio, ds-radio.multiline { --radio-height: var(--search-form-choice-height); } ds-radio.multiline { block-size: auto; white-space: normal; } .fields { display: flex; flex-direction: column; gap: var(--search-form-gap); padding-inline-start: var(--search-form-fields-inset); } .route { position: relative; display: flex; flex-direction: column; gap: var(--search-form-gap); } .cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--search-form-column-gap); } .pair { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--search-form-pair-gap); } .travellers { display: grid; grid-template-columns: 1fr auto 2fr; align-items: center; column-gap: var(--search-form-pair-gap); } .travellers ds-filters { margin-inline-start: calc(var(--search-form-column-gap) - var(--search-form-pair-gap)); } /* Bouton d'inversion : cercle gris clair entouré d'un anneau jaune, au centre des deux colonnes */ .swap { all: unset; position: absolute; inset-inline-start: 50%; inset-block-start: 50%; transform: translate(-50%, -50%); box-sizing: content-box; display: grid; place-items: center; inline-size: var(--search-form-swap-size); block-size: var(--search-form-swap-size); border: var(--search-form-swap-ring-width) solid var(--search-form-swap-ring); border-radius: var(--shape-corner-full); background: var(--search-form-swap-bg); color: var(--search-form-swap-icon); cursor: pointer; overflow: hidden; } .swap svg { display: block; inline-size: 100%; } .swap:focus-visible { outline: medium solid var(--search-form-swap-focus-ring); } ds-button.submit { align-self: center; } `"
+            }
+          ],
+          "events": [
+            {
+              "name": "search",
+              "type": {
+                "text": "CustomEvent"
+              },
+              "description": "Au clic sur « Chercher… ». `detail: { réservation, valeurs }` (valeurs = { nom: valeur })."
+            }
+          ],
+          "attributes": [
+            {
+              "name": "réservation",
+              "type": {
+                "text": "\"avion_a/r\"|\"avion_aller simple\"|\"voiture_1\"|\"voiture_2\"|\"hotel\""
+              },
+              "description": "Variante Figma."
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-search-form",
+          "customElement": true,
+          "summary": "Formulaire de recherche de vols, de voitures ou d'hôtels."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsSearchForm",
+          "declaration": {
+            "name": "DsSearchForm",
+            "module": "src/components/ds-search-form/ds-search-form.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-search-form",
+          "declaration": {
+            "name": "DsSearchForm",
+            "module": "src/components/ds-search-form/ds-search-form.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-tile/ds-tile.js",
       "declarations": [
         {
@@ -1608,6 +1639,158 @@
           "declaration": {
             "name": "DsTile",
             "module": "src/components/ds-tile/ds-tile.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-input/ds-input.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Champ de saisie avec libellé intégré (ex. « Départ », « Date de retour »).\nComposant Figma : `espace_à_remplir` (121:3241).\n\nLe champ prend toute la largeur de son conteneur. `taille` (Figma) est reflété en\nattribut : c'est la mise en page (ex. ds-booking) qui donne la largeur correspondante.\nLe champ participe aux formulaires (`<form>`) comme un `<input>` natif.",
+          "name": "DsInput",
+          "cssParts": [
+            {
+              "description": "Le conteneur (fond blanc arrondi).",
+              "name": "field"
+            },
+            {
+              "description": "Le libellé.",
+              "name": "label"
+            },
+            {
+              "description": "L'`<input>` natif.",
+              "name": "input"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "formAssociated",
+              "type": {
+                "text": "boolean"
+              },
+              "static": true,
+              "default": "true"
+            },
+            {
+              "kind": "field",
+              "name": "value"
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"field\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: var(--input-height); padding-block-start: var(--input-padding-top); padding-inline-start: var(--input-padding-inline-start); border-radius: var(--input-radius); background: var(--input-surface); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); cursor: text; } [part=\"label\"] { color: var(--input-label-inline); white-space: nowrap; } input { all: unset; flex: 1; min-inline-size: 0; color: var(--input-text); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); } input::placeholder { color: var(--input-placeholder); } /* Focus : couleur Figma input/border/focus ; épaisseur non définie dans Figma → valeur par défaut du navigateur */ [part=\"field\"]:focus-within { outline: medium solid var(--input-border-focus); } /* Désactivé : absent des variantes Figma ; fond = variable Figma input/disabled/bg */ :host([disabled]) [part=\"field\"] { background: var(--input-disabled-bg); cursor: default; } `"
+            },
+            {
+              "kind": "field",
+              "name": "_internals"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsInput.styles}</style> <label part=\"field\"> <span part=\"label\"></span> <input part=\"input\" /> </label>`"
+            },
+            {
+              "kind": "field",
+              "name": "_label"
+            },
+            {
+              "kind": "field",
+              "name": "_input"
+            }
+          ],
+          "events": [
+            {
+              "description": "À chaque frappe (natif).",
+              "name": "input"
+            },
+            {
+              "description": "À la validation (natif).",
+              "name": "change"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Libellé affiché dans le champ."
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "string"
+              },
+              "description": "Valeur."
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "string"
+              },
+              "description": "Type de l'input natif (text, date…). Défaut : text."
+            },
+            {
+              "name": "placeholder",
+              "type": {
+                "text": "string"
+              },
+              "description": "Texte indicatif."
+            },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Désactive le champ."
+            },
+            {
+              "name": "name",
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom du champ dans le formulaire."
+            },
+            {
+              "type": {
+                "text": "\"large\"|\"base\"|\"small\"|\"xsmall\""
+              },
+              "description": "Taille Figma (largeur dans la grille de réservation).",
+              "name": "taille"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-input",
+          "customElement": true,
+          "summary": "Champ de saisie : libellé en haut, valeur en dessous."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsInput",
+          "declaration": {
+            "name": "DsInput",
+            "module": "src/components/ds-input/ds-input.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-input",
+          "declaration": {
+            "name": "DsInput",
+            "module": "src/components/ds-input/ds-input.js"
           }
         }
       ]

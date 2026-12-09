@@ -102,6 +102,21 @@
         "$type": "dimension",
         "$value": "{column.186}",
         "$description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (186px). Nom proposé."
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{column.269}",
+        "$description": "À justifier. Rôle observé dans Figma : colonne de liens du pied de page (269px). Nom proposé."
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "{column.310}",
+        "$description": "À justifier. Rôle observé dans Figma : colonne de liens large du pied de page (310px). Nom proposé."
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "{column.396}",
+        "$description": "À justifier. Rôle observé dans Figma : bloc de texte du bandeau application (396px). Nom proposé."
       }
     },
     "slider": {
@@ -114,6 +129,33 @@
         "$type": "dimension",
         "$value": "{slider.9}",
         "$description": "À justifier. Rôle observé dans Figma : diamètre de la poignée d'un curseur (9px en dur). Nom proposé."
+      }
+    },
+    "illustration": {
+      "width": {
+        "$type": "dimension",
+        "$value": "{illustration.285}",
+        "$description": "À justifier. Rôle observé dans Figma : largeur du visuel des téléphones. Nom proposé."
+      },
+      "item": {
+        "$type": "dimension",
+        "$value": "{illustration.190}",
+        "$description": "À justifier. Rôle observé dans Figma : largeur d'un téléphone. Nom proposé."
+      },
+      "overflow": {
+        "$type": "dimension",
+        "$value": "{illustration.115}",
+        "$description": "À justifier. Rôle observé dans Figma : dépassement du visuel au-dessus de son bandeau. Nom proposé."
+      },
+      "offset-x": {
+        "$type": "dimension",
+        "$value": "{illustration.95}",
+        "$description": "À justifier. Rôle observé dans Figma : décalage horizontal du second téléphone. Nom proposé."
+      },
+      "offset-y": {
+        "$type": "dimension",
+        "$value": "{illustration.39}",
+        "$description": "À justifier. Rôle observé dans Figma : décalage vertical du second téléphone. Nom proposé."
       }
     }
   },

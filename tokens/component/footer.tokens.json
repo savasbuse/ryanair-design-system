@@ -1,0 +1,195 @@
+{
+  "footer": {
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : Bilo"
+    },
+    "app": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.background.highlight}",
+        "$description": "Figma : bandeau lié à action/secondary-hover"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.inverse}",
+        "$description": "Figma : textes liés à text/inverse ; chevrons et QR code #F4F4F4 en dur"
+      },
+      "padding-block": {
+        "$type": "dimension",
+        "$value": "{space.xl}",
+        "$description": "Figma : 46px en dur ; arrondi à space/32 — voir DECISIONS"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.xl}",
+        "$description": "Figma : 60px entre téléphones et texte, 32px entre texte et QR code"
+      },
+      "text-gap": {
+        "$type": "dimension",
+        "$value": "{space.l}",
+        "$description": "Figma : space/24 entre le bloc de titre et le lien"
+      },
+      "title-gap": {
+        "$type": "dimension",
+        "$value": "{space.xs}",
+        "$description": "Figma : space/8 entre titre et texte"
+      },
+      "visual-overflow": {
+        "$type": "dimension",
+        "$value": "{size.illustration.overflow}",
+        "$description": "Figma : téléphones qui dépassent de 115px au-dessus du bandeau"
+      },
+      "title-size": {
+        "$type": "dimension",
+        "$value": "{text.header.size}",
+        "$description": "Figma : Desktop_Header 24px"
+      },
+      "title-line-height": {
+        "$type": "dimension",
+        "$value": "{text.header.line-height}",
+        "$description": "Figma : 32px"
+      },
+      "title-weight": {
+        "$type": "fontWeight",
+        "$value": "{text.header.font-weight}",
+        "$description": "Figma : Bold"
+      },
+      "visual-width": {
+        "$type": "dimension",
+        "$value": "{size.illustration.width}",
+        "$description": "Figma : visuel de 285px"
+      },
+      "phone-width": {
+        "$type": "dimension",
+        "$value": "{size.illustration.item}",
+        "$description": "Figma : téléphone de 190px de large"
+      },
+      "phone-offset-x": {
+        "$type": "dimension",
+        "$value": "{size.illustration.offset-x}",
+        "$description": "Figma : second téléphone décalé de 95px"
+      },
+      "phone-offset-y": {
+        "$type": "dimension",
+        "$value": "{size.illustration.offset-y}",
+        "$description": "Figma : second téléphone décalé de 39px vers le bas"
+      },
+      "text-width": {
+        "$type": "dimension",
+        "$value": "{size.column.3xl}",
+        "$description": "Figma : bloc de texte de 396px"
+      }
+    },
+    "dark": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.background.deep}",
+        "$description": "Figma : fond lié à action/secondary-press"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.inverse}",
+        "$description": "Figma : liens et mentions liés à text/inverse"
+      },
+      "copyright": {
+        "$type": "color",
+        "$value": "{color.background.default}",
+        "$description": "Figma : copyright lié à background/default (#f4f4f4)"
+      },
+      "padding-top": {
+        "$type": "dimension",
+        "$value": "{space.xl}",
+        "$description": "Figma : 61px en dur ; doublé de space/32 (64px) — voir DECISIONS"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.xl}",
+        "$description": "Figma : space/32 entre colonnes, bande du logo et mentions"
+      },
+      "wide-gap": {
+        "$type": "dimension",
+        "$value": "{space.xl}",
+        "$description": "Figma : 61px entre les colonnes ; doublé (64px) — voir DECISIONS"
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{space.l}",
+        "$description": "Figma : space/24 autour des colonnes et des mentions"
+      },
+      "rule": {
+        "$type": "color",
+        "$value": "{color.border.inverse}",
+        "$description": "Figma : traits blancs en dur au-dessus et au-dessous du logo"
+      },
+      "rule-width": {
+        "$type": "dimension",
+        "$value": "{border.width.hairline}",
+        "$description": "Figma : 1px"
+      },
+      "social": {
+        "$type": "color",
+        "$value": "{color.text.brand}",
+        "$description": "Figma : icônes des réseaux sociaux #F1C931 en dur (= text/brand)"
+      },
+      "social-gap": {
+        "$type": "dimension",
+        "$value": "{space.l}",
+        "$description": "Figma : space/24"
+      },
+      "copyright-padding": {
+        "$type": "dimension",
+        "$value": "{space.xl}",
+        "$description": "Figma : space/32"
+      },
+      "column": {
+        "$type": "dimension",
+        "$value": "{size.column.xl}",
+        "$description": "Figma : colonnes « Réservez et Gérez » et « Ryanair » de 269px"
+      },
+      "column-wide": {
+        "$type": "dimension",
+        "$value": "{size.column.2xl}",
+        "$description": "Figma : colonne « Aide » de 310px"
+      }
+    },
+    "logo": {
+      "symbol": {
+        "$type": "color",
+        "$value": "{color.text.brand}",
+        "$description": "Figma : symbole des logos #F1C931 en dur"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.background.default}",
+        "$description": "Figma : texte du grand logo #F4F4F4 en dur"
+      }
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{color.feedback.focus}",
+      "$description": "Absent de Figma : reprend feedback/focus"
+    },
+    "size": {
+      "$type": "dimension",
+      "$value": "{text.body.size-small}",
+      "$description": "Figma : Desktop_BodySmall 16px"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "{text.body.line-height-small}",
+      "$description": "Figma : 24px"
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "$value": "{text.body.font-weight-base}",
+      "$description": "Figma : Regular"
+    },
+    "weight-strong": {
+      "$type": "fontWeight",
+      "$value": "{text.body.font-weight-strong}",
+      "$description": "Figma : Desktop_BodySmallStrong (texte du bandeau)"
+    }
+  }
+}

@@ -92,6 +92,21 @@
       "$type": "dimension",
       "$value": "186px",
       "$description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
+    },
+    "269": {
+      "$type": "dimension",
+      "$value": "269px",
+      "$description": "Valeur brute trouvée dans Figma. Aucune variable Figma. Colonnes de liens du pied de page (101:2912)."
+    },
+    "310": {
+      "$type": "dimension",
+      "$value": "310px",
+      "$description": "Valeur brute trouvée dans Figma. Aucune variable Figma. Colonne « Aide » du pied de page (101:2917)."
+    },
+    "396": {
+      "$type": "dimension",
+      "$value": "396px",
+      "$description": "Valeur brute trouvée dans Figma. Aucune variable Figma. Texte du bandeau application (88:2863)."
     }
   },
   "slider": {
@@ -99,6 +114,33 @@
       "$type": "dimension",
       "$value": "9px",
       "$description": "Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Hauteur de barre et diamètre de poignée."
+    }
+  },
+  "illustration": {
+    "285": {
+      "$type": "dimension",
+      "$value": "285px",
+      "$description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur du visuel."
+    },
+    "190": {
+      "$type": "dimension",
+      "$value": "190px",
+      "$description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur d'un téléphone."
+    },
+    "115": {
+      "$type": "dimension",
+      "$value": "115px",
+      "$description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Dépassement au-dessus du bandeau."
+    },
+    "95": {
+      "$type": "dimension",
+      "$value": "95px",
+      "$description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Décalage horizontal du second téléphone."
+    },
+    "39": {
+      "$type": "dimension",
+      "$value": "39px",
+      "$description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Décalage vertical du second téléphone."
     }
   }
 }

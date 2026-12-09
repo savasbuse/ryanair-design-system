@@ -22,7 +22,15 @@
   --column-158: 158px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
   --column-179: 179px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
   --column-186: 186px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
+  --column-269: 269px; /** Valeur brute trouvée dans Figma. Aucune variable Figma. Colonnes de liens du pied de page (101:2912). */
+  --column-310: 310px; /** Valeur brute trouvée dans Figma. Aucune variable Figma. Colonne « Aide » du pied de page (101:2917). */
+  --column-396: 396px; /** Valeur brute trouvée dans Figma. Aucune variable Figma. Texte du bandeau application (88:2863). */
   --slider-9: 9px; /** Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Hauteur de barre et diamètre de poignée. */
+  --illustration-39: 39px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Décalage vertical du second téléphone. */
+  --illustration-95: 95px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Décalage horizontal du second téléphone. */
+  --illustration-115: 115px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Dépassement au-dessus du bandeau. */
+  --illustration-190: 190px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur d'un téléphone. */
+  --illustration-285: 285px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur du visuel. */
   --font-size-scale-01: 16px;
   --font-size-scale-02: 18px;
   --font-size-scale-03: 20px;
@@ -103,6 +111,8 @@
   --color-background-dark: var(--color-noir); /** À justifier. Rôle observé dans Figma : fond foncé, bordure de champ. */
   --color-background-surface: var(--color-blanc); /** À justifier. Rôle observé dans Figma : fond blanc des champs (valeur en dur « white », non liée à une variable). Nom proposé. */
   --color-background-accent: var(--color-yellow-400); /** À justifier. Rôle observé dans Figma : fond jaune du formulaire de recherche (lié à text/brand, une couleur de texte). Nom proposé. */
+  --color-background-highlight: var(--color-bleu-500); /** À justifier. Rôle observé dans Figma : bandeau « Télécharger notre application » (lié à action/secondary-hover, une couleur d'action). Nom proposé. */
+  --color-background-deep: var(--color-bleu-950); /** À justifier. Rôle observé dans Figma : fond sombre du pied de page (lié à action/secondary-press, une couleur d'action). Nom proposé. */
   --color-action-primary: var(--color-yellow-400); /** À justifier. Rôle observé dans Figma : action principale (bouton jaune). */
   --color-action-primary-hover: var(--color-yellow-200); /** À justifier. Rôle observé dans Figma : action principale survolée. */
   --color-action-primary-press: var(--color-yellow-600); /** À justifier. Rôle observé dans Figma : action principale pressée. */
@@ -111,6 +121,7 @@
   --color-action-secondary-press: var(--color-bleu-950); /** À justifier. Rôle observé dans Figma : action secondaire pressée. */
   --color-action-erro-secondary: var(--color-rouge-300); /** À justifier. Rôle observé dans Figma : bouton secondaire en erreur. */
   --color-border-on-brand: var(--color-bleu-500); /** À justifier. Rôle observé dans Figma : séparateurs verticaux sur le fond bleu de l'en-tête (#258EFF en dur dans le SVG). Nom proposé. */
+  --color-border-inverse: var(--color-blanc); /** À justifier. Rôle observé dans Figma : traits blancs du pied de page (border-white en dur). Nom proposé. */
   --shape-corner-small: var(--radius-sm); /** À justifier. Rôle observé dans Figma : arrondi radius/sm (niveau absent de Figma, nom proposé). */
   --shape-corner-medium: var(--radius-md); /** À justifier. Rôle observé dans Figma : arrondi radius/md (niveau absent de Figma, nom proposé). */
   --shape-corner-full: var(--radius-full); /** À justifier. Rôle observé dans Figma : arrondi radius/full (niveau absent de Figma, nom proposé). */
@@ -123,8 +134,16 @@
   --size-column-s: var(--column-158); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (158px). Nom proposé. */
   --size-column-m: var(--column-179); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (179px). Nom proposé. */
   --size-column-l: var(--column-186); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (186px). Nom proposé. */
+  --size-column-xl: var(--column-269); /** À justifier. Rôle observé dans Figma : colonne de liens du pied de page (269px). Nom proposé. */
+  --size-column-2xl: var(--column-310); /** À justifier. Rôle observé dans Figma : colonne de liens large du pied de page (310px). Nom proposé. */
+  --size-column-3xl: var(--column-396); /** À justifier. Rôle observé dans Figma : bloc de texte du bandeau application (396px). Nom proposé. */
   --size-slider-track: var(--slider-9); /** À justifier. Rôle observé dans Figma : hauteur de la barre d'un curseur (9px en dur). Nom proposé. */
   --size-slider-thumb: var(--slider-9); /** À justifier. Rôle observé dans Figma : diamètre de la poignée d'un curseur (9px en dur). Nom proposé. */
+  --size-illustration-width: var(--illustration-285); /** À justifier. Rôle observé dans Figma : largeur du visuel des téléphones. Nom proposé. */
+  --size-illustration-item: var(--illustration-190); /** À justifier. Rôle observé dans Figma : largeur d'un téléphone. Nom proposé. */
+  --size-illustration-overflow: var(--illustration-115); /** À justifier. Rôle observé dans Figma : dépassement du visuel au-dessus de son bandeau. Nom proposé. */
+  --size-illustration-offset-x: var(--illustration-95); /** À justifier. Rôle observé dans Figma : décalage horizontal du second téléphone. Nom proposé. */
+  --size-illustration-offset-y: var(--illustration-39); /** À justifier. Rôle observé dans Figma : décalage vertical du second téléphone. Nom proposé. */
   --border-width-control: var(--border-width-2); /** À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé. */
   --border-width-hairline: var(--border-width-1); /** À justifier. Rôle observé dans Figma : contour fin des barres de curseur. Nom proposé. */
   --text-title-hero-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
@@ -257,6 +276,54 @@
   --filters-panel-padding: var(--space-l); /** Figma : ≈ 28px (positions absolues) ; arrondi à space/24 — voir DECISIONS */
   --filters-panel-gap: var(--space-l); /** Figma : ≈ 25px entre la gamme de prix et les heures ; arrondi à space/24 */
   --filters-panel-title-weight: var(--text-body-font-weight-strong); /** Figma : titres en Desktop_BodySmallStrong (Bold) */
+  --footer-column-title: var(--color-text-brand); /** Figma : titres de colonne liés à text/brand (jaune) */
+  --footer-column-text: var(--color-text-inverse); /** Figma : liens liés à text/inverse */
+  --footer-column-gap: var(--space-xs); /** Figma : 8px en dur (= space/8) entre titre et liens */
+  --footer-column-focus-ring: var(--color-feedback-focus); /** Absent de Figma : reprend feedback/focus */
+  --footer-column-font-family: var(--text-body-font-family); /** Figma : Bilo */
+  --footer-column-title-size: var(--text-header-size); /** Figma : Desktop_Header 24px */
+  --footer-column-title-line-height: var(--text-header-line-height); /** Figma : 32px */
+  --footer-column-title-weight: var(--text-header-font-weight); /** Figma : Bold */
+  --footer-column-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
+  --footer-column-line-height: var(--text-body-line-height-small); /** Figma : 24px */
+  --footer-column-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --footer-font-family: var(--text-body-font-family); /** Figma : Bilo */
+  --footer-app-bg: var(--color-background-highlight); /** Figma : bandeau lié à action/secondary-hover */
+  --footer-app-text: var(--color-text-inverse); /** Figma : textes liés à text/inverse ; chevrons et QR code #F4F4F4 en dur */
+  --footer-app-padding-block: var(--space-xl); /** Figma : 46px en dur ; arrondi à space/32 — voir DECISIONS */
+  --footer-app-gap: var(--space-xl); /** Figma : 60px entre téléphones et texte, 32px entre texte et QR code */
+  --footer-app-text-gap: var(--space-l); /** Figma : space/24 entre le bloc de titre et le lien */
+  --footer-app-title-gap: var(--space-xs); /** Figma : space/8 entre titre et texte */
+  --footer-app-visual-overflow: var(--size-illustration-overflow); /** Figma : téléphones qui dépassent de 115px au-dessus du bandeau */
+  --footer-app-title-size: var(--text-header-size); /** Figma : Desktop_Header 24px */
+  --footer-app-title-line-height: var(--text-header-line-height); /** Figma : 32px */
+  --footer-app-title-weight: var(--text-header-font-weight); /** Figma : Bold */
+  --footer-app-visual-width: var(--size-illustration-width); /** Figma : visuel de 285px */
+  --footer-app-phone-width: var(--size-illustration-item); /** Figma : téléphone de 190px de large */
+  --footer-app-phone-offset-x: var(--size-illustration-offset-x); /** Figma : second téléphone décalé de 95px */
+  --footer-app-phone-offset-y: var(--size-illustration-offset-y); /** Figma : second téléphone décalé de 39px vers le bas */
+  --footer-app-text-width: var(--size-column-3xl); /** Figma : bloc de texte de 396px */
+  --footer-dark-bg: var(--color-background-deep); /** Figma : fond lié à action/secondary-press */
+  --footer-dark-text: var(--color-text-inverse); /** Figma : liens et mentions liés à text/inverse */
+  --footer-dark-copyright: var(--color-background-default); /** Figma : copyright lié à background/default (#f4f4f4) */
+  --footer-dark-padding-top: var(--space-xl); /** Figma : 61px en dur ; doublé de space/32 (64px) — voir DECISIONS */
+  --footer-dark-gap: var(--space-xl); /** Figma : space/32 entre colonnes, bande du logo et mentions */
+  --footer-dark-wide-gap: var(--space-xl); /** Figma : 61px entre les colonnes ; doublé (64px) — voir DECISIONS */
+  --footer-dark-padding: var(--space-l); /** Figma : space/24 autour des colonnes et des mentions */
+  --footer-dark-rule: var(--color-border-inverse); /** Figma : traits blancs en dur au-dessus et au-dessous du logo */
+  --footer-dark-rule-width: var(--border-width-hairline); /** Figma : 1px */
+  --footer-dark-social: var(--color-text-brand); /** Figma : icônes des réseaux sociaux #F1C931 en dur (= text/brand) */
+  --footer-dark-social-gap: var(--space-l); /** Figma : space/24 */
+  --footer-dark-copyright-padding: var(--space-xl); /** Figma : space/32 */
+  --footer-dark-column: var(--size-column-xl); /** Figma : colonnes « Réservez et Gérez » et « Ryanair » de 269px */
+  --footer-dark-column-wide: var(--size-column-2xl); /** Figma : colonne « Aide » de 310px */
+  --footer-logo-symbol: var(--color-text-brand); /** Figma : symbole des logos #F1C931 en dur */
+  --footer-logo-text: var(--color-background-default); /** Figma : texte du grand logo #F4F4F4 en dur */
+  --footer-focus-ring: var(--color-feedback-focus); /** Absent de Figma : reprend feedback/focus */
+  --footer-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
+  --footer-line-height: var(--text-body-line-height-small); /** Figma : 24px */
+  --footer-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --footer-weight-strong: var(--text-body-font-weight-strong); /** Figma : Desktop_BodySmallStrong (texte du bandeau) */
   --header-bg: var(--color-background-brand); /** Figma : fond lié à background/brand */
   --header-radius: var(--shape-corner-medium); /** Figma : radius/md */
   --header-padding-block: var(--space-l); /** Figma : space/24 */

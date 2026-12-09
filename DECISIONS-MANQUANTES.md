@@ -141,3 +141,14 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 76. **Valeurs en dur** : fond `#0d49c0` (= `background/brand`), marges latérales de 38px (arrondies à `space/32` : le formulaire fait donc 1564px de large au lieu de 1552px), icônes jaunes `#F1C931` / gris clair `#F4F4F4`, soulignement jaune de 2px visibles.
 77. **Icônes d'onglet** : chaque icône Figma existe en deux couleurs. J'en ai fait une seule version par icône (`avion`, `voiture`, `hotel`) qui suit la couleur du texte : blanc quand l'onglet est actif (Figma : `#F4F4F4`, très légèrement gris), jaune sinon.
 78. **Accessibilité** : motif ARIA « tabs » (flèches, Début / Fin, `aria-selected`, panneau relié à l'onglet actif). Figma ne définit pas le focus : contour violet `feedback/focus`.
+
+## Phase 3 : ds-footer et ds-footer-column
+
+79. **Pas un composant dans Figma** : le pied de page est un simple cadre de la maquette (88:1968). J'en ai fait `ds-footer`, avec un petit composant `ds-footer-column` pour les colonnes de liens. Faut-il les créer aussi comme composants dans Figma ?
+80. **Couleurs d'action utilisées comme fonds** : le bandeau est lié à `action/secondary-hover` et le pied sombre à `action/secondary-press`. J'ai ajouté les sémantiques `color.background.highlight` (→ `Bleu/500`) et `color.background.deep` (→ `Bleu/950`), et `color.border.inverse` (→ blanc) pour les traits blancs en dur.
+81. **Valeurs en dur reprises en tokens** (noms à valider) : visuel des téléphones (285, 190, 115, 95 et 39px → `size.illustration.*`), colonnes de 269 et 310px et texte de 396px (`size.column.xl`, `2xl`, `3xl`).
+82. **Valeurs en dur arrondies** : marges du bandeau de 46px → 32px (le bandeau fait 224px de haut au lieu de 252px), écarts de 60-61px → 64px (deux fois `space/32`).
+83. **Logos** : le grand logo (220×88) et le petit symbole (24px) sont intégrés, avec des couleurs reliées aux tokens (comme dans l'en-tête). Icônes des réseaux sociaux, chevrons et QR code en `currentColor` (jaune `text/brand` pour les réseaux, blanc ailleurs). Le masque Figma de l'icône Facebook (carré plein) n'a aucun effet : il n'est pas repris.
+84. ⚠️ **Poids des images** : les deux captures de téléphone font 0,7 et 1,8 Mo (1596×3212px) pour un affichage de 190px de large. Je les ai gardées telles quelles (fichiers Figma) : faut-il des versions allégées ?
+85. **Texte en capitales** : le texte du bandeau a `text-transform: capitalize` dans Figma (« Votre Carte D'embarquement Est À Portée… »). Je l'ai gardé ; c'est moins lisible. À retirer ?
+86. **Contenu** : textes Figma repris, avec les espaces superflus supprimés. Les liens n'ont pas de destination dans Figma (`href="#"`).

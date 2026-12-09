@@ -89,6 +89,16 @@
         "$type": "color",
         "$value": "{color.yellow.400}",
         "$description": "À justifier. Rôle observé dans Figma : fond jaune du formulaire de recherche (lié à text/brand, une couleur de texte). Nom proposé."
+      },
+      "highlight": {
+        "$type": "color",
+        "$value": "{color.bleu.500}",
+        "$description": "À justifier. Rôle observé dans Figma : bandeau « Télécharger notre application » (lié à action/secondary-hover, une couleur d'action). Nom proposé."
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "{color.bleu.950}",
+        "$description": "À justifier. Rôle observé dans Figma : fond sombre du pied de page (lié à action/secondary-press, une couleur d'action). Nom proposé."
       }
     },
     "action": {
@@ -133,6 +143,11 @@
         "$type": "color",
         "$value": "{color.bleu.500}",
         "$description": "À justifier. Rôle observé dans Figma : séparateurs verticaux sur le fond bleu de l'en-tête (#258EFF en dur dans le SVG). Nom proposé."
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.blanc}",
+        "$description": "À justifier. Rôle observé dans Figma : traits blancs du pied de page (border-white en dur). Nom proposé."
       }
     }
   }
