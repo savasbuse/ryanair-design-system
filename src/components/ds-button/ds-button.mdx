@@ -1,0 +1,35 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-button.stories.js';
+
+<Meta of={Stories} />
+
+# ds-button
+
+Bouton d'action : primary (jaune), secondary (bleu), tertiary (texte seul).
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `boutons_component` (13:7274) : propriétés `état` (default, hover, disabeled, error), `size` (large, base, small), `variant` (primary, secondary, tertiary), soit 36 variantes.
+- Couleurs, hauteurs (54 / 48 / 40px), arrondis (999 / 12px) et typo (Bilo 18/28) lus sur les liaisons Figma.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Focus clavier | contour violet `button/focus/ring`, épaisseur par défaut du navigateur | Figma donne la couleur mais pas l'épaisseur (n° 14). |
+| État pressé | fond `*-bg-press` | variables présentes dans Figma, sans variante dessinée (n° 15). |
+| Graisse en error / base | Bold, comme les autres états de cette taille | Figma met du Regular, probablement un oubli (n° 16). |
+| Liaisons croisées | tokens `button.*` dédiés pointant vers le même sémantique | Figma colore le bouton avec des variables `input/*` et des fonds utilisés pour du texte (n° 17-18). |
+| Marge horizontale | `space.xl` | 32px en dur dans Figma (n° 19). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

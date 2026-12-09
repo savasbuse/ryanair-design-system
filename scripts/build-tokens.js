@@ -34,6 +34,25 @@ StyleDictionary.registerFormat({
     ) + '\n',
 });
 
+// build/tokens-<identité>.json : tableau des tokens (nom CSS, niveau, référence, valeur résolue, description)
+// Utilisé par la page de documentation docs/Tokens.mdx.
+StyleDictionary.registerFormat({
+  name: 'json/table',
+  format: ({ dictionary }) =>
+    JSON.stringify(
+      dictionary.allTokens.map((t) => ({
+        nom: `--${t.name}`,
+        chemin: t.path.join('.'),
+        niveau: niveau(t.filePath),
+        reference: typeof t.original.$value === 'string' && t.original.$value.startsWith('{') ? t.original.$value : null,
+        valeur: t.$value,
+        description: t.$description ?? '',
+      })),
+      null,
+      2,
+    ) + '\n',
+});
+
 for (const id of IDENTITES) {
   const dir = path.join(root, 'tokens/brands', id);
   const fichiers = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.tokens.json')) : [];
@@ -61,6 +80,7 @@ for (const id of IDENTITES) {
             options: { outputReferences: true, selector: ':root' },
           },
           { destination: 'levels.json', format: 'json/levels' },
+          { destination: `tokens-${id}.json`, format: 'json/table' },
         ],
       },
     },

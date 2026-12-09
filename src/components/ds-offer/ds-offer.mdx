@@ -1,0 +1,33 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-offer.stories.js';
+
+<Meta of={Stories} />
+
+# ds-offer
+
+Ligne d'offre : photo, ville, pays, badge, trajet et prix.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `menu pays` (73:2257), sans propriété.
+- Ville Subtitle 32/40, prix Header 24/32 en gras.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Typographie | les styles de texte Figma font foi sur les variables | le prix serait sinon en 32px (n° 41). |
+| Colonnes | largeurs fixes de Figma en tokens (`size.column.*`) | pour aligner les 6 lignes (n° 42). |
+| Badge « promo » | un `ds-button` comme dans Figma | un bouton sans action est trompeur : composant badge à prévoir (n° 43). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

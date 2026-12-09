@@ -1,0 +1,32 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-booking.stories.js';
+
+<Meta of={Stories} />
+
+# ds-booking
+
+Onglets Vol / Voiture / Hôtel et formulaire de recherche.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `reservation` (149:5639) : propriété `reservation` (vol_aller_simple, vol_a/r, voiture_01, voiture_02, hotel).
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Synchronisation | `reservation` ↔ `réservation` du formulaire | même intention sous deux noms dans Figma (n° 74). |
+| Onglet Vol | ouvre l'aller simple | variante par défaut dans Figma (n° 75). |
+| Accessibilité | motif ARIA « tabs » | flèches, Début / Fin (n° 78). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

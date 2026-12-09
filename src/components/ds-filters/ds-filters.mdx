@@ -1,0 +1,33 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-filters.stories.js';
+
+<Meta of={Stories} />
+
+# ds-filters
+
+Bouton « Filtres » qui déplie un panneau.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `Component 1` (101:4791) : propriété `Property 1` (filtres = fermé, filtre = ouvert).
+- Fond jaune, bordure bleue de 2px, icône Sliders.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Contraste | textes du panneau gardés en blanc sur jaune | ≈ 1,6:1, très en dessous du minimum : à trancher (n° 54). |
+| Espacements | uniformisés (8px dans une section, 24px entre sections) | valeurs irrégulières dans Figma (n° 57). |
+| Panneau ouvert | recouvre le contenu | comme le cadre de 407px de Figma (n° 59). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

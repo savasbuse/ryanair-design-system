@@ -1,0 +1,34 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-card.stories.js';
+
+<Meta of={Stories} />
+
+# ds-card
+
+Carte de mise en avant : image, titre, accroche, texte, lien et bouton.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `Card` (145:2585) : propriété `Property 1` (Default, Variant2).
+- Fond `background/brand`, survol `action/secondary-press`, titre Subtitle 32/40.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| `Variant2` | survol (réel, forcé ou focus clavier) | d'après les couleurs (n° 29). |
+| Arrondi | gardé lié à `Sub Heading/size` (20px) | liaison Figma à une taille de police : à corriger dans Figma (n° 30). |
+| Image | 180px (`size.media.card`) | valeur en dur dans Figma (n° 31). |
+| Taille | celle du conteneur | 321×472 dans le composant, 282×459 dans la page (n° 32). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

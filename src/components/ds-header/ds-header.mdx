@@ -1,0 +1,32 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-header.stories.js';
+
+<Meta of={Stories} />
+
+# ds-header
+
+En-tête : logo, menus, langue et connexion.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `header` (109:2426), sans propriété : fond `background/brand`, arrondi 12px.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Logo | intégré, couleurs reliées aux tokens | pour suivre l'identité ; la forme `avant` reste à fournir (n° 60). |
+| Choix de langue | `ds-nav-menu` avec un drapeau ; seul « Français » proposé | pas de composant ni de contenu dans Figma (n° 61). |
+| Séparateurs | nouveau sémantique `color.border.on-brand` | `#258EFF` en dur (n° 63). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

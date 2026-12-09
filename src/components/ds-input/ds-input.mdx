@@ -1,0 +1,34 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-input.stories.js';
+
+<Meta of={Stories} />
+
+# ds-input
+
+Champ de saisie avec libellé intégré.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `espace_à_remplir` (121:3241) : propriété `taille` (large, base, small, xsmall).
+- Hauteur `height/large`, arrondi `radius/md`, libellé Bilo 16 en `text/secondary`.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Fond | blanc (`color.background.surface`) | Figma utilise un blanc en dur, pas la variable `input/bg` (n° 24). |
+| Libellé | bleu `text/secondary` | rendu Figma, et non la variable `input/label` (n° 25). |
+| Largeur | celle du conteneur | les 4 tailles sont des largeurs fixes de la grille (n° 26). |
+| États | focus, désactivé et texte saisi via les variables Figma ; erreur non faite | aucun état dessiné dans Figma (n° 27). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

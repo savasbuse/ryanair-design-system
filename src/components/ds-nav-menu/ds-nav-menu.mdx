@@ -1,0 +1,32 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-nav-menu.stories.js';
+
+<Meta of={Stories} />
+
+# ds-nav-menu
+
+Menu déroulant de l'en-tête.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Trois composants : `supplément de voyage` (116:3004, propriété `click`), `Menu suppléments de voyage` (116:3143) et `Menu explorer nos offres` (116:3271) (propriété `Property 1`).
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Fusion | un seul composant avec `property-1` (ouvert) et `click` (apparence) | même comportement dans les trois composants Figma (n° 49). |
+| Ouverture | au clic, Échap pour fermer | accessible au clavier ; interaction Figma non lue (n° 53). |
+| Zone `label` | image à la place du texte (drapeau) | pour le choix de langue de l'en-tête (n° 61). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

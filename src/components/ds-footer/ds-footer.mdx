@@ -1,0 +1,33 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-footer.stories.js';
+
+<Meta of={Stories} />
+
+# ds-footer
+
+Pied de page : bandeau application, liens, réseaux sociaux, mentions et copyright.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Cadre `footer` (88:1968) de la maquette ACCUEIL : ce n'est pas un composant Figma.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Composant | `ds-footer` + `ds-footer-column` | pour assembler la page uniquement avec des `ds-*` (n° 79). |
+| Fonds | nouveaux sémantiques `background.highlight` et `background.deep` | Figma utilise des couleurs d'action comme fonds (n° 80). |
+| Valeurs en dur | reprises en tokens ou arrondies | visuel des téléphones, colonnes, marges (n° 81-82). |
+| Images | gardées telles quelles | 0,7 et 1,8 Mo : versions allégées à décider (n° 84). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

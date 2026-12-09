@@ -13,7 +13,7 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 
 > Le 2026-12-09, le designer a répondu « on s'en fout, go » aux questions de structure (3 à 10) : j'ai appliqué mes propositions. Elles restent listées ci-dessous pour être revues plus tard.
 
-- **Toutes les `$description` sémantiques valent « À justifier »** (62 tokens : `color.*`, `text.*`, `space.*`, `shape.*`, `size.*`), faute de principes de marque. Chacune décrit le rôle observé dans Figma, mais aucune ne cite de principe.
+- **Toutes les `$description` sémantiques valent « À justifier »** (86 tokens au total après la Phase 3 : `color.*`, `text.*`, `space.*`, `shape.*`, `size.*`, `border.*`), faute de principes de marque. Chacune décrit le rôle observé dans Figma, mais aucune ne cite de principe.
 - **Identité `avant` absente** : le dossier `tokens/brands/avant/` est vide, donc `build/avant.css` n'est pas généré. Quand le mode `avant` existera dans Figma, il suffira d'y écrire les valeurs ; rien d'autre ne changera.
 - **Police Bilo** : aucun fichier de police n'est fourni. Le navigateur affichera une police de remplacement tant que Bilo n'est pas chargée. Où récupérer les fichiers (Adobe Fonts ?) et sous quelle licence ?
 - **Noms proposés** (à valider) : `color.noir`, `color.blanc`, `color.gris.50` (valeurs brutes de Figma remontées en primitifs) ; `color.feedback.disabled-strong` (pour `input/disabled/bg`) ; `space.2xs → xl`, `shape.corner.small·medium·full`, `size.control.small·base·large`.
@@ -152,3 +152,31 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 84. ⚠️ **Poids des images** : les deux captures de téléphone font 0,7 et 1,8 Mo (1596×3212px) pour un affichage de 190px de large. Je les ai gardées telles quelles (fichiers Figma) : faut-il des versions allégées ?
 85. **Texte en capitales** : le texte du bandeau a `text-transform: capitalize` dans Figma (« Votre Carte D'embarquement Est À Portée… »). Je l'ai gardé ; c'est moins lisible. À retirer ?
 86. **Contenu** : textes Figma repris, avec les espaces superflus supprimés. Les liens n'ont pas de destination dans Figma (`href="#"`).
+
+## Phase 4 : violations d'accessibilité (contraste)
+
+Audit axe-core (moteur de l'addon a11y), règles WCAG 2.1 A et AA, sur les 48 stories, le 2026-12-09. **Aucune autre violation que le contraste.** Aucun token n'a été corrigé : pour chaque ligne, il faut décider **s'il faut corriger le sémantique ou le primitif, et au nom de quel principe** (principes encore à fournir).
+
+### Identité `apres`
+
+| # | Où | Texte / fond | Contraste (requis) | Tokens en cause |
+|---|---|---|---|---|
+| A1 | `ds-button` primary, survol (3 tailles) | `#258eff` sur `#f9eb8f` | 2,7:1 (4,5:1) | `button.primary.text-hover` → `action.secondary-hover` (Bleu/500) sur `button.primary.bg-hover` → `action.primary-hover` (yellow/200) |
+| A2 | `ds-button` secondary, survol (3 tailles) | `#f9eb8f` sur `#258eff` | 2,7:1 (4,5:1) | `button.secondry.text-hover` → `action.primary-hover` sur `button.secondry.bg-hover` → `action.secondary-hover` |
+| A3 | `ds-button` tertiary, survol (3 tailles) | `#258eff` sur blanc | 3,28:1 (4,5:1) ; ≈ 3:1 sur le fond de page `#f4f4f4` | `button.tertiary.text-hover` → `action.secondary-hover` (Bleu/500) |
+| A4 | `ds-button` secondary, error (3 tailles) | `#dbdbdb` sur `#e86767` | 2,3:1 (4,5:1) | `button.secondry.text-error` → `feedback.disabled` (Gris/200) sur `action.erro-secondary` (Rouge/300) |
+| A5 | `ds-tile` Variant2 (survol) | `#0e72ff` sur `#f9eb8f` | 3,55:1 (4,5:1) | `tile.text-hover` → `text.hover` (Bleu/600) sur `tile.bg-hover` → `action.primary-hover` (yellow/200) |
+| A6 | `ds-filters` ouvert et `ds-range` : titres, libellés, bornes | blanc sur `#f1c931` | **1,59:1** (4,5:1) | `filters.panel.text` et `range.text` → `text.inverse` sur `filters.bg` → `action.primary` (yellow/400) |
+| A7 | `ds-footer`, bandeau application : texte et lien | blanc sur `#258eff` | 3,28:1 (4,5:1) | `footer.app.text` → `text.inverse` sur `footer.app.bg` → `background.highlight` (Bleu/500). Le titre (24px gras) passe : 3:1 suffit pour un grand texte. |
+
+Questions :
+- **A1, A2, A3, A5** : la famille « survol » repose sur Bleu/500-600 et yellow/200, trop proches en luminosité. Faut-il corriger les **primitifs** (assombrir Bleu/500, par exemple) ou changer les **sémantiques** de survol (pointer vers Bleu/800 – 950) ?
+- **A4** : faut-il un texte foncé sur le rouge clair (sémantique `button.secondry.text-error` → `text.default` ?), ou un rouge plus foncé (primitif) ?
+- **A6** : texte bleu `text/secondary` (4,8:1 sur ce jaune) ou noir `text/default` (13,1:1) ? C'est le cas le plus grave.
+- **A7** : texte bleu nuit sur bleu clair, ou bandeau plus foncé ?
+
+Hors règle : les états **désactivés** sont exemptés par les WCAG, mais leurs contrastes restent faibles (par exemple `#434343` sur `#dbdbdb` pour le tertiary désactivé sur fond clair). À garder en tête si le principe de lisibilité s'applique aussi aux éléments inactifs.
+
+### Identité `avant`
+
+**Non auditée** : aucune valeur dans Figma (`tokens/brands/avant/` vide, pas de `build/avant.css`). L'audit sera relancé dès que le mode `avant` existera.

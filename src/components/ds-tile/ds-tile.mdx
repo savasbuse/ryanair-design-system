@@ -1,0 +1,33 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-tile.stories.js';
+
+<Meta of={Stories} />
+
+# ds-tile
+
+Tuile d'accès rapide (Mes réservations, Infos trafique).
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `mes réservations` (137:3451) : propriété `click` (Default, Variant2, Variant3).
+- Libellé Sub Heading 20/28, icône de 42px.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| `Variant2` / `Variant3` | survol / pressé | d'après les couleurs (n° 35). |
+| Valeurs en dur | reliées aux tokens de même valeur | fond pressé `#f1c931`, arrondi 12px (n° 36). |
+| Icône | une seule icône en `currentColor` | Figma a deux SVG identiques de couleurs différentes (n° 39). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

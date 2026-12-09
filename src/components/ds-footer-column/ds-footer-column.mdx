@@ -1,0 +1,30 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-footer-column.stories.js';
+
+<Meta of={Stories} />
+
+# ds-footer-column
+
+Colonne de liens du pied de page.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Calques des colonnes du cadre `footer` (101:2912, 101:2913, 101:2917) : titre Header jaune, liens Bilo 16 blancs.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Composant | créé pour styler titre et liens sans CSS dans la page | les styles ne traversent pas le Shadow DOM du pied de page (n° 79). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

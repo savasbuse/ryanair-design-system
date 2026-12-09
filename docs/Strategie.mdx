@@ -1,0 +1,33 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Documentation/Stratégie" />
+
+# Stratégie
+
+> ⚠️ **Contenu à fournir par le designer.** `CLAUDE.md` désigne le fichier Figma comme source de la stratégie et des principes, mais les pages lues n'en contiennent pas (la page `PPT` du fichier n'a pas été lue). Rien n'est inventé ici : chaque section indique ce qui manque. Voir `DECISIONS-MANQUANTES.md`, point 2.
+
+## Positionnement
+
+_À fournir._ À qui s'adresse RYANAIR, et comment la marque veut-elle être perçue ?
+
+## Raison du rebranding
+
+_À fournir._ Pourquoi passer de l'identité `avant` à l'identité `apres` ? Qu'est-ce qui ne fonctionnait plus ?
+
+État actuel : le fichier Figma ne contient que l'identité **`apres`** (bleu `#0d49c0`, jaune `#f1c931`, police Bilo). Les valeurs de l'identité `avant` restent à fournir.
+
+## Principes de marque
+
+_À fournir._ Les principes servent à justifier chaque token sémantique (champ `$description`). Tant qu'ils manquent, les 86 tokens sémantiques portent la mention « À justifier ».
+
+Une fois rédigés, chaque principe devrait avoir un nom court (cité dans les descriptions des tokens), une phrase d'explication et un exemple concret dans la page ACCUEIL.
+
+## Règles du système (déjà en vigueur)
+
+Ces règles viennent de `CLAUDE.md` ; ce sont des règles de construction, pas des principes de marque.
+
+1. **Un rebranding ne modifie aucun composant.** Si changer d'identité oblige à toucher un composant, c'est qu'une décision n'est pas encore remontée au bon niveau de tokens.
+2. **Trois niveaux de tokens** : un primitif porte une valeur, un sémantique porte une intention et pointe vers un primitif, un token de composant pointe vers un sémantique.
+3. **Le CSS d'un composant n'utilise que des tokens de composant ou sémantiques** : ni valeur en dur, ni primitif. `npm run check:tokens` le vérifie.
+4. **Les décisions de design appartiennent au designer** : les écarts et arbitrages sont listés dans `DECISIONS-MANQUANTES.md` et résumés dans la section « Décisions » de chaque composant.
+5. **Figma fait foi** pour les variables et les composants ; s'il contredit un principe (par exemple un contraste insuffisant), le conflit est signalé, pas tranché.

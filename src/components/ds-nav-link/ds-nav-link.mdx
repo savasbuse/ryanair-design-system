@@ -1,0 +1,31 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-nav-link.stories.js';
+
+<Meta of={Stories} />
+
+# ds-nav-link
+
+Lien texte des menus.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `texte menu burger` (116:3053) : propriété `Property 1` (Default, Variant2).
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| `Variant2` | survol et focus clavier | hypothèse : l'interaction de prototype n'a pas pu être lue (n° 46). |
+| Grossissement au survol | gardé (16 → 18px) | fidèle à Figma, mais la mise en page « saute » (n° 47). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

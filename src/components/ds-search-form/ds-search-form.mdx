@@ -1,0 +1,33 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-search-form.stories.js';
+
+<Meta of={Stories} />
+
+# ds-search-form
+
+Formulaire de recherche de vols, voitures et hôtels.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Composant `réservation_recherche` (121:3730) : propriété `réservation` (avion_a/r, avion_aller simple, voiture_1, voiture_2, hotel).
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Variantes | pilotées par les choix de l'utilisateur, valeurs conservées | les variantes Figma décrivent ces choix (n° 66). |
+| Cases à cocher | mode `toggle` de `ds-radio` | Figma dessine des options indépendantes comme des radios (n° 67). |
+| Textes | ceux de Figma ; coquilles corrigées | certains libellés sont à vérifier (n° 68-69). |
+| Inversion | bouton fonctionnel qui échange départ et arrivée | dessiné dans Figma (n° 71). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.

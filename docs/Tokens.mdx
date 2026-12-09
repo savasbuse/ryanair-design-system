@@ -1,0 +1,78 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { LIGNES, NIVEAUX, IDENTITES, estCouleur } from './tokens-data.js';
+
+<Meta title="Documentation/Tokens" />
+
+export const Valeur = ({ v }) =>
+  v == null ? (
+    <span style={{ color: '#767676' }}>—</span>
+  ) : (
+    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, whiteSpace: 'nowrap' }}>
+      {estCouleur(v) && (
+        <span style={{ width: 16, height: 16, borderRadius: 4, background: v, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.2)' }} />
+      )}
+      <code>{v}</code>
+    </span>
+  );
+
+export const Tableau = ({ niveau }) => {
+  const lignes = LIGNES.filter((l) => l.niveau === niveau);
+  return (
+    <table style={{ width: '100%', fontSize: 13 }}>
+      <thead>
+        <tr>
+          <th>Variable CSS</th>
+          <th>Référence</th>
+          <th>Valeur avant</th>
+          <th>Valeur après</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        {lignes.map((l) => (
+          <tr key={l.nom}>
+            <td><code>{l.nom}</code></td>
+            <td>{l.reference ? <code>{l.reference}</code> : ''}</td>
+            <td><Valeur v={l.avant} /></td>
+            <td><Valeur v={l.apres} /></td>
+            <td>{l.description}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+};
+
+# Tokens
+
+Ce tableau est **généré depuis les fichiers** `tokens/**/*.tokens.json`, via Style Dictionary (`npm run tokens` produit `build/tokens-<identité>.json`). Il ne s'édite pas à la main.
+
+Les deux identités utilisent **les mêmes noms de variables** ; seules les valeurs changent.
+
+{IDENTITES.filter((i) => !i.disponible).length > 0 && (
+  <p style={{ padding: 12, borderRadius: 8, background: '#fff4ce' }}>
+    ⚠️ Identité(s) sans valeurs : {IDENTITES.filter((i) => !i.disponible).map((i) => i.id).join(', ')}.
+    Le fichier Figma n'a qu'un mode (« Mode 1 » = <code>apres</code>) : la colonne « avant » restera vide
+    tant que <code>tokens/brands/avant/</code> est vide (voir <code>DECISIONS-MANQUANTES.md</code>).
+  </p>
+)}
+
+<p>{LIGNES.length} tokens : {NIVEAUX.map((n) => `${LIGNES.filter((l) => l.niveau === n.id).length} ${n.titre.toLowerCase()}`).join(', ')}.</p>
+
+## Sémantiques
+
+Les intentions, utilisées par les composants. Chaque description dit le pourquoi ; « À justifier » signale qu'il manque le principe de marque.
+
+<Tableau niveau="semantique" />
+
+## Composants
+
+Un token par décision de composant. Il pointe vers un sémantique ; sa description cite la liaison Figma d'origine.
+
+<Tableau niveau="composant" />
+
+## Primitifs
+
+Les valeurs brutes. Les couleurs et la police sont propres à chaque identité (`tokens/brands/<identité>/`) ; tailles, échelles et graisses sont communes (`tokens/primitives/`).
+
+<Tableau niveau="primitif" />

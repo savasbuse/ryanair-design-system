@@ -1,0 +1,3690 @@
+[
+  {
+    "nom": "--radius-sm",
+    "chemin": "radius.sm",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "4px",
+    "description": ""
+  },
+  {
+    "nom": "--radius-md",
+    "chemin": "radius.md",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "12px",
+    "description": ""
+  },
+  {
+    "nom": "--radius-full",
+    "chemin": "radius.full",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "999px",
+    "description": ""
+  },
+  {
+    "nom": "--space-4",
+    "chemin": "space.4",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "4px",
+    "description": ""
+  },
+  {
+    "nom": "--space-8",
+    "chemin": "space.8",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "8px",
+    "description": ""
+  },
+  {
+    "nom": "--space-12",
+    "chemin": "space.12",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "12px",
+    "description": ""
+  },
+  {
+    "nom": "--space-16",
+    "chemin": "space.16",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "16px",
+    "description": ""
+  },
+  {
+    "nom": "--space-24",
+    "chemin": "space.24",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "24px",
+    "description": ""
+  },
+  {
+    "nom": "--space-32",
+    "chemin": "space.32",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "32px",
+    "description": ""
+  },
+  {
+    "nom": "--space-2xs",
+    "chemin": "space.2xs",
+    "niveau": "semantique",
+    "reference": "{space.4}",
+    "valeur": "4px",
+    "description": "À justifier. Rôle observé dans Figma : espacement 4px (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--space-xs",
+    "chemin": "space.xs",
+    "niveau": "semantique",
+    "reference": "{space.8}",
+    "valeur": "8px",
+    "description": "À justifier. Rôle observé dans Figma : espacement 8px (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--space-s",
+    "chemin": "space.s",
+    "niveau": "semantique",
+    "reference": "{space.12}",
+    "valeur": "12px",
+    "description": "À justifier. Rôle observé dans Figma : espacement 12px (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--space-m",
+    "chemin": "space.m",
+    "niveau": "semantique",
+    "reference": "{space.16}",
+    "valeur": "16px",
+    "description": "À justifier. Rôle observé dans Figma : espacement 16px (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--space-l",
+    "chemin": "space.l",
+    "niveau": "semantique",
+    "reference": "{space.24}",
+    "valeur": "24px",
+    "description": "À justifier. Rôle observé dans Figma : espacement 24px (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--space-xl",
+    "chemin": "space.xl",
+    "niveau": "semantique",
+    "reference": "{space.32}",
+    "valeur": "32px",
+    "description": "À justifier. Rôle observé dans Figma : espacement 32px (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--height-large",
+    "chemin": "height.large",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "54px",
+    "description": ""
+  },
+  {
+    "nom": "--height-base",
+    "chemin": "height.base",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "48px",
+    "description": ""
+  },
+  {
+    "nom": "--height-small",
+    "chemin": "height.small",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "40px",
+    "description": ""
+  },
+  {
+    "nom": "--border-width-1",
+    "chemin": "border-width.1",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "1px",
+    "description": "Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Bordure des barres de curseur."
+  },
+  {
+    "nom": "--border-width-2",
+    "chemin": "border-width.2",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "2px",
+    "description": "Valeur brute trouvée dans Figma (trait du cercle de `bouton`, 121:3171). Aucune variable Figma."
+  },
+  {
+    "nom": "--media-140",
+    "chemin": "media.140",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "140px",
+    "description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. Image de 139×140, arrondie à 140×140."
+  },
+  {
+    "nom": "--media-180",
+    "chemin": "media.180",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "180px",
+    "description": "Valeur brute trouvée dans Figma (hauteur de l'image de Card, 145:2585). Aucune variable Figma."
+  },
+  {
+    "nom": "--column-158",
+    "chemin": "column.158",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "158px",
+    "description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
+  },
+  {
+    "nom": "--column-179",
+    "chemin": "column.179",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "179px",
+    "description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
+  },
+  {
+    "nom": "--column-186",
+    "chemin": "column.186",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "186px",
+    "description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
+  },
+  {
+    "nom": "--column-269",
+    "chemin": "column.269",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "269px",
+    "description": "Valeur brute trouvée dans Figma. Aucune variable Figma. Colonnes de liens du pied de page (101:2912)."
+  },
+  {
+    "nom": "--column-310",
+    "chemin": "column.310",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "310px",
+    "description": "Valeur brute trouvée dans Figma. Aucune variable Figma. Colonne « Aide » du pied de page (101:2917)."
+  },
+  {
+    "nom": "--column-396",
+    "chemin": "column.396",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "396px",
+    "description": "Valeur brute trouvée dans Figma. Aucune variable Figma. Texte du bandeau application (88:2863)."
+  },
+  {
+    "nom": "--slider-9",
+    "chemin": "slider.9",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "9px",
+    "description": "Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Hauteur de barre et diamètre de poignée."
+  },
+  {
+    "nom": "--illustration-39",
+    "chemin": "illustration.39",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "39px",
+    "description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Décalage vertical du second téléphone."
+  },
+  {
+    "nom": "--illustration-95",
+    "chemin": "illustration.95",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "95px",
+    "description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Décalage horizontal du second téléphone."
+  },
+  {
+    "nom": "--illustration-115",
+    "chemin": "illustration.115",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "115px",
+    "description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Dépassement au-dessus du bandeau."
+  },
+  {
+    "nom": "--illustration-190",
+    "chemin": "illustration.190",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "190px",
+    "description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur d'un téléphone."
+  },
+  {
+    "nom": "--illustration-285",
+    "chemin": "illustration.285",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "285px",
+    "description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur du visuel."
+  },
+  {
+    "nom": "--font-size-scale-01",
+    "chemin": "font.size.scale-01",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "16px",
+    "description": ""
+  },
+  {
+    "nom": "--font-size-scale-02",
+    "chemin": "font.size.scale-02",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "18px",
+    "description": ""
+  },
+  {
+    "nom": "--font-size-scale-03",
+    "chemin": "font.size.scale-03",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "20px",
+    "description": ""
+  },
+  {
+    "nom": "--font-size-scale-04",
+    "chemin": "font.size.scale-04",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "24px",
+    "description": ""
+  },
+  {
+    "nom": "--font-size-scale-05",
+    "chemin": "font.size.scale-05",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "32px",
+    "description": ""
+  },
+  {
+    "nom": "--font-size-scale-06",
+    "chemin": "font.size.scale-06",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "48px",
+    "description": ""
+  },
+  {
+    "nom": "--font-size-scale-07",
+    "chemin": "font.size.scale-07",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "64px",
+    "description": ""
+  },
+  {
+    "nom": "--font-line-height-lh-01",
+    "chemin": "font.line-height.lh-01",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "24px",
+    "description": ""
+  },
+  {
+    "nom": "--font-line-height-lh-02",
+    "chemin": "font.line-height.lh-02",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "28px",
+    "description": ""
+  },
+  {
+    "nom": "--font-line-height-lh-03",
+    "chemin": "font.line-height.lh-03",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "32px",
+    "description": ""
+  },
+  {
+    "nom": "--font-line-height-lh-04",
+    "chemin": "font.line-height.lh-04",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "40px",
+    "description": ""
+  },
+  {
+    "nom": "--font-line-height-lh-05",
+    "chemin": "font.line-height.lh-05",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "56px",
+    "description": ""
+  },
+  {
+    "nom": "--font-line-height-lh-06",
+    "chemin": "font.line-height.lh-06",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "72px",
+    "description": ""
+  },
+  {
+    "nom": "--font-weight-extra-bold",
+    "chemin": "font.weight.extra-bold",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": 800,
+    "description": "Figma : ExtraBold"
+  },
+  {
+    "nom": "--font-weight-bold",
+    "chemin": "font.weight.bold",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": 700,
+    "description": "Figma : Bold"
+  },
+  {
+    "nom": "--font-weight-medium",
+    "chemin": "font.weight.medium",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": 500,
+    "description": "Figma : Medium"
+  },
+  {
+    "nom": "--font-weight-regular",
+    "chemin": "font.weight.regular",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--font-style-italic",
+    "chemin": "font.style.italic",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "italic",
+    "description": "Figma : Italic (rangé dans les graisses, c’est un style)"
+  },
+  {
+    "nom": "--font-family-bilo",
+    "chemin": "font.family.bilo",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "Bilo",
+    "description": ""
+  },
+  {
+    "nom": "--color-vert-300",
+    "chemin": "color.vert.300",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#aff298",
+    "description": ""
+  },
+  {
+    "nom": "--color-vert-500",
+    "chemin": "color.vert.500",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#61d739",
+    "description": ""
+  },
+  {
+    "nom": "--color-vert-700",
+    "chemin": "color.vert.700",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#37a711",
+    "description": ""
+  },
+  {
+    "nom": "--color-violet-300",
+    "chemin": "color.violet.300",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#dc62f1",
+    "description": ""
+  },
+  {
+    "nom": "--color-violet-500",
+    "chemin": "color.violet.500",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#9e13b6",
+    "description": ""
+  },
+  {
+    "nom": "--color-violet-700",
+    "chemin": "color.violet.700",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#910fa8",
+    "description": ""
+  },
+  {
+    "nom": "--color-gris-50",
+    "chemin": "color.gris.50",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#f4f4f4",
+    "description": "Valeur brute trouvée dans un token sémantique Figma (#f4f4f4), remontée en primitif. Nom provisoire."
+  },
+  {
+    "nom": "--color-gris-100",
+    "chemin": "color.gris.100",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#e9e9e9",
+    "description": ""
+  },
+  {
+    "nom": "--color-gris-200",
+    "chemin": "color.gris.200",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#dbdbdb",
+    "description": ""
+  },
+  {
+    "nom": "--color-gris-300",
+    "chemin": "color.gris.300",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#afaeae",
+    "description": ""
+  },
+  {
+    "nom": "--color-gris-500",
+    "chemin": "color.gris.500",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#434343",
+    "description": ""
+  },
+  {
+    "nom": "--color-rouge-300",
+    "chemin": "color.rouge.300",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#e86767",
+    "description": ""
+  },
+  {
+    "nom": "--color-rouge-500",
+    "chemin": "color.rouge.500",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#df0505",
+    "description": ""
+  },
+  {
+    "nom": "--color-rouge-700",
+    "chemin": "color.rouge.700",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#820202",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-50",
+    "chemin": "color.bleu.50",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#edf7ff",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-100",
+    "chemin": "color.bleu.100",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#d7ecff",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-200",
+    "chemin": "color.bleu.200",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#b8dfff",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-300",
+    "chemin": "color.bleu.300",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#87ccff",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-400",
+    "chemin": "color.bleu.400",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#4eafff",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-500",
+    "chemin": "color.bleu.500",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#258eff",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-600",
+    "chemin": "color.bleu.600",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#0e72ff",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-700",
+    "chemin": "color.bleu.700",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#075bee",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-800",
+    "chemin": "color.bleu.800",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#0d49c0",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-900",
+    "chemin": "color.bleu.900",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#114197",
+    "description": ""
+  },
+  {
+    "nom": "--color-bleu-950",
+    "chemin": "color.bleu.950",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#10295b",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-50",
+    "chemin": "color.yellow.50",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#fdfbe9",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-100",
+    "chemin": "color.yellow.100",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#fbf6c6",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-200",
+    "chemin": "color.yellow.200",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#f9eb8f",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-300",
+    "chemin": "color.yellow.300",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#f5d94f",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-400",
+    "chemin": "color.yellow.400",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#f1c931",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-500",
+    "chemin": "color.yellow.500",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#e0ac12",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-600",
+    "chemin": "color.yellow.600",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#c1850d",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-700",
+    "chemin": "color.yellow.700",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#9a600e",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-800",
+    "chemin": "color.yellow.800",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#804c13",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-900",
+    "chemin": "color.yellow.900",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#6d3f16",
+    "description": ""
+  },
+  {
+    "nom": "--color-yellow-950",
+    "chemin": "color.yellow.950",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#3f2009",
+    "description": ""
+  },
+  {
+    "nom": "--color-noir",
+    "chemin": "color.noir",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#000000",
+    "description": "Valeur brute trouvée dans un token sémantique Figma (#000000), remontée en primitif. Nom provisoire."
+  },
+  {
+    "nom": "--color-blanc",
+    "chemin": "color.blanc",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "#ffffff",
+    "description": "Valeur brute trouvée dans un token sémantique Figma (#ffffff), remontée en primitif. Nom provisoire."
+  },
+  {
+    "nom": "--color-feedback-error",
+    "chemin": "color.feedback.error",
+    "niveau": "semantique",
+    "reference": "{color.rouge.500}",
+    "valeur": "#df0505",
+    "description": "À justifier. Rôle observé dans Figma : signaler une erreur."
+  },
+  {
+    "nom": "--color-feedback-success",
+    "chemin": "color.feedback.success",
+    "niveau": "semantique",
+    "reference": "{color.vert.500}",
+    "valeur": "#61d739",
+    "description": "À justifier. Rôle observé dans Figma : signaler un succès."
+  },
+  {
+    "nom": "--color-feedback-disabled",
+    "chemin": "color.feedback.disabled",
+    "niveau": "semantique",
+    "reference": "{color.gris.200}",
+    "valeur": "#dbdbdb",
+    "description": "À justifier. Rôle observé dans Figma : fond d’un élément désactivé."
+  },
+  {
+    "nom": "--color-feedback-focus",
+    "chemin": "color.feedback.focus",
+    "niveau": "semantique",
+    "reference": "{color.violet.500}",
+    "valeur": "#9e13b6",
+    "description": "À justifier. Rôle observé dans Figma : contour de focus."
+  },
+  {
+    "nom": "--color-feedback-disabled-strong",
+    "chemin": "color.feedback.disabled-strong",
+    "niveau": "semantique",
+    "reference": "{color.gris.300}",
+    "valeur": "#afaeae",
+    "description": "À justifier. Rôle observé dans Figma : fond d’un champ désactivé. Ajouté : Figma pointait input/disabled/bg directement sur Gris/300."
+  },
+  {
+    "nom": "--color-text-default",
+    "chemin": "color.text.default",
+    "niveau": "semantique",
+    "reference": "{color.noir}",
+    "valeur": "#000000",
+    "description": "À justifier. Rôle observé dans Figma : texte courant."
+  },
+  {
+    "nom": "--color-text-secondary",
+    "chemin": "color.text.secondary",
+    "niveau": "semantique",
+    "reference": "{color.bleu.800}",
+    "valeur": "#0d49c0",
+    "description": "À justifier. Rôle observé dans Figma : texte d’accent bleu (titres, libellés de boutons jaunes)."
+  },
+  {
+    "nom": "--color-text-brand",
+    "chemin": "color.text.brand",
+    "niveau": "semantique",
+    "reference": "{color.yellow.400}",
+    "valeur": "#f1c931",
+    "description": "À justifier. Rôle observé dans Figma : texte jaune de marque sur fond bleu."
+  },
+  {
+    "nom": "--color-text-inverse",
+    "chemin": "color.text.inverse",
+    "niveau": "semantique",
+    "reference": "{color.blanc}",
+    "valeur": "#ffffff",
+    "description": "À justifier. Rôle observé dans Figma : texte sur fond foncé."
+  },
+  {
+    "nom": "--color-text-link",
+    "chemin": "color.text.link",
+    "niveau": "semantique",
+    "reference": "{color.bleu.500}",
+    "valeur": "#258eff",
+    "description": "À justifier. Rôle observé dans Figma : liens."
+  },
+  {
+    "nom": "--color-text-hover",
+    "chemin": "color.text.hover",
+    "niveau": "semantique",
+    "reference": "{color.bleu.600}",
+    "valeur": "#0e72ff",
+    "description": "À justifier. Rôle observé dans Figma : lien survolé."
+  },
+  {
+    "nom": "--color-text-disabled",
+    "chemin": "color.text.disabled",
+    "niveau": "semantique",
+    "reference": "{color.gris.500}",
+    "valeur": "#434343",
+    "description": "À justifier. Rôle observé dans Figma : texte désactivé ou indicatif."
+  },
+  {
+    "nom": "--color-background-default",
+    "chemin": "color.background.default",
+    "niveau": "semantique",
+    "reference": "{color.gris.50}",
+    "valeur": "#f4f4f4",
+    "description": "À justifier. Rôle observé dans Figma : fond de page et de champ."
+  },
+  {
+    "nom": "--color-background-brand",
+    "chemin": "color.background.brand",
+    "niveau": "semantique",
+    "reference": "{color.bleu.800}",
+    "valeur": "#0d49c0",
+    "description": "À justifier. Rôle observé dans Figma : fond bleu de marque (header, réservation, cartes)."
+  },
+  {
+    "nom": "--color-background-dark",
+    "chemin": "color.background.dark",
+    "niveau": "semantique",
+    "reference": "{color.noir}",
+    "valeur": "#000000",
+    "description": "À justifier. Rôle observé dans Figma : fond foncé, bordure de champ."
+  },
+  {
+    "nom": "--color-background-surface",
+    "chemin": "color.background.surface",
+    "niveau": "semantique",
+    "reference": "{color.blanc}",
+    "valeur": "#ffffff",
+    "description": "À justifier. Rôle observé dans Figma : fond blanc des champs (valeur en dur « white », non liée à une variable). Nom proposé."
+  },
+  {
+    "nom": "--color-background-accent",
+    "chemin": "color.background.accent",
+    "niveau": "semantique",
+    "reference": "{color.yellow.400}",
+    "valeur": "#f1c931",
+    "description": "À justifier. Rôle observé dans Figma : fond jaune du formulaire de recherche (lié à text/brand, une couleur de texte). Nom proposé."
+  },
+  {
+    "nom": "--color-background-highlight",
+    "chemin": "color.background.highlight",
+    "niveau": "semantique",
+    "reference": "{color.bleu.500}",
+    "valeur": "#258eff",
+    "description": "À justifier. Rôle observé dans Figma : bandeau « Télécharger notre application » (lié à action/secondary-hover, une couleur d'action). Nom proposé."
+  },
+  {
+    "nom": "--color-background-deep",
+    "chemin": "color.background.deep",
+    "niveau": "semantique",
+    "reference": "{color.bleu.950}",
+    "valeur": "#10295b",
+    "description": "À justifier. Rôle observé dans Figma : fond sombre du pied de page (lié à action/secondary-press, une couleur d'action). Nom proposé."
+  },
+  {
+    "nom": "--color-action-primary",
+    "chemin": "color.action.primary",
+    "niveau": "semantique",
+    "reference": "{color.yellow.400}",
+    "valeur": "#f1c931",
+    "description": "À justifier. Rôle observé dans Figma : action principale (bouton jaune)."
+  },
+  {
+    "nom": "--color-action-primary-hover",
+    "chemin": "color.action.primary-hover",
+    "niveau": "semantique",
+    "reference": "{color.yellow.200}",
+    "valeur": "#f9eb8f",
+    "description": "À justifier. Rôle observé dans Figma : action principale survolée."
+  },
+  {
+    "nom": "--color-action-primary-press",
+    "chemin": "color.action.primary-press",
+    "niveau": "semantique",
+    "reference": "{color.yellow.600}",
+    "valeur": "#c1850d",
+    "description": "À justifier. Rôle observé dans Figma : action principale pressée."
+  },
+  {
+    "nom": "--color-action-secondary",
+    "chemin": "color.action.secondary",
+    "niveau": "semantique",
+    "reference": "{color.bleu.800}",
+    "valeur": "#0d49c0",
+    "description": "À justifier. Rôle observé dans Figma : action secondaire (bouton bleu)."
+  },
+  {
+    "nom": "--color-action-secondary-hover",
+    "chemin": "color.action.secondary-hover",
+    "niveau": "semantique",
+    "reference": "{color.bleu.500}",
+    "valeur": "#258eff",
+    "description": "À justifier. Rôle observé dans Figma : action secondaire survolée."
+  },
+  {
+    "nom": "--color-action-secondary-press",
+    "chemin": "color.action.secondary-press",
+    "niveau": "semantique",
+    "reference": "{color.bleu.950}",
+    "valeur": "#10295b",
+    "description": "À justifier. Rôle observé dans Figma : action secondaire pressée."
+  },
+  {
+    "nom": "--color-action-erro-secondary",
+    "chemin": "color.action.erro-secondary",
+    "niveau": "semantique",
+    "reference": "{color.rouge.300}",
+    "valeur": "#e86767",
+    "description": "À justifier. Rôle observé dans Figma : bouton secondaire en erreur."
+  },
+  {
+    "nom": "--color-border-on-brand",
+    "chemin": "color.border.on-brand",
+    "niveau": "semantique",
+    "reference": "{color.bleu.500}",
+    "valeur": "#258eff",
+    "description": "À justifier. Rôle observé dans Figma : séparateurs verticaux sur le fond bleu de l'en-tête (#258EFF en dur dans le SVG). Nom proposé."
+  },
+  {
+    "nom": "--color-border-inverse",
+    "chemin": "color.border.inverse",
+    "niveau": "semantique",
+    "reference": "{color.blanc}",
+    "valeur": "#ffffff",
+    "description": "À justifier. Rôle observé dans Figma : traits blancs du pied de page (border-white en dur). Nom proposé."
+  },
+  {
+    "nom": "--shape-corner-small",
+    "chemin": "shape.corner.small",
+    "niveau": "semantique",
+    "reference": "{radius.sm}",
+    "valeur": "4px",
+    "description": "À justifier. Rôle observé dans Figma : arrondi radius/sm (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--shape-corner-medium",
+    "chemin": "shape.corner.medium",
+    "niveau": "semantique",
+    "reference": "{radius.md}",
+    "valeur": "12px",
+    "description": "À justifier. Rôle observé dans Figma : arrondi radius/md (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--shape-corner-full",
+    "chemin": "shape.corner.full",
+    "niveau": "semantique",
+    "reference": "{radius.full}",
+    "valeur": "999px",
+    "description": "À justifier. Rôle observé dans Figma : arrondi radius/full (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--size-control-small",
+    "chemin": "size.control.small",
+    "niveau": "semantique",
+    "reference": "{height.small}",
+    "valeur": "40px",
+    "description": "À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/small (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--size-control-base",
+    "chemin": "size.control.base",
+    "niveau": "semantique",
+    "reference": "{height.base}",
+    "valeur": "48px",
+    "description": "À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/base (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--size-control-large",
+    "chemin": "size.control.large",
+    "niveau": "semantique",
+    "reference": "{height.large}",
+    "valeur": "54px",
+    "description": "À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/large (niveau absent de Figma, nom proposé)."
+  },
+  {
+    "nom": "--size-icon-m",
+    "chemin": "size.icon.m",
+    "niveau": "semantique",
+    "reference": "{space.24}",
+    "valeur": "24px",
+    "description": "À justifier. Rôle observé dans Figma : cercle du radio, 24px en dur dans Figma (égal à space/24). Nom proposé."
+  },
+  {
+    "nom": "--size-media-card",
+    "chemin": "size.media.card",
+    "niveau": "semantique",
+    "reference": "{media.180}",
+    "valeur": "180px",
+    "description": "À justifier. Rôle observé dans Figma : hauteur de l'image des cartes, 180px en dur. Nom proposé."
+  },
+  {
+    "nom": "--size-media-thumbnail",
+    "chemin": "size.media.thumbnail",
+    "niveau": "semantique",
+    "reference": "{media.140}",
+    "valeur": "140px",
+    "description": "À justifier. Rôle observé dans Figma : vignette photo des offres. Nom proposé."
+  },
+  {
+    "nom": "--size-column-s",
+    "chemin": "size.column.s",
+    "niveau": "semantique",
+    "reference": "{column.158}",
+    "valeur": "158px",
+    "description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (158px). Nom proposé."
+  },
+  {
+    "nom": "--size-column-m",
+    "chemin": "size.column.m",
+    "niveau": "semantique",
+    "reference": "{column.179}",
+    "valeur": "179px",
+    "description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (179px). Nom proposé."
+  },
+  {
+    "nom": "--size-column-l",
+    "chemin": "size.column.l",
+    "niveau": "semantique",
+    "reference": "{column.186}",
+    "valeur": "186px",
+    "description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (186px). Nom proposé."
+  },
+  {
+    "nom": "--size-column-xl",
+    "chemin": "size.column.xl",
+    "niveau": "semantique",
+    "reference": "{column.269}",
+    "valeur": "269px",
+    "description": "À justifier. Rôle observé dans Figma : colonne de liens du pied de page (269px). Nom proposé."
+  },
+  {
+    "nom": "--size-column-2xl",
+    "chemin": "size.column.2xl",
+    "niveau": "semantique",
+    "reference": "{column.310}",
+    "valeur": "310px",
+    "description": "À justifier. Rôle observé dans Figma : colonne de liens large du pied de page (310px). Nom proposé."
+  },
+  {
+    "nom": "--size-column-3xl",
+    "chemin": "size.column.3xl",
+    "niveau": "semantique",
+    "reference": "{column.396}",
+    "valeur": "396px",
+    "description": "À justifier. Rôle observé dans Figma : bloc de texte du bandeau application (396px). Nom proposé."
+  },
+  {
+    "nom": "--size-slider-track",
+    "chemin": "size.slider.track",
+    "niveau": "semantique",
+    "reference": "{slider.9}",
+    "valeur": "9px",
+    "description": "À justifier. Rôle observé dans Figma : hauteur de la barre d'un curseur (9px en dur). Nom proposé."
+  },
+  {
+    "nom": "--size-slider-thumb",
+    "chemin": "size.slider.thumb",
+    "niveau": "semantique",
+    "reference": "{slider.9}",
+    "valeur": "9px",
+    "description": "À justifier. Rôle observé dans Figma : diamètre de la poignée d'un curseur (9px en dur). Nom proposé."
+  },
+  {
+    "nom": "--size-illustration-width",
+    "chemin": "size.illustration.width",
+    "niveau": "semantique",
+    "reference": "{illustration.285}",
+    "valeur": "285px",
+    "description": "À justifier. Rôle observé dans Figma : largeur du visuel des téléphones. Nom proposé."
+  },
+  {
+    "nom": "--size-illustration-item",
+    "chemin": "size.illustration.item",
+    "niveau": "semantique",
+    "reference": "{illustration.190}",
+    "valeur": "190px",
+    "description": "À justifier. Rôle observé dans Figma : largeur d'un téléphone. Nom proposé."
+  },
+  {
+    "nom": "--size-illustration-overflow",
+    "chemin": "size.illustration.overflow",
+    "niveau": "semantique",
+    "reference": "{illustration.115}",
+    "valeur": "115px",
+    "description": "À justifier. Rôle observé dans Figma : dépassement du visuel au-dessus de son bandeau. Nom proposé."
+  },
+  {
+    "nom": "--size-illustration-offset-x",
+    "chemin": "size.illustration.offset-x",
+    "niveau": "semantique",
+    "reference": "{illustration.95}",
+    "valeur": "95px",
+    "description": "À justifier. Rôle observé dans Figma : décalage horizontal du second téléphone. Nom proposé."
+  },
+  {
+    "nom": "--size-illustration-offset-y",
+    "chemin": "size.illustration.offset-y",
+    "niveau": "semantique",
+    "reference": "{illustration.39}",
+    "valeur": "39px",
+    "description": "À justifier. Rôle observé dans Figma : décalage vertical du second téléphone. Nom proposé."
+  },
+  {
+    "nom": "--border-width-control",
+    "chemin": "border.width.control",
+    "niveau": "semantique",
+    "reference": "{border-width.2}",
+    "valeur": "2px",
+    "description": "À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé."
+  },
+  {
+    "nom": "--border-width-hairline",
+    "chemin": "border.width.hairline",
+    "niveau": "semantique",
+    "reference": "{border-width.1}",
+    "valeur": "1px",
+    "description": "À justifier. Rôle observé dans Figma : contour fin des barres de curseur. Nom proposé."
+  },
+  {
+    "nom": "--text-title-hero-font-family",
+    "chemin": "text.title-hero.font-family",
+    "niveau": "semantique",
+    "reference": "{font.family.bilo}",
+    "valeur": "Bilo",
+    "description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+  },
+  {
+    "nom": "--text-title-hero-size",
+    "chemin": "text.title-hero.size",
+    "niveau": "semantique",
+    "reference": "{font.size.scale-07}",
+    "valeur": "64px",
+    "description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+  },
+  {
+    "nom": "--text-title-hero-font-weight",
+    "chemin": "text.title-hero.font-weight",
+    "niveau": "semantique",
+    "reference": "{font.weight.extra-bold}",
+    "valeur": 800,
+    "description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+  },
+  {
+    "nom": "--text-title-hero-line-height",
+    "chemin": "text.title-hero.line-height",
+    "niveau": "semantique",
+    "reference": "{font.line-height.lh-06}",
+    "valeur": "72px",
+    "description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+  },
+  {
+    "nom": "--text-title-page-font-family",
+    "chemin": "text.title-page.font-family",
+    "niveau": "semantique",
+    "reference": "{font.family.bilo}",
+    "valeur": "Bilo",
+    "description": "À justifier. Rôle observé dans Figma : style « Title page »."
+  },
+  {
+    "nom": "--text-title-page-size",
+    "chemin": "text.title-page.size",
+    "niveau": "semantique",
+    "reference": "{font.size.scale-06}",
+    "valeur": "48px",
+    "description": "À justifier. Rôle observé dans Figma : style « Title page »."
+  },
+  {
+    "nom": "--text-title-page-font-weight",
+    "chemin": "text.title-page.font-weight",
+    "niveau": "semantique",
+    "reference": "{font.weight.bold}",
+    "valeur": 700,
+    "description": "À justifier. Rôle observé dans Figma : style « Title page »."
+  },
+  {
+    "nom": "--text-title-page-line-height",
+    "chemin": "text.title-page.line-height",
+    "niveau": "semantique",
+    "reference": "{font.line-height.lh-05}",
+    "valeur": "56px",
+    "description": "À justifier. Rôle observé dans Figma : style « Title page »."
+  },
+  {
+    "nom": "--text-subtitle-font-family",
+    "chemin": "text.subtitle.font-family",
+    "niveau": "semantique",
+    "reference": "{font.family.bilo}",
+    "valeur": "Bilo",
+    "description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+  },
+  {
+    "nom": "--text-subtitle-size",
+    "chemin": "text.subtitle.size",
+    "niveau": "semantique",
+    "reference": "{font.size.scale-05}",
+    "valeur": "32px",
+    "description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+  },
+  {
+    "nom": "--text-subtitle-font-weight",
+    "chemin": "text.subtitle.font-weight",
+    "niveau": "semantique",
+    "reference": "{font.weight.regular}",
+    "valeur": 400,
+    "description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+  },
+  {
+    "nom": "--text-subtitle-line-height",
+    "chemin": "text.subtitle.line-height",
+    "niveau": "semantique",
+    "reference": "{font.line-height.lh-04}",
+    "valeur": "40px",
+    "description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+  },
+  {
+    "nom": "--text-header-font-family",
+    "chemin": "text.header.font-family",
+    "niveau": "semantique",
+    "reference": "{font.family.bilo}",
+    "valeur": "Bilo",
+    "description": "À justifier. Rôle observé dans Figma : style « Header »."
+  },
+  {
+    "nom": "--text-header-size",
+    "chemin": "text.header.size",
+    "niveau": "semantique",
+    "reference": "{font.size.scale-04}",
+    "valeur": "24px",
+    "description": "À justifier. Rôle observé dans Figma : style « Header ». Aligné sur le style Desktop_Header (24px) ; la variable Figma Header/size disait 32px."
+  },
+  {
+    "nom": "--text-header-font-weight",
+    "chemin": "text.header.font-weight",
+    "niveau": "semantique",
+    "reference": "{font.weight.bold}",
+    "valeur": 700,
+    "description": "À justifier. Rôle observé dans Figma : style « Header »."
+  },
+  {
+    "nom": "--text-header-line-height",
+    "chemin": "text.header.line-height",
+    "niveau": "semantique",
+    "reference": "{font.line-height.lh-03}",
+    "valeur": "32px",
+    "description": "À justifier. Rôle observé dans Figma : style « Header ». Aligné sur le style Desktop_Header (32px) ; la variable Figma disait 40px."
+  },
+  {
+    "nom": "--text-sub-heading-font-family",
+    "chemin": "text.sub-heading.font-family",
+    "niveau": "semantique",
+    "reference": "{font.family.bilo}",
+    "valeur": "Bilo",
+    "description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+  },
+  {
+    "nom": "--text-sub-heading-size",
+    "chemin": "text.sub-heading.size",
+    "niveau": "semantique",
+    "reference": "{font.size.scale-03}",
+    "valeur": "20px",
+    "description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+  },
+  {
+    "nom": "--text-sub-heading-font-weight",
+    "chemin": "text.sub-heading.font-weight",
+    "niveau": "semantique",
+    "reference": "{font.weight.medium}",
+    "valeur": 500,
+    "description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+  },
+  {
+    "nom": "--text-sub-heading-line-height",
+    "chemin": "text.sub-heading.line-height",
+    "niveau": "semantique",
+    "reference": "{font.line-height.lh-02}",
+    "valeur": "28px",
+    "description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+  },
+  {
+    "nom": "--text-body-font-family",
+    "chemin": "text.body.font-family",
+    "niveau": "semantique",
+    "reference": "{font.family.bilo}",
+    "valeur": "Bilo",
+    "description": "À justifier. Rôle observé dans Figma : style « Body »."
+  },
+  {
+    "nom": "--text-body-size-base",
+    "chemin": "text.body.size-base",
+    "niveau": "semantique",
+    "reference": "{font.size.scale-02}",
+    "valeur": "18px",
+    "description": "À justifier. Rôle observé dans Figma : style « Body »."
+  },
+  {
+    "nom": "--text-body-size-small",
+    "chemin": "text.body.size-small",
+    "niveau": "semantique",
+    "reference": "{font.size.scale-01}",
+    "valeur": "16px",
+    "description": "À justifier. Rôle observé dans Figma : style « Body »."
+  },
+  {
+    "nom": "--text-body-font-weight-base",
+    "chemin": "text.body.font-weight-base",
+    "niveau": "semantique",
+    "reference": "{font.weight.regular}",
+    "valeur": 400,
+    "description": "À justifier. Rôle observé dans Figma : style « Body »."
+  },
+  {
+    "nom": "--text-body-font-weight-strong",
+    "chemin": "text.body.font-weight-strong",
+    "niveau": "semantique",
+    "reference": "{font.weight.bold}",
+    "valeur": 700,
+    "description": "À justifier. Rôle observé dans Figma : style « Body »."
+  },
+  {
+    "nom": "--text-body-font-style-emphasis",
+    "chemin": "text.body.font-style-emphasis",
+    "niveau": "semantique",
+    "reference": "{font.style.italic}",
+    "valeur": "italic",
+    "description": "À justifier. Rôle observé dans Figma : style « Body »."
+  },
+  {
+    "nom": "--text-body-line-height-base",
+    "chemin": "text.body.line-height-base",
+    "niveau": "semantique",
+    "reference": "{font.line-height.lh-02}",
+    "valeur": "28px",
+    "description": "À justifier. Rôle observé dans Figma : style « Body »."
+  },
+  {
+    "nom": "--text-body-line-height-small",
+    "chemin": "text.body.line-height-small",
+    "niveau": "semantique",
+    "reference": "{font.line-height.lh-01}",
+    "valeur": "24px",
+    "description": "À justifier. Rôle observé dans Figma : style « Body ». Aligné sur le style Desktop_BodySmall (24px) ; la variable Figma Body/line_height_small disait 28px."
+  },
+  {
+    "nom": "--booking-bg",
+    "chemin": "booking.bg",
+    "niveau": "composant",
+    "reference": "{color.background.brand}",
+    "valeur": "#0d49c0",
+    "description": "Figma : fond #0d49c0 en dur (= Bleu/800 = background/brand)"
+  },
+  {
+    "nom": "--booking-radius",
+    "chemin": "booking.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--booking-padding-inline",
+    "chemin": "booking.padding-inline",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : 38px en dur ; arrondi à space/32 — voir DECISIONS"
+  },
+  {
+    "nom": "--booking-padding-bottom",
+    "chemin": "booking.padding-bottom",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : space/32"
+  },
+  {
+    "nom": "--booking-gap",
+    "chemin": "booking.gap",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : space/16 entre les onglets et le formulaire"
+  },
+  {
+    "nom": "--booking-tabs-gap",
+    "chemin": "booking.tabs.gap",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : space/32 entre les onglets"
+  },
+  {
+    "nom": "--booking-tabs-padding-block",
+    "chemin": "booking.tabs.padding-block",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : space/16"
+  },
+  {
+    "nom": "--booking-tab-gap",
+    "chemin": "booking.tab.gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8 entre icône et libellé"
+  },
+  {
+    "nom": "--booking-tab-padding-inline",
+    "chemin": "booking.tab.padding-inline",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8"
+  },
+  {
+    "nom": "--booking-tab-padding-block",
+    "chemin": "booking.tab.padding-block",
+    "niveau": "composant",
+    "reference": "{space.s}",
+    "valeur": "12px",
+    "description": "Figma : space/12"
+  },
+  {
+    "nom": "--booking-tab-radius",
+    "chemin": "booking.tab.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.small}",
+    "valeur": "4px",
+    "description": "Figma : radius/sm sur l'onglet actif"
+  },
+  {
+    "nom": "--booking-tab-text",
+    "chemin": "booking.tab.text",
+    "niveau": "composant",
+    "reference": "{color.text.brand}",
+    "valeur": "#f1c931",
+    "description": "Figma : onglet inactif, libellé lié à text/brand et icône #F1C931"
+  },
+  {
+    "nom": "--booking-tab-text-active",
+    "chemin": "booking.tab.text-active",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : onglet actif, libellé lié à text/inverse (icône #F4F4F4 en dur)"
+  },
+  {
+    "nom": "--booking-tab-underline",
+    "chemin": "booking.tab.underline",
+    "niveau": "composant",
+    "reference": "{color.text.brand}",
+    "valeur": "#f1c931",
+    "description": "Figma : soulignement #F1C931 en dur"
+  },
+  {
+    "nom": "--booking-tab-underline-width",
+    "chemin": "booking.tab.underline-width",
+    "niveau": "composant",
+    "reference": "{border.width.control}",
+    "valeur": "2px",
+    "description": "Figma : trait de 4px coupé à moitié, 2px visibles"
+  },
+  {
+    "nom": "--booking-tab-focus-ring",
+    "chemin": "booking.tab.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma : reprend feedback/focus"
+  },
+  {
+    "nom": "--booking-tab-font-family",
+    "chemin": "booking.tab.font-family",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Desktop_SubHeading"
+  },
+  {
+    "nom": "--booking-tab-size",
+    "chemin": "booking.tab.size",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.size}",
+    "valeur": "20px",
+    "description": "Figma : 20px"
+  },
+  {
+    "nom": "--booking-tab-weight",
+    "chemin": "booking.tab.weight",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.font-weight}",
+    "valeur": 500,
+    "description": "Figma : Medium"
+  },
+  {
+    "nom": "--booking-tab-line-height",
+    "chemin": "booking.tab.line-height",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.line-height}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  },
+  {
+    "nom": "--button-disabled-bg",
+    "chemin": "button.disabled.bg",
+    "niveau": "composant",
+    "reference": "{color.feedback.disabled}",
+    "valeur": "#dbdbdb",
+    "description": "Figma : button/disabled/bg"
+  },
+  {
+    "nom": "--button-disabled-text",
+    "chemin": "button.disabled.text",
+    "niveau": "composant",
+    "reference": "{color.text.disabled}",
+    "valeur": "#434343",
+    "description": "Figma : button/disabled/text"
+  },
+  {
+    "nom": "--button-focus-ring",
+    "chemin": "button.focus.ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Figma : button/focus/ring"
+  },
+  {
+    "nom": "--button-secondry-bg",
+    "chemin": "button.secondry.bg",
+    "niveau": "composant",
+    "reference": "{color.background.brand}",
+    "valeur": "#0d49c0",
+    "description": "Figma : button/secondry/bg"
+  },
+  {
+    "nom": "--button-secondry-bg-hover",
+    "chemin": "button.secondry.bg-hover",
+    "niveau": "composant",
+    "reference": "{color.action.secondary-hover}",
+    "valeur": "#258eff",
+    "description": "Figma : button/secondry/bg-hover"
+  },
+  {
+    "nom": "--button-secondry-bg-press",
+    "chemin": "button.secondry.bg-press",
+    "niveau": "composant",
+    "reference": "{color.action.secondary-press}",
+    "valeur": "#10295b",
+    "description": "Figma : button/secondry/bg-press"
+  },
+  {
+    "nom": "--button-secondry-text",
+    "chemin": "button.secondry.text",
+    "niveau": "composant",
+    "reference": "{color.text.brand}",
+    "valeur": "#f1c931",
+    "description": "Figma : button/secondry/text"
+  },
+  {
+    "nom": "--button-secondry-text-hover",
+    "chemin": "button.secondry.text-hover",
+    "niveau": "composant",
+    "reference": "{color.action.primary-hover}",
+    "valeur": "#f9eb8f",
+    "description": "Figma : texte secondary/hover lié à button/primary/bg-hover"
+  },
+  {
+    "nom": "--button-secondry-bg-disabled",
+    "chemin": "button.secondry.bg-disabled",
+    "niveau": "composant",
+    "reference": "{color.text.disabled}",
+    "valeur": "#434343",
+    "description": "Figma : fond secondary/disabeled lié à button/disabled/text"
+  },
+  {
+    "nom": "--button-secondry-text-disabled",
+    "chemin": "button.secondry.text-disabled",
+    "niveau": "composant",
+    "reference": "{color.feedback.disabled}",
+    "valeur": "#dbdbdb",
+    "description": "Figma : texte secondary/disabeled lié à button/disabled/bg"
+  },
+  {
+    "nom": "--button-secondry-bg-error",
+    "chemin": "button.secondry.bg-error",
+    "niveau": "composant",
+    "reference": "{color.action.erro-secondary}",
+    "valeur": "#e86767",
+    "description": "Figma : fond secondary/error lié à action/erro-secondary"
+  },
+  {
+    "nom": "--button-secondry-text-error",
+    "chemin": "button.secondry.text-error",
+    "niveau": "composant",
+    "reference": "{color.feedback.disabled}",
+    "valeur": "#dbdbdb",
+    "description": "Figma : texte secondary/error lié à button/disabled/bg"
+  },
+  {
+    "nom": "--button-primary-bg",
+    "chemin": "button.primary.bg",
+    "niveau": "composant",
+    "reference": "{color.action.primary}",
+    "valeur": "#f1c931",
+    "description": "Figma : button/primary/bg"
+  },
+  {
+    "nom": "--button-primary-bg-hover",
+    "chemin": "button.primary.bg-hover",
+    "niveau": "composant",
+    "reference": "{color.action.primary-hover}",
+    "valeur": "#f9eb8f",
+    "description": "Figma : button/primary/bg-hover"
+  },
+  {
+    "nom": "--button-primary-bg-press",
+    "chemin": "button.primary.bg-press",
+    "niveau": "composant",
+    "reference": "{color.action.primary-press}",
+    "valeur": "#c1850d",
+    "description": "Figma : button/primary/bg-press"
+  },
+  {
+    "nom": "--button-primary-text-primary",
+    "chemin": "button.primary.text-primary",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : button/primary/text-primary"
+  },
+  {
+    "nom": "--button-primary-text-hover",
+    "chemin": "button.primary.text-hover",
+    "niveau": "composant",
+    "reference": "{color.action.secondary-hover}",
+    "valeur": "#258eff",
+    "description": "Figma : texte du bouton primary/hover lié à button/secondry/bg-hover"
+  },
+  {
+    "nom": "--button-primary-bg-disabled",
+    "chemin": "button.primary.bg-disabled",
+    "niveau": "composant",
+    "reference": "{color.feedback.disabled-strong}",
+    "valeur": "#afaeae",
+    "description": "Figma : fond primary/disabeled lié à input/disabled/bg"
+  },
+  {
+    "nom": "--button-primary-text-disabled",
+    "chemin": "button.primary.text-disabled",
+    "niveau": "composant",
+    "reference": "{color.text.default}",
+    "valeur": "#000000",
+    "description": "Figma : texte primary/disabeled lié à input/text"
+  },
+  {
+    "nom": "--button-primary-bg-error",
+    "chemin": "button.primary.bg-error",
+    "niveau": "composant",
+    "reference": "{color.feedback.error}",
+    "valeur": "#df0505",
+    "description": "Figma : fond primary/error lié à input/border/error"
+  },
+  {
+    "nom": "--button-primary-text-error",
+    "chemin": "button.primary.text-error",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : texte primary/error lié à input/border/error-text"
+  },
+  {
+    "nom": "--button-tertiary-text",
+    "chemin": "button.tertiary.text",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : texte tertiary/default lié à button/primary/text-primary"
+  },
+  {
+    "nom": "--button-tertiary-text-hover",
+    "chemin": "button.tertiary.text-hover",
+    "niveau": "composant",
+    "reference": "{color.action.secondary-hover}",
+    "valeur": "#258eff",
+    "description": "Figma : texte tertiary/hover lié à button/secondry/bg-hover"
+  },
+  {
+    "nom": "--button-tertiary-text-disabled",
+    "chemin": "button.tertiary.text-disabled",
+    "niveau": "composant",
+    "reference": "{color.text.disabled}",
+    "valeur": "#434343",
+    "description": "Figma : texte tertiary/disabeled lié à button/disabled/text"
+  },
+  {
+    "nom": "--button-tertiary-text-error",
+    "chemin": "button.tertiary.text-error",
+    "niveau": "composant",
+    "reference": "{color.feedback.error}",
+    "valeur": "#df0505",
+    "description": "Figma : texte tertiary/error lié à input/border/error"
+  },
+  {
+    "nom": "--button-height-large",
+    "chemin": "button.height.large",
+    "niveau": "composant",
+    "reference": "{size.control.large}",
+    "valeur": "54px",
+    "description": "Figma : height/large"
+  },
+  {
+    "nom": "--button-height-base",
+    "chemin": "button.height.base",
+    "niveau": "composant",
+    "reference": "{size.control.base}",
+    "valeur": "48px",
+    "description": "Figma : height/base"
+  },
+  {
+    "nom": "--button-height-small",
+    "chemin": "button.height.small",
+    "niveau": "composant",
+    "reference": "{size.control.small}",
+    "valeur": "40px",
+    "description": "Figma : height/small"
+  },
+  {
+    "nom": "--button-radius-large",
+    "chemin": "button.radius.large",
+    "niveau": "composant",
+    "reference": "{shape.corner.full}",
+    "valeur": "999px",
+    "description": "Figma : radius/full"
+  },
+  {
+    "nom": "--button-radius-base",
+    "chemin": "button.radius.base",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--button-radius-small",
+    "chemin": "button.radius.small",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--button-padding-inline",
+    "chemin": "button.padding-inline",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : padding horizontal de 32px, valeur brute non liée à une variable (égale à space/32)"
+  },
+  {
+    "nom": "--button-font-family",
+    "chemin": "button.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : style Desktop_BodyStrong / Desktop_BodyBase (Bilo)"
+  },
+  {
+    "nom": "--button-font-size",
+    "chemin": "button.font-size",
+    "niveau": "composant",
+    "reference": "{text.body.size-base}",
+    "valeur": "18px",
+    "description": "Figma : 18px (Desktop_BodyStrong / Desktop_BodyBase)"
+  },
+  {
+    "nom": "--button-line-height",
+    "chemin": "button.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-base}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  },
+  {
+    "nom": "--button-font-weight-large",
+    "chemin": "button.font-weight.large",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-strong}",
+    "valeur": 700,
+    "description": "Figma : Desktop_BodyStrong (Bold)"
+  },
+  {
+    "nom": "--button-font-weight-base",
+    "chemin": "button.font-weight.base",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-strong}",
+    "valeur": 700,
+    "description": "Figma : Desktop_BodyStrong (Bold), sauf état error en Regular"
+  },
+  {
+    "nom": "--button-font-weight-small",
+    "chemin": "button.font-weight.small",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Desktop_BodyBase (Regular)"
+  },
+  {
+    "nom": "--card-bg",
+    "chemin": "card.bg",
+    "niveau": "composant",
+    "reference": "{color.background.brand}",
+    "valeur": "#0d49c0",
+    "description": "Figma : fond Default lié à background/brand"
+  },
+  {
+    "nom": "--card-bg-hover",
+    "chemin": "card.bg-hover",
+    "niveau": "composant",
+    "reference": "{color.action.secondary-press}",
+    "valeur": "#10295b",
+    "description": "Figma : fond Variant2 (survol) lié à action/secondary-press"
+  },
+  {
+    "nom": "--card-text",
+    "chemin": "card.text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : textes liés à text/inverse"
+  },
+  {
+    "nom": "--card-action-text-hover",
+    "chemin": "card.action-text-hover",
+    "niveau": "composant",
+    "reference": "{color.action.secondary-press}",
+    "valeur": "#10295b",
+    "description": "Figma : texte du bouton en Variant2 lié à action/secondary-press"
+  },
+  {
+    "nom": "--card-radius",
+    "chemin": "card.radius",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.size}",
+    "valeur": "20px",
+    "description": "Figma : arrondi lié à la variable typographique Sub Heading/size (20px) — voir DECISIONS"
+  },
+  {
+    "nom": "--card-media-height",
+    "chemin": "card.media-height",
+    "niveau": "composant",
+    "reference": "{size.media.card}",
+    "valeur": "180px",
+    "description": "Figma : image de 180px en dur"
+  },
+  {
+    "nom": "--card-padding",
+    "chemin": "card.padding",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : space/16"
+  },
+  {
+    "nom": "--card-gap",
+    "chemin": "card.gap",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : space/16"
+  },
+  {
+    "nom": "--card-heading-gap",
+    "chemin": "card.heading-gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8"
+  },
+  {
+    "nom": "--card-footer-gap",
+    "chemin": "card.footer-gap",
+    "niveau": "composant",
+    "reference": "{space.s}",
+    "valeur": "12px",
+    "description": "Figma : space/12"
+  },
+  {
+    "nom": "--card-title-font-family",
+    "chemin": "card.title.font-family",
+    "niveau": "composant",
+    "reference": "{text.subtitle.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Desktop_Subtitle"
+  },
+  {
+    "nom": "--card-title-size",
+    "chemin": "card.title.size",
+    "niveau": "composant",
+    "reference": "{text.subtitle.size}",
+    "valeur": "32px",
+    "description": "Figma : 32px"
+  },
+  {
+    "nom": "--card-title-weight",
+    "chemin": "card.title.weight",
+    "niveau": "composant",
+    "reference": "{text.subtitle.font-weight}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--card-title-line-height",
+    "chemin": "card.title.line-height",
+    "niveau": "composant",
+    "reference": "{text.subtitle.line-height}",
+    "valeur": "40px",
+    "description": "Figma : 40px"
+  },
+  {
+    "nom": "--card-subtitle-size",
+    "chemin": "card.subtitle.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-base}",
+    "valeur": "18px",
+    "description": "Figma : Desktop_BodyStrong 18px"
+  },
+  {
+    "nom": "--card-subtitle-weight",
+    "chemin": "card.subtitle.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-strong}",
+    "valeur": 700,
+    "description": "Figma : Bold"
+  },
+  {
+    "nom": "--card-subtitle-line-height",
+    "chemin": "card.subtitle.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-base}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  },
+  {
+    "nom": "--card-description-size",
+    "chemin": "card.description.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : Desktop_BodySmall 16px"
+  },
+  {
+    "nom": "--card-description-weight",
+    "chemin": "card.description.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--card-description-line-height",
+    "chemin": "card.description.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px (style Desktop_BodySmall)"
+  },
+  {
+    "nom": "--card-link-size",
+    "chemin": "card.link.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-base}",
+    "valeur": "18px",
+    "description": "Figma : Desktop_BodyLink 18px, souligné"
+  },
+  {
+    "nom": "--card-link-weight",
+    "chemin": "card.link.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--card-link-line-height",
+    "chemin": "card.link.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-base}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  },
+  {
+    "nom": "--card-font-family",
+    "chemin": "card.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--checkbox-border",
+    "chemin": "checkbox.border",
+    "niveau": "composant",
+    "reference": "{input.border.primary}",
+    "valeur": "#000000",
+    "description": "Figma : checkbox/border"
+  },
+  {
+    "nom": "--checkbox-bg",
+    "chemin": "checkbox.bg",
+    "niveau": "composant",
+    "reference": "{color.background.default}",
+    "valeur": "#f4f4f4",
+    "description": "Figma : checkbox/bg"
+  },
+  {
+    "nom": "--checkbox-bg-coché",
+    "chemin": "checkbox.bg-coché",
+    "niveau": "composant",
+    "reference": "{color.background.brand}",
+    "valeur": "#0d49c0",
+    "description": "Figma : checkbox/bg-coché"
+  },
+  {
+    "nom": "--checkbox-label",
+    "chemin": "checkbox.label",
+    "niveau": "composant",
+    "reference": "{color.background.default}",
+    "valeur": "#f4f4f4",
+    "description": "Figma : checkbox/label"
+  },
+  {
+    "nom": "--checkbox-focus-ring",
+    "chemin": "checkbox.focus-ring",
+    "niveau": "composant",
+    "reference": "{button.focus.ring}",
+    "valeur": "#9e13b6",
+    "description": "Figma : checkbox/focus-ring"
+  },
+  {
+    "nom": "--checkbox-disabled",
+    "chemin": "checkbox.disabled",
+    "niveau": "composant",
+    "reference": "{button.disabled.bg}",
+    "valeur": "#dbdbdb",
+    "description": "Figma : checkbox/disabled"
+  },
+  {
+    "nom": "--filters-bg",
+    "chemin": "filters.bg",
+    "niveau": "composant",
+    "reference": "{color.action.primary}",
+    "valeur": "#f1c931",
+    "description": "Figma : fond lié à button/primary/bg (→ action/primary)"
+  },
+  {
+    "nom": "--filters-border",
+    "chemin": "filters.border",
+    "niveau": "composant",
+    "reference": "{color.action.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : bordure liée à input/border/secondary (→ action/secondary)"
+  },
+  {
+    "nom": "--filters-border-width",
+    "chemin": "filters.border-width",
+    "niveau": "composant",
+    "reference": "{border.width.control}",
+    "valeur": "2px",
+    "description": "Figma : bordure de 2px en dur"
+  },
+  {
+    "nom": "--filters-radius",
+    "chemin": "filters.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--filters-height",
+    "chemin": "filters.height",
+    "niveau": "composant",
+    "reference": "{size.control.large}",
+    "valeur": "54px",
+    "description": "Figma : height/large"
+  },
+  {
+    "nom": "--filters-padding",
+    "chemin": "filters.padding",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8 (haut) et 8px en dur (autres côtés)"
+  },
+  {
+    "nom": "--filters-gap",
+    "chemin": "filters.gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8"
+  },
+  {
+    "nom": "--filters-text",
+    "chemin": "filters.text",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : « Filtres » et icône liés à text/secondary"
+  },
+  {
+    "nom": "--filters-font-family",
+    "chemin": "filters.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--filters-size",
+    "chemin": "filters.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : Desktop_BodySmall 16px"
+  },
+  {
+    "nom": "--filters-line-height",
+    "chemin": "filters.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px"
+  },
+  {
+    "nom": "--filters-weight",
+    "chemin": "filters.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--filters-focus-ring",
+    "chemin": "filters.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma pour ce composant : reprend feedback/focus"
+  },
+  {
+    "nom": "--filters-panel-text",
+    "chemin": "filters.panel.text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : textes du panneau en blanc en dur (text-white) — contraste très faible sur jaune, voir DECISIONS"
+  },
+  {
+    "nom": "--filters-panel-padding",
+    "chemin": "filters.panel.padding",
+    "niveau": "composant",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "Figma : ≈ 28px (positions absolues) ; arrondi à space/24 — voir DECISIONS"
+  },
+  {
+    "nom": "--filters-panel-gap",
+    "chemin": "filters.panel.gap",
+    "niveau": "composant",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "Figma : ≈ 25px entre la gamme de prix et les heures ; arrondi à space/24"
+  },
+  {
+    "nom": "--filters-panel-title-weight",
+    "chemin": "filters.panel.title-weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-strong}",
+    "valeur": 700,
+    "description": "Figma : titres en Desktop_BodySmallStrong (Bold)"
+  },
+  {
+    "nom": "--footer-column-title",
+    "chemin": "footer-column.title",
+    "niveau": "composant",
+    "reference": "{color.text.brand}",
+    "valeur": "#f1c931",
+    "description": "Figma : titres de colonne liés à text/brand (jaune)"
+  },
+  {
+    "nom": "--footer-column-text",
+    "chemin": "footer-column.text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : liens liés à text/inverse"
+  },
+  {
+    "nom": "--footer-column-gap",
+    "chemin": "footer-column.gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : 8px en dur (= space/8) entre titre et liens"
+  },
+  {
+    "nom": "--footer-column-focus-ring",
+    "chemin": "footer-column.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma : reprend feedback/focus"
+  },
+  {
+    "nom": "--footer-column-font-family",
+    "chemin": "footer-column.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--footer-column-title-size",
+    "chemin": "footer-column.title-size",
+    "niveau": "composant",
+    "reference": "{text.header.size}",
+    "valeur": "24px",
+    "description": "Figma : Desktop_Header 24px"
+  },
+  {
+    "nom": "--footer-column-title-line-height",
+    "chemin": "footer-column.title-line-height",
+    "niveau": "composant",
+    "reference": "{text.header.line-height}",
+    "valeur": "32px",
+    "description": "Figma : 32px"
+  },
+  {
+    "nom": "--footer-column-title-weight",
+    "chemin": "footer-column.title-weight",
+    "niveau": "composant",
+    "reference": "{text.header.font-weight}",
+    "valeur": 700,
+    "description": "Figma : Bold"
+  },
+  {
+    "nom": "--footer-column-size",
+    "chemin": "footer-column.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : Desktop_BodySmall 16px"
+  },
+  {
+    "nom": "--footer-column-line-height",
+    "chemin": "footer-column.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px"
+  },
+  {
+    "nom": "--footer-column-weight",
+    "chemin": "footer-column.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--footer-font-family",
+    "chemin": "footer.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--footer-app-bg",
+    "chemin": "footer.app.bg",
+    "niveau": "composant",
+    "reference": "{color.background.highlight}",
+    "valeur": "#258eff",
+    "description": "Figma : bandeau lié à action/secondary-hover"
+  },
+  {
+    "nom": "--footer-app-text",
+    "chemin": "footer.app.text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : textes liés à text/inverse ; chevrons et QR code #F4F4F4 en dur"
+  },
+  {
+    "nom": "--footer-app-padding-block",
+    "chemin": "footer.app.padding-block",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : 46px en dur ; arrondi à space/32 — voir DECISIONS"
+  },
+  {
+    "nom": "--footer-app-gap",
+    "chemin": "footer.app.gap",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : 60px entre téléphones et texte, 32px entre texte et QR code"
+  },
+  {
+    "nom": "--footer-app-text-gap",
+    "chemin": "footer.app.text-gap",
+    "niveau": "composant",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "Figma : space/24 entre le bloc de titre et le lien"
+  },
+  {
+    "nom": "--footer-app-title-gap",
+    "chemin": "footer.app.title-gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8 entre titre et texte"
+  },
+  {
+    "nom": "--footer-app-visual-overflow",
+    "chemin": "footer.app.visual-overflow",
+    "niveau": "composant",
+    "reference": "{size.illustration.overflow}",
+    "valeur": "115px",
+    "description": "Figma : téléphones qui dépassent de 115px au-dessus du bandeau"
+  },
+  {
+    "nom": "--footer-app-title-size",
+    "chemin": "footer.app.title-size",
+    "niveau": "composant",
+    "reference": "{text.header.size}",
+    "valeur": "24px",
+    "description": "Figma : Desktop_Header 24px"
+  },
+  {
+    "nom": "--footer-app-title-line-height",
+    "chemin": "footer.app.title-line-height",
+    "niveau": "composant",
+    "reference": "{text.header.line-height}",
+    "valeur": "32px",
+    "description": "Figma : 32px"
+  },
+  {
+    "nom": "--footer-app-title-weight",
+    "chemin": "footer.app.title-weight",
+    "niveau": "composant",
+    "reference": "{text.header.font-weight}",
+    "valeur": 700,
+    "description": "Figma : Bold"
+  },
+  {
+    "nom": "--footer-app-visual-width",
+    "chemin": "footer.app.visual-width",
+    "niveau": "composant",
+    "reference": "{size.illustration.width}",
+    "valeur": "285px",
+    "description": "Figma : visuel de 285px"
+  },
+  {
+    "nom": "--footer-app-phone-width",
+    "chemin": "footer.app.phone-width",
+    "niveau": "composant",
+    "reference": "{size.illustration.item}",
+    "valeur": "190px",
+    "description": "Figma : téléphone de 190px de large"
+  },
+  {
+    "nom": "--footer-app-phone-offset-x",
+    "chemin": "footer.app.phone-offset-x",
+    "niveau": "composant",
+    "reference": "{size.illustration.offset-x}",
+    "valeur": "95px",
+    "description": "Figma : second téléphone décalé de 95px"
+  },
+  {
+    "nom": "--footer-app-phone-offset-y",
+    "chemin": "footer.app.phone-offset-y",
+    "niveau": "composant",
+    "reference": "{size.illustration.offset-y}",
+    "valeur": "39px",
+    "description": "Figma : second téléphone décalé de 39px vers le bas"
+  },
+  {
+    "nom": "--footer-app-text-width",
+    "chemin": "footer.app.text-width",
+    "niveau": "composant",
+    "reference": "{size.column.3xl}",
+    "valeur": "396px",
+    "description": "Figma : bloc de texte de 396px"
+  },
+  {
+    "nom": "--footer-dark-bg",
+    "chemin": "footer.dark.bg",
+    "niveau": "composant",
+    "reference": "{color.background.deep}",
+    "valeur": "#10295b",
+    "description": "Figma : fond lié à action/secondary-press"
+  },
+  {
+    "nom": "--footer-dark-text",
+    "chemin": "footer.dark.text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : liens et mentions liés à text/inverse"
+  },
+  {
+    "nom": "--footer-dark-copyright",
+    "chemin": "footer.dark.copyright",
+    "niveau": "composant",
+    "reference": "{color.background.default}",
+    "valeur": "#f4f4f4",
+    "description": "Figma : copyright lié à background/default (#f4f4f4)"
+  },
+  {
+    "nom": "--footer-dark-padding-top",
+    "chemin": "footer.dark.padding-top",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : 61px en dur ; doublé de space/32 (64px) — voir DECISIONS"
+  },
+  {
+    "nom": "--footer-dark-gap",
+    "chemin": "footer.dark.gap",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : space/32 entre colonnes, bande du logo et mentions"
+  },
+  {
+    "nom": "--footer-dark-wide-gap",
+    "chemin": "footer.dark.wide-gap",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : 61px entre les colonnes ; doublé (64px) — voir DECISIONS"
+  },
+  {
+    "nom": "--footer-dark-padding",
+    "chemin": "footer.dark.padding",
+    "niveau": "composant",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "Figma : space/24 autour des colonnes et des mentions"
+  },
+  {
+    "nom": "--footer-dark-rule",
+    "chemin": "footer.dark.rule",
+    "niveau": "composant",
+    "reference": "{color.border.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : traits blancs en dur au-dessus et au-dessous du logo"
+  },
+  {
+    "nom": "--footer-dark-rule-width",
+    "chemin": "footer.dark.rule-width",
+    "niveau": "composant",
+    "reference": "{border.width.hairline}",
+    "valeur": "1px",
+    "description": "Figma : 1px"
+  },
+  {
+    "nom": "--footer-dark-social",
+    "chemin": "footer.dark.social",
+    "niveau": "composant",
+    "reference": "{color.text.brand}",
+    "valeur": "#f1c931",
+    "description": "Figma : icônes des réseaux sociaux #F1C931 en dur (= text/brand)"
+  },
+  {
+    "nom": "--footer-dark-social-gap",
+    "chemin": "footer.dark.social-gap",
+    "niveau": "composant",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "Figma : space/24"
+  },
+  {
+    "nom": "--footer-dark-copyright-padding",
+    "chemin": "footer.dark.copyright-padding",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : space/32"
+  },
+  {
+    "nom": "--footer-dark-column",
+    "chemin": "footer.dark.column",
+    "niveau": "composant",
+    "reference": "{size.column.xl}",
+    "valeur": "269px",
+    "description": "Figma : colonnes « Réservez et Gérez » et « Ryanair » de 269px"
+  },
+  {
+    "nom": "--footer-dark-column-wide",
+    "chemin": "footer.dark.column-wide",
+    "niveau": "composant",
+    "reference": "{size.column.2xl}",
+    "valeur": "310px",
+    "description": "Figma : colonne « Aide » de 310px"
+  },
+  {
+    "nom": "--footer-logo-symbol",
+    "chemin": "footer.logo.symbol",
+    "niveau": "composant",
+    "reference": "{color.text.brand}",
+    "valeur": "#f1c931",
+    "description": "Figma : symbole des logos #F1C931 en dur"
+  },
+  {
+    "nom": "--footer-logo-text",
+    "chemin": "footer.logo.text",
+    "niveau": "composant",
+    "reference": "{color.background.default}",
+    "valeur": "#f4f4f4",
+    "description": "Figma : texte du grand logo #F4F4F4 en dur"
+  },
+  {
+    "nom": "--footer-focus-ring",
+    "chemin": "footer.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma : reprend feedback/focus"
+  },
+  {
+    "nom": "--footer-size",
+    "chemin": "footer.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : Desktop_BodySmall 16px"
+  },
+  {
+    "nom": "--footer-line-height",
+    "chemin": "footer.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px"
+  },
+  {
+    "nom": "--footer-weight",
+    "chemin": "footer.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--footer-weight-strong",
+    "chemin": "footer.weight-strong",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-strong}",
+    "valeur": 700,
+    "description": "Figma : Desktop_BodySmallStrong (texte du bandeau)"
+  },
+  {
+    "nom": "--header-bg",
+    "chemin": "header.bg",
+    "niveau": "composant",
+    "reference": "{color.background.brand}",
+    "valeur": "#0d49c0",
+    "description": "Figma : fond lié à background/brand"
+  },
+  {
+    "nom": "--header-radius",
+    "chemin": "header.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--header-padding-block",
+    "chemin": "header.padding-block",
+    "niveau": "composant",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "Figma : space/24"
+  },
+  {
+    "nom": "--header-padding-inline",
+    "chemin": "header.padding-inline",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : space/32 (logo et menus)"
+  },
+  {
+    "nom": "--header-gap",
+    "chemin": "header.gap",
+    "niveau": "composant",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "Figma : space/24 entre menus, séparateurs, langue et bouton"
+  },
+  {
+    "nom": "--header-lang-gap",
+    "chemin": "header.lang-gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8 entre drapeau et chevron"
+  },
+  {
+    "nom": "--header-separator",
+    "chemin": "header.separator",
+    "niveau": "composant",
+    "reference": "{color.border.on-brand}",
+    "valeur": "#258eff",
+    "description": "Figma : trait #258EFF en dur (SVG)"
+  },
+  {
+    "nom": "--header-separator-width",
+    "chemin": "header.separator-width",
+    "niveau": "composant",
+    "reference": "{border.width.hairline}",
+    "valeur": "1px",
+    "description": "Figma : trait de 1px"
+  },
+  {
+    "nom": "--header-separator-height",
+    "chemin": "header.separator-height",
+    "niveau": "composant",
+    "reference": "{size.control.large}",
+    "valeur": "54px",
+    "description": "Figma : 51px en dur ; relié à height/large (54px) — voir DECISIONS"
+  },
+  {
+    "nom": "--header-logo-symbol",
+    "chemin": "header.logo.symbol",
+    "niveau": "composant",
+    "reference": "{color.text.brand}",
+    "valeur": "#f1c931",
+    "description": "Figma : symbole du logo #F1C931 en dur (= yellow/400 = text/brand)"
+  },
+  {
+    "nom": "--header-logo-text",
+    "chemin": "header.logo.text",
+    "niveau": "composant",
+    "reference": "{color.background.default}",
+    "valeur": "#f4f4f4",
+    "description": "Figma : texte du logo #F4F4F4 en dur (= background/default)"
+  },
+  {
+    "nom": "--input-bg",
+    "chemin": "input.bg",
+    "niveau": "composant",
+    "reference": "{color.background.default}",
+    "valeur": "#f4f4f4",
+    "description": "Figma : input/bg"
+  },
+  {
+    "nom": "--input-label",
+    "chemin": "input.label",
+    "niveau": "composant",
+    "reference": "{color.text.default}",
+    "valeur": "#000000",
+    "description": "Figma : input/label"
+  },
+  {
+    "nom": "--input-text",
+    "chemin": "input.text",
+    "niveau": "composant",
+    "reference": "{color.text.default}",
+    "valeur": "#000000",
+    "description": "Figma : input/text"
+  },
+  {
+    "nom": "--input-placeholder",
+    "chemin": "input.placeholder",
+    "niveau": "composant",
+    "reference": "{color.text.disabled}",
+    "valeur": "#434343",
+    "description": "Figma : input/placeholder"
+  },
+  {
+    "nom": "--input-border-primary",
+    "chemin": "input.border.primary",
+    "niveau": "composant",
+    "reference": "{color.background.dark}",
+    "valeur": "#000000",
+    "description": "Figma : input/border/primary"
+  },
+  {
+    "nom": "--input-border-focus",
+    "chemin": "input.border.focus",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Figma : input/border/focus"
+  },
+  {
+    "nom": "--input-border-error",
+    "chemin": "input.border.error",
+    "niveau": "composant",
+    "reference": "{color.feedback.error}",
+    "valeur": "#df0505",
+    "description": "Figma : input/border/error"
+  },
+  {
+    "nom": "--input-border-error-text",
+    "chemin": "input.border.error-text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : input/border/error-text"
+  },
+  {
+    "nom": "--input-border-secondary",
+    "chemin": "input.border.secondary",
+    "niveau": "composant",
+    "reference": "{color.action.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : input/border/secondary"
+  },
+  {
+    "nom": "--input-help",
+    "chemin": "input.help",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : input/help"
+  },
+  {
+    "nom": "--input-disabled-bg",
+    "chemin": "input.disabled.bg",
+    "niveau": "composant",
+    "reference": "{color.feedback.disabled-strong}",
+    "valeur": "#afaeae",
+    "description": "Figma : input/disabled/bg"
+  },
+  {
+    "nom": "--input-surface",
+    "chemin": "input.surface",
+    "niveau": "composant",
+    "reference": "{color.background.surface}",
+    "valeur": "#ffffff",
+    "description": "Figma : fond blanc en dur sur espace_à_remplir (la variable input/bg = #f4f4f4 n'est pas utilisée)"
+  },
+  {
+    "nom": "--input-label-inline",
+    "chemin": "input.label-inline",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : libellé « Départ » lié à text/secondary (et non à input/label)"
+  },
+  {
+    "nom": "--input-height",
+    "chemin": "input.height",
+    "niveau": "composant",
+    "reference": "{size.control.large}",
+    "valeur": "54px",
+    "description": "Figma : height/large"
+  },
+  {
+    "nom": "--input-radius",
+    "chemin": "input.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--input-padding-top",
+    "chemin": "input.padding-top",
+    "niveau": "composant",
+    "reference": "{space.2xs}",
+    "valeur": "4px",
+    "description": "Figma : space/4"
+  },
+  {
+    "nom": "--input-padding-inline-start",
+    "chemin": "input.padding-inline-start",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : 8px en dur (égal à space/8)"
+  },
+  {
+    "nom": "--input-font-family",
+    "chemin": "input.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : style Desktop_BodySmall (Bilo)"
+  },
+  {
+    "nom": "--input-font-size",
+    "chemin": "input.font-size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : 16px"
+  },
+  {
+    "nom": "--input-font-weight",
+    "chemin": "input.font-weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--input-line-height",
+    "chemin": "input.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px (style Desktop_BodySmall)"
+  },
+  {
+    "nom": "--nav-link-text",
+    "chemin": "nav-link.text",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : Default lié à text/secondary"
+  },
+  {
+    "nom": "--nav-link-text-hover",
+    "chemin": "nav-link.text-hover",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : Variant2 en #0d49c0 en dur (= Bleu/800 = text/secondary)"
+  },
+  {
+    "nom": "--nav-link-focus-ring",
+    "chemin": "nav-link.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma pour ce composant : reprend feedback/focus"
+  },
+  {
+    "nom": "--nav-link-font-family",
+    "chemin": "nav-link.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--nav-link-size",
+    "chemin": "nav-link.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : Default en Desktop_BodySmall 16px"
+  },
+  {
+    "nom": "--nav-link-line-height",
+    "chemin": "nav-link.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px"
+  },
+  {
+    "nom": "--nav-link-weight",
+    "chemin": "nav-link.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--nav-link-size-hover",
+    "chemin": "nav-link.size-hover",
+    "niveau": "composant",
+    "reference": "{text.body.size-base}",
+    "valeur": "18px",
+    "description": "Figma : Variant2 en Desktop_BodyLink 18px, souligné"
+  },
+  {
+    "nom": "--nav-link-line-height-hover",
+    "chemin": "nav-link.line-height-hover",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-base}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  },
+  {
+    "nom": "--nav-menu-trigger-text",
+    "chemin": "nav-menu.trigger.text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : texte et chevron liés à text/inverse (blanc sur le header bleu)"
+  },
+  {
+    "nom": "--nav-menu-trigger-gap",
+    "chemin": "nav-menu.trigger.gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8"
+  },
+  {
+    "nom": "--nav-menu-trigger-padding",
+    "chemin": "nav-menu.trigger.padding",
+    "niveau": "composant",
+    "reference": "{space.2xs}",
+    "valeur": "4px",
+    "description": "Figma : space/4"
+  },
+  {
+    "nom": "--nav-menu-trigger-size",
+    "chemin": "nav-menu.trigger.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-base}",
+    "valeur": "18px",
+    "description": "Figma : Desktop_BodyBase 18px"
+  },
+  {
+    "nom": "--nav-menu-trigger-line-height",
+    "chemin": "nav-menu.trigger.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-base}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  },
+  {
+    "nom": "--nav-menu-trigger-weight",
+    "chemin": "nav-menu.trigger.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular (fermé)"
+  },
+  {
+    "nom": "--nav-menu-trigger-weight-open",
+    "chemin": "nav-menu.trigger.weight-open",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-strong}",
+    "valeur": 700,
+    "description": "Figma : Bold quand le menu est ouvert (Variant3)"
+  },
+  {
+    "nom": "--nav-menu-panel-bg",
+    "chemin": "nav-menu.panel.bg",
+    "niveau": "composant",
+    "reference": "{color.background.surface}",
+    "valeur": "#ffffff",
+    "description": "Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur"
+  },
+  {
+    "nom": "--nav-menu-panel-radius",
+    "chemin": "nav-menu.panel.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : 12px en dur (= radius/md)"
+  },
+  {
+    "nom": "--nav-menu-panel-padding-block",
+    "chemin": "nav-menu.panel.padding-block",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : 18px en dur ; arrondi à space/16 — voir DECISIONS"
+  },
+  {
+    "nom": "--nav-menu-panel-padding-inline",
+    "chemin": "nav-menu.panel.padding-inline",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : 16px en dur (= space/16)"
+  },
+  {
+    "nom": "--nav-menu-panel-gap",
+    "chemin": "nav-menu.panel.gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : 8px en dur (= space/8)"
+  },
+  {
+    "nom": "--nav-menu-panel-offset",
+    "chemin": "nav-menu.panel.offset",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : 7px entre déclencheur et panneau ; arrondi à space/8"
+  },
+  {
+    "nom": "--nav-menu-font-family",
+    "chemin": "nav-menu.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--nav-menu-focus-ring",
+    "chemin": "nav-menu.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma pour ce composant : reprend feedback/focus"
+  },
+  {
+    "nom": "--offer-bg",
+    "chemin": "offer.bg",
+    "niveau": "composant",
+    "reference": "{color.background.surface}",
+    "valeur": "#ffffff",
+    "description": "Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur"
+  },
+  {
+    "nom": "--offer-text",
+    "chemin": "offer.text",
+    "niveau": "composant",
+    "reference": "{color.text.default}",
+    "valeur": "#000000",
+    "description": "Figma : textes liés à text/default"
+  },
+  {
+    "nom": "--offer-padding",
+    "chemin": "offer.padding",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : 30px en dur ; arrondi à space/32 — voir DECISIONS"
+  },
+  {
+    "nom": "--offer-media-size",
+    "chemin": "offer.media-size",
+    "niveau": "composant",
+    "reference": "{size.media.thumbnail}",
+    "valeur": "140px",
+    "description": "Figma : 139×140 en dur"
+  },
+  {
+    "nom": "--offer-media-radius",
+    "chemin": "offer.media-radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : 12px en dur (= radius/md)"
+  },
+  {
+    "nom": "--offer-media-gap",
+    "chemin": "offer.media-gap",
+    "niveau": "composant",
+    "reference": "{space.xl}",
+    "valeur": "32px",
+    "description": "Figma : 34px (position absolue) ; arrondi à space/32 — voir DECISIONS"
+  },
+  {
+    "nom": "--offer-col-place",
+    "chemin": "offer.col-place",
+    "niveau": "composant",
+    "reference": "{size.column.l}",
+    "valeur": "186px",
+    "description": "Figma : bloc ville/pays de 186px"
+  },
+  {
+    "nom": "--offer-col-badge",
+    "chemin": "offer.col-badge",
+    "niveau": "composant",
+    "reference": "{size.column.s}",
+    "valeur": "158px",
+    "description": "Figma : colonne du badge de 158px"
+  },
+  {
+    "nom": "--offer-col-trip",
+    "chemin": "offer.col-trip",
+    "niveau": "composant",
+    "reference": "{size.column.m}",
+    "valeur": "179px",
+    "description": "Figma : texte « Aller-retour » de 179px"
+  },
+  {
+    "nom": "--offer-font-family",
+    "chemin": "offer.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--offer-city-size",
+    "chemin": "offer.city.size",
+    "niveau": "composant",
+    "reference": "{text.subtitle.size}",
+    "valeur": "32px",
+    "description": "Figma : Desktop_Subtitle 32px"
+  },
+  {
+    "nom": "--offer-city-weight",
+    "chemin": "offer.city.weight",
+    "niveau": "composant",
+    "reference": "{text.subtitle.font-weight}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--offer-city-line-height",
+    "chemin": "offer.city.line-height",
+    "niveau": "composant",
+    "reference": "{text.subtitle.line-height}",
+    "valeur": "40px",
+    "description": "Figma : 40px"
+  },
+  {
+    "nom": "--offer-country-size",
+    "chemin": "offer.country.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : Desktop_BodySmall 16px"
+  },
+  {
+    "nom": "--offer-country-weight",
+    "chemin": "offer.country.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--offer-country-line-height",
+    "chemin": "offer.country.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px"
+  },
+  {
+    "nom": "--offer-trip-size",
+    "chemin": "offer.trip.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-base}",
+    "valeur": "18px",
+    "description": "Figma : Desktop_BodyBase 18px"
+  },
+  {
+    "nom": "--offer-trip-weight",
+    "chemin": "offer.trip.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--offer-trip-line-height",
+    "chemin": "offer.trip.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-base}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  },
+  {
+    "nom": "--offer-price-size",
+    "chemin": "offer.price.size",
+    "niveau": "composant",
+    "reference": "{text.header.size}",
+    "valeur": "24px",
+    "description": "Figma : Desktop_Header 24px"
+  },
+  {
+    "nom": "--offer-price-weight",
+    "chemin": "offer.price.weight",
+    "niveau": "composant",
+    "reference": "{text.header.font-weight}",
+    "valeur": 700,
+    "description": "Figma : Bold"
+  },
+  {
+    "nom": "--offer-price-line-height",
+    "chemin": "offer.price.line-height",
+    "niveau": "composant",
+    "reference": "{text.header.line-height}",
+    "valeur": "32px",
+    "description": "Figma : 32px"
+  },
+  {
+    "nom": "--radio-text",
+    "chemin": "radio.text",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : texte lié à text/secondary"
+  },
+  {
+    "nom": "--radio-indicator-border",
+    "chemin": "radio.indicator.border",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : trait #0D49C0 en dur dans le SVG (= Bleu/800, même couleur que text/secondary)"
+  },
+  {
+    "nom": "--radio-indicator-fill-checked",
+    "chemin": "radio.indicator.fill-checked",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : remplissage #0D49C0 en dur dans le SVG de l'état sélectionné"
+  },
+  {
+    "nom": "--radio-indicator-size",
+    "chemin": "radio.indicator.size",
+    "niveau": "composant",
+    "reference": "{size.icon.m}",
+    "valeur": "24px",
+    "description": "Figma : cercle de 24px"
+  },
+  {
+    "nom": "--radio-indicator-border-width",
+    "chemin": "radio.indicator.border-width",
+    "niveau": "composant",
+    "reference": "{border.width.control}",
+    "valeur": "2px",
+    "description": "Figma : trait de 2px"
+  },
+  {
+    "nom": "--radio-focus-ring",
+    "chemin": "radio.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma pour ce composant : reprend feedback/focus comme button/focus/ring"
+  },
+  {
+    "nom": "--radio-height",
+    "chemin": "radio.height",
+    "niveau": "composant",
+    "reference": "{size.control.large}",
+    "valeur": "54px",
+    "description": "Figma : hauteur 54px en dur (égale à height/large)"
+  },
+  {
+    "nom": "--radio-gap",
+    "chemin": "radio.gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8"
+  },
+  {
+    "nom": "--radio-padding-inline",
+    "chemin": "radio.padding-inline",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8"
+  },
+  {
+    "nom": "--radio-font-family",
+    "chemin": "radio.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : style Desktop_BodySmall (Bilo)"
+  },
+  {
+    "nom": "--radio-font-size",
+    "chemin": "radio.font-size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : 16px"
+  },
+  {
+    "nom": "--radio-font-weight",
+    "chemin": "radio.font-weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--radio-line-height",
+    "chemin": "radio.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px (style Desktop_BodySmall)"
+  },
+  {
+    "nom": "--range-text",
+    "chemin": "range.text",
+    "niveau": "composant",
+    "reference": "{color.text.inverse}",
+    "valeur": "#ffffff",
+    "description": "Figma : libellés en blanc en dur (text-white) — voir DECISIONS"
+  },
+  {
+    "nom": "--range-font-family",
+    "chemin": "range.font-family",
+    "niveau": "composant",
+    "reference": "{text.body.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Bilo"
+  },
+  {
+    "nom": "--range-size",
+    "chemin": "range.size",
+    "niveau": "composant",
+    "reference": "{text.body.size-small}",
+    "valeur": "16px",
+    "description": "Figma : Desktop_BodySmall 16px"
+  },
+  {
+    "nom": "--range-line-height",
+    "chemin": "range.line-height",
+    "niveau": "composant",
+    "reference": "{text.body.line-height-small}",
+    "valeur": "24px",
+    "description": "Figma : 24px"
+  },
+  {
+    "nom": "--range-weight",
+    "chemin": "range.weight",
+    "niveau": "composant",
+    "reference": "{text.body.font-weight-base}",
+    "valeur": 400,
+    "description": "Figma : Regular"
+  },
+  {
+    "nom": "--range-gap",
+    "chemin": "range.gap",
+    "niveau": "composant",
+    "reference": "{space.2xs}",
+    "valeur": "4px",
+    "description": "Figma : 4 à 5px entre libellés ; space/4"
+  },
+  {
+    "nom": "--range-bar-gap",
+    "chemin": "range.bar-gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8 entre libellés et barre"
+  },
+  {
+    "nom": "--range-track-height",
+    "chemin": "range.track.height",
+    "niveau": "composant",
+    "reference": "{size.slider.track}",
+    "valeur": "9px",
+    "description": "Figma : 9px"
+  },
+  {
+    "nom": "--range-track-border",
+    "chemin": "range.track.border",
+    "niveau": "composant",
+    "reference": "{color.action.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : bordure liée à input/border/secondary"
+  },
+  {
+    "nom": "--range-track-border-width",
+    "chemin": "range.track.border-width",
+    "niveau": "composant",
+    "reference": "{border.width.hairline}",
+    "valeur": "1px",
+    "description": "Figma : 1px"
+  },
+  {
+    "nom": "--range-track-radius",
+    "chemin": "range.track.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--range-fill",
+    "chemin": "range.fill",
+    "niveau": "composant",
+    "reference": "{color.background.brand}",
+    "valeur": "#0d49c0",
+    "description": "Figma : remplissage lié à background/brand"
+  },
+  {
+    "nom": "--range-thumb-size",
+    "chemin": "range.thumb.size",
+    "niveau": "composant",
+    "reference": "{size.slider.thumb}",
+    "valeur": "9px",
+    "description": "Figma : 9px"
+  },
+  {
+    "nom": "--range-thumb-bg",
+    "chemin": "range.thumb.bg",
+    "niveau": "composant",
+    "reference": "{color.action.secondary-press}",
+    "valeur": "#10295b",
+    "description": "Figma : poignée liée à action/secondary-press"
+  },
+  {
+    "nom": "--range-thumb-radius",
+    "chemin": "range.thumb.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.full}",
+    "valeur": "999px",
+    "description": "Figma : radius/full"
+  },
+  {
+    "nom": "--range-focus-ring",
+    "chemin": "range.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma : reprend feedback/focus"
+  },
+  {
+    "nom": "--search-form-bg",
+    "chemin": "search-form.bg",
+    "niveau": "composant",
+    "reference": "{color.background.accent}",
+    "valeur": "#f1c931",
+    "description": "Figma : fond lié à text/brand (#f1c931)"
+  },
+  {
+    "nom": "--search-form-radius",
+    "chemin": "search-form.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : radius/md"
+  },
+  {
+    "nom": "--search-form-padding",
+    "chemin": "search-form.padding",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : 17px × 16px en dur ; arrondi à space/16"
+  },
+  {
+    "nom": "--search-form-gap",
+    "chemin": "search-form.gap",
+    "niveau": "composant",
+    "reference": "{space.s}",
+    "valeur": "12px",
+    "description": "Figma : 12px en dur (= space/12) entre les rangées"
+  },
+  {
+    "nom": "--search-form-column-gap",
+    "chemin": "search-form.column-gap",
+    "niveau": "composant",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "Figma : space/16 entre les deux colonnes"
+  },
+  {
+    "nom": "--search-form-pair-gap",
+    "chemin": "search-form.pair-gap",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : space/8 entre deux champs d'une même colonne"
+  },
+  {
+    "nom": "--search-form-fields-inset",
+    "chemin": "search-form.fields-inset",
+    "niveau": "composant",
+    "reference": "{space.s}",
+    "valeur": "12px",
+    "description": "Figma : 12px en dur à gauche des champs (= space/12)"
+  },
+  {
+    "nom": "--search-form-choice-gap",
+    "chemin": "search-form.choice.gap",
+    "niveau": "composant",
+    "reference": "{space.s}",
+    "valeur": "12px",
+    "description": "Figma : space/12 entre les options"
+  },
+  {
+    "nom": "--search-form-choice-padding-block",
+    "chemin": "search-form.choice.padding-block",
+    "niveau": "composant",
+    "reference": "{space.xs}",
+    "valeur": "8px",
+    "description": "Figma : 8px en dur"
+  },
+  {
+    "nom": "--search-form-choice-padding-inline",
+    "chemin": "search-form.choice.padding-inline",
+    "niveau": "composant",
+    "reference": "{space.s}",
+    "valeur": "12px",
+    "description": "Figma : space/12 à gauche, 8px à droite ; uniformisé à space/12"
+  },
+  {
+    "nom": "--search-form-choice-height",
+    "chemin": "search-form.choice.height",
+    "niveau": "composant",
+    "reference": "{size.icon.m}",
+    "valeur": "24px",
+    "description": "Figma : options de 24px de haut dans le formulaire (54px pour le composant seul)"
+  },
+  {
+    "nom": "--search-form-swap-bg",
+    "chemin": "search-form.swap.bg",
+    "niveau": "composant",
+    "reference": "{color.background.default}",
+    "valeur": "#f4f4f4",
+    "description": "Figma : cercle intérieur lié à background/default"
+  },
+  {
+    "nom": "--search-form-swap-ring",
+    "chemin": "search-form.swap.ring",
+    "niveau": "composant",
+    "reference": "{color.background.accent}",
+    "valeur": "#f1c931",
+    "description": "Figma : cercle extérieur de 45px #f1c931 en dur (anneau jaune)"
+  },
+  {
+    "nom": "--search-form-swap-ring-width",
+    "chemin": "search-form.swap.ring-width",
+    "niveau": "composant",
+    "reference": "{border.width.control}",
+    "valeur": "2px",
+    "description": "Figma : anneau de 2,5px (45 − 40) ; arrondi à 2px"
+  },
+  {
+    "nom": "--search-form-swap-size",
+    "chemin": "search-form.swap.size",
+    "niveau": "composant",
+    "reference": "{size.control.small}",
+    "valeur": "40px",
+    "description": "Figma : cercle de 40px (= height/small)"
+  },
+  {
+    "nom": "--search-form-swap-icon",
+    "chemin": "search-form.swap.icon",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : flèches #0D49C0 en dur (= text/secondary)"
+  },
+  {
+    "nom": "--search-form-swap-focus-ring",
+    "chemin": "search-form.swap.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma : reprend feedback/focus"
+  },
+  {
+    "nom": "--tile-bg",
+    "chemin": "tile.bg",
+    "niveau": "composant",
+    "reference": "{color.background.surface}",
+    "valeur": "#ffffff",
+    "description": "Figma : fond Default lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur"
+  },
+  {
+    "nom": "--tile-bg-hover",
+    "chemin": "tile.bg-hover",
+    "niveau": "composant",
+    "reference": "{color.action.primary-hover}",
+    "valeur": "#f9eb8f",
+    "description": "Figma : fond Variant2 (survol) lié à action/primary-hover"
+  },
+  {
+    "nom": "--tile-bg-press",
+    "chemin": "tile.bg-press",
+    "niveau": "composant",
+    "reference": "{color.action.primary}",
+    "valeur": "#f1c931",
+    "description": "Figma : fond Variant3 (pressé) #f1c931 en dur (= yellow/400 = action/primary)"
+  },
+  {
+    "nom": "--tile-text",
+    "chemin": "tile.text",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : libellé et icône Default liés à text/secondary"
+  },
+  {
+    "nom": "--tile-text-hover",
+    "chemin": "tile.text-hover",
+    "niveau": "composant",
+    "reference": "{color.text.hover}",
+    "valeur": "#0e72ff",
+    "description": "Figma : libellé et icône Variant2 liés à text/hover"
+  },
+  {
+    "nom": "--tile-text-press",
+    "chemin": "tile.text-press",
+    "niveau": "composant",
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma : libellé Variant3 lié à text/secondary"
+  },
+  {
+    "nom": "--tile-focus-ring",
+    "chemin": "tile.focus-ring",
+    "niveau": "composant",
+    "reference": "{color.feedback.focus}",
+    "valeur": "#9e13b6",
+    "description": "Absent de Figma pour ce composant : reprend feedback/focus"
+  },
+  {
+    "nom": "--tile-radius",
+    "chemin": "tile.radius",
+    "niveau": "composant",
+    "reference": "{shape.corner.medium}",
+    "valeur": "12px",
+    "description": "Figma : 12px en dur (= radius/md)"
+  },
+  {
+    "nom": "--tile-gap",
+    "chemin": "tile.gap",
+    "niveau": "composant",
+    "reference": "{space.2xs}",
+    "valeur": "4px",
+    "description": "Figma : icône et libellé en position absolue, écart ≈ 5,6px ; arrondi à space/4 — voir DECISIONS"
+  },
+  {
+    "nom": "--tile-font-family",
+    "chemin": "tile.font-family",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.font-family}",
+    "valeur": "Bilo",
+    "description": "Figma : Desktop_SubHeading"
+  },
+  {
+    "nom": "--tile-font-size",
+    "chemin": "tile.font-size",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.size}",
+    "valeur": "20px",
+    "description": "Figma : 20px"
+  },
+  {
+    "nom": "--tile-font-weight",
+    "chemin": "tile.font-weight",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.font-weight}",
+    "valeur": 500,
+    "description": "Figma : Medium"
+  },
+  {
+    "nom": "--tile-line-height",
+    "chemin": "tile.line-height",
+    "niveau": "composant",
+    "reference": "{text.sub-heading.line-height}",
+    "valeur": "28px",
+    "description": "Figma : 28px"
+  }
+]

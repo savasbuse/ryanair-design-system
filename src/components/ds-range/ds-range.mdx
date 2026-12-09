@@ -1,0 +1,32 @@
+import { Meta, Canvas, ArgTypes, Description } from '@storybook/addon-docs/blocks';
+import * as Stories from './ds-range.stories.js';
+
+<Meta of={Stories} />
+
+# ds-range
+
+Curseur à une ou deux poignées.
+
+<Canvas of={Stories.TousLesEtats} />
+
+## Attributs, slots et parties
+
+Générés depuis les commentaires JSDoc (Custom Elements Manifest).
+
+<ArgTypes of={Stories} />
+
+## Décisions
+
+### Ce qui vient de Figma
+
+- Calques `bar prix` et `bar heure arrive` du composant `Component 1` (101:4791) : barre de 9px, remplissage `background/brand`, poignée `action/secondary-press`.
+
+### Ce qui a été arbitré, et pourquoi
+
+| Sujet | Choix | Pourquoi |
+|---|---|---|
+| Nouveau composant | curseurs natifs réutilisables | Figma n'en fait pas un composant (n° 55). |
+| Valeurs | bornes Figma (10 – 10 000 €, 00:00 – 23:59), pas de démonstration | Figma n'indique ni valeur choisie ni pas (n° 58). |
+| Contraste | textes blancs sur jaune gardés | conflit avec la lisibilité, à trancher (n° 54). |
+
+Les numéros renvoient à `DECISIONS-MANQUANTES.md`, où chaque point attend la validation du designer.
