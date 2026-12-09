@@ -311,7 +311,7 @@
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { display: block; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
+              "default": "` :host { display: block; block-size: 100%; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
             },
             {
               "kind": "field",
@@ -479,6 +479,91 @@
           "declaration": {
             "name": "DsRadio",
             "module": "src/components/ds-radio/ds-radio.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-tile/ds-tile.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Tuile d'accès rapide (« Mes réservations », « Infos trafique »). Composant Figma : `mes réservations` (137:3451).\n\nLa propriété Figma `click` devient l'attribut `click` :\n`Variant2` = survol, `Variant3` = pressé. Ces apparences s'appliquent aussi au survol\net à l'appui réels. Avec `href`, la tuile est un lien ; sans, c'est un bouton.\n\nLa tuile prend la largeur et la hauteur de son conteneur.",
+          "name": "DsTile",
+          "cssParts": [
+            {
+              "description": "Le lien ou le bouton natif.",
+              "name": "control"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Icône (SVG en `currentColor` pour suivre la couleur du libellé).",
+              "name": "icon"
+            },
+            {
+              "description": "Libellé.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "method",
+              "name": "_render"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; block-size: 100%; } [part=\"control\"] { all: unset; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--tile-gap); inline-size: 100%; block-size: 100%; border-radius: var(--tile-radius); background: var(--tile-bg); color: var(--tile-text); font-family: var(--tile-font-family); font-size: var(--tile-font-size); font-weight: var(--tile-font-weight); line-height: var(--tile-line-height); text-align: center; cursor: pointer; } .icon { display: flex; } .icon:not(:has(::slotted(*))) { display: none; } /* Variant2 = survol */ :host([click=\"Variant2\"]) [part=\"control\"], [part=\"control\"]:hover { background: var(--tile-bg-hover); color: var(--tile-text-hover); } /* Variant3 = pressé */ :host([click=\"Variant3\"]) [part=\"control\"], [part=\"control\"]:active { background: var(--tile-bg-press); color: var(--tile-text-press); } /* Focus clavier : absent de Figma, reprend feedback/focus ; épaisseur par défaut du navigateur */ [part=\"control\"]:focus-visible { outline: medium solid var(--tile-focus-ring); } `"
+            }
+          ],
+          "events": [
+            {
+              "description": "Événement natif.",
+              "name": "click"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "href",
+              "type": {
+                "text": "string"
+              },
+              "description": "Adresse du lien. Sans `href`, la tuile est un `<button>`."
+            },
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\"|\"Variant3\""
+              },
+              "description": "Variante Figma. Variant2 = survol, Variant3 = pressé.",
+              "name": "click"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-tile",
+          "customElement": true,
+          "summary": "Tuile cliquable : une icône au-dessus d'un libellé."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsTile",
+          "declaration": {
+            "name": "DsTile",
+            "module": "src/components/ds-tile/ds-tile.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-tile",
+          "declaration": {
+            "name": "DsTile",
+            "module": "src/components/ds-tile/ds-tile.js"
           }
         }
       ]

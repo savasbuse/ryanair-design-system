@@ -1,0 +1,69 @@
+{
+  "tile": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.surface}",
+      "$description": "Figma : fond Default lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur"
+    },
+    "bg-hover": {
+      "$type": "color",
+      "$value": "{color.action.primary-hover}",
+      "$description": "Figma : fond Variant2 (survol) lié à action/primary-hover"
+    },
+    "bg-press": {
+      "$type": "color",
+      "$value": "{color.action.primary}",
+      "$description": "Figma : fond Variant3 (pressé) #f1c931 en dur (= yellow/400 = action/primary)"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.secondary}",
+      "$description": "Figma : libellé et icône Default liés à text/secondary"
+    },
+    "text-hover": {
+      "$type": "color",
+      "$value": "{color.text.hover}",
+      "$description": "Figma : libellé et icône Variant2 liés à text/hover"
+    },
+    "text-press": {
+      "$type": "color",
+      "$value": "{color.text.secondary}",
+      "$description": "Figma : libellé Variant3 lié à text/secondary"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{color.feedback.focus}",
+      "$description": "Absent de Figma pour ce composant : reprend feedback/focus"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{shape.corner.medium}",
+      "$description": "Figma : 12px en dur (= radius/md)"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.2xs}",
+      "$description": "Figma : icône et libellé en position absolue, écart ≈ 5,6px ; arrondi à space/4 — voir DECISIONS"
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.sub-heading.font-family}",
+      "$description": "Figma : Desktop_SubHeading"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{text.sub-heading.size}",
+      "$description": "Figma : 20px"
+    },
+    "font-weight": {
+      "$type": "fontWeight",
+      "$value": "{text.sub-heading.font-weight}",
+      "$description": "Figma : Medium"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "{text.sub-heading.line-height}",
+      "$description": "Figma : 28px"
+    }
+  }
+}

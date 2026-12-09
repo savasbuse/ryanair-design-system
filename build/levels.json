@@ -237,5 +237,18 @@
   "--text-title-page-font-family": "semantique",
   "--text-title-page-font-weight": "semantique",
   "--text-title-page-line-height": "semantique",
-  "--text-title-page-size": "semantique"
+  "--text-title-page-size": "semantique",
+  "--tile-bg": "composant",
+  "--tile-bg-hover": "composant",
+  "--tile-bg-press": "composant",
+  "--tile-focus-ring": "composant",
+  "--tile-font-family": "composant",
+  "--tile-font-size": "composant",
+  "--tile-font-weight": "composant",
+  "--tile-gap": "composant",
+  "--tile-line-height": "composant",
+  "--tile-radius": "composant",
+  "--tile-text": "composant",
+  "--tile-text-hover": "composant",
+  "--tile-text-press": "composant"
 }

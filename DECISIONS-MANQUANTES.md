@@ -68,3 +68,12 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 32. **Taille de la carte** : 321×472 dans le composant, mais 282×459 dans la page ACCUEIL. La carte prend donc la taille de son conteneur.
 33. **Survol** : `Variant2` s'applique au survol, et aussi quand le focus clavier est dans la carte (pour l'accessibilité). Le texte du bouton change alors de couleur (`action/secondary-press`), comme dans Figma.
 34. **Texte du bouton** : Figma écrit « Achéter Maintenant » dans le composant, et « Acheter Maintenant » dans la page. J'ai utilisé l'orthographe de la page.
+
+## Phase 3 : ds-tile
+
+35. **Propriété `click`** : `Variant2` = survol, `Variant3` = pressé (d'après les couleurs). Elles s'appliquent aussi au survol et à l'appui réels. Le renommer en Figma (par exemple `état : default / hover / pressed`) ?
+36. **Valeurs en dur** : le fond pressé est en `#f1c931` (= `yellow/400`, relié à `action/primary`), l'arrondi en 12px (relié à `radius/md`). Le fond par défaut est lié à `text/inverse`, une couleur de texte : je l'ai relié à `color.background.surface` (même blanc).
+37. **Position icône / libellé** : en position absolue dans Figma, avec un écart d'environ 5,6px. Je les ai empilés avec un écart `space/4` (4px). Écart total de moins de 3px. Faut-il un espacement précis ?
+38. **Taille** : 798×173 dans le composant, 798 et 815 de large dans la page. La tuile prend la taille de son conteneur ; la marge intérieure de 10px (en dur) n'a pas d'effet visible et n'est pas reprise.
+39. **Icône** : le SVG Figma existe en deux couleurs, avec le même tracé. J'en ai fait une seule icône `src/assets/icons/briefcase.svg` qui prend la couleur du texte (`currentColor`). L'original reste dans `figma-extract/assets/ds-tile/`.
+40. **Infos trafique** : dans la capture de la page ACCUEIL, les tuiles n'ont pas d'icône. À vérifier en Phase 5.

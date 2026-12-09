@@ -239,6 +239,19 @@
   --radio-font-size: var(--text-body-size-small); /** Figma : 16px */
   --radio-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
   --radio-line-height: var(--text-body-line-height-small); /** Figma : variable Body/line_height_small = 28px (le style Desktop_BodySmall dit 24px, voir question 7) */
+  --tile-bg: var(--color-background-surface); /** Figma : fond Default lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
+  --tile-bg-hover: var(--color-action-primary-hover); /** Figma : fond Variant2 (survol) lié à action/primary-hover */
+  --tile-bg-press: var(--color-action-primary); /** Figma : fond Variant3 (pressé) #f1c931 en dur (= yellow/400 = action/primary) */
+  --tile-text: var(--color-text-secondary); /** Figma : libellé et icône Default liés à text/secondary */
+  --tile-text-hover: var(--color-text-hover); /** Figma : libellé et icône Variant2 liés à text/hover */
+  --tile-text-press: var(--color-text-secondary); /** Figma : libellé Variant3 lié à text/secondary */
+  --tile-focus-ring: var(--color-feedback-focus); /** Absent de Figma pour ce composant : reprend feedback/focus */
+  --tile-radius: var(--shape-corner-medium); /** Figma : 12px en dur (= radius/md) */
+  --tile-gap: var(--space-2xs); /** Figma : icône et libellé en position absolue, écart ≈ 5,6px ; arrondi à space/4 — voir DECISIONS */
+  --tile-font-family: var(--text-sub-heading-font-family); /** Figma : Desktop_SubHeading */
+  --tile-font-size: var(--text-sub-heading-size); /** Figma : 20px */
+  --tile-font-weight: var(--text-sub-heading-font-weight); /** Figma : Medium */
+  --tile-line-height: var(--text-sub-heading-line-height); /** Figma : 28px */
   --checkbox-border: var(--input-border-primary); /** Figma : checkbox/border */
   --checkbox-focus-ring: var(--button-focus-ring); /** Figma : checkbox/focus-ring */
   --checkbox-disabled: var(--button-disabled-bg); /** Figma : checkbox/disabled */
