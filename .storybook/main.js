@@ -7,5 +7,11 @@ export default defineMain({
     '../src/**/*.stories.@(js|mjs)',
   ],
   addons: ['@storybook/addon-a11y', '@storybook/addon-docs'],
-  framework: '@storybook/web-components-vite',
+  framework: {
+    name: '@storybook/web-components-vite',
+    options: {
+      // Manifeste généré par « npm run analyze » (attributs, slots, parties documentés en JSDoc)
+      customElementsManifest: '../custom-elements.json',
+    },
+  },
 });

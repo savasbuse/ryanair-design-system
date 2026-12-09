@@ -141,10 +141,37 @@
   --button-secondry-bg-hover: var(--color-action-secondary-hover); /** Figma : button/secondry/bg-hover */
   --button-secondry-bg-press: var(--color-action-secondary-press); /** Figma : button/secondry/bg-press */
   --button-secondry-text: var(--color-text-brand); /** Figma : button/secondry/text */
+  --button-secondry-text-hover: var(--color-action-primary-hover); /** Figma : texte secondary/hover lié à button/primary/bg-hover */
+  --button-secondry-bg-disabled: var(--color-text-disabled); /** Figma : fond secondary/disabeled lié à button/disabled/text */
+  --button-secondry-text-disabled: var(--color-feedback-disabled); /** Figma : texte secondary/disabeled lié à button/disabled/bg */
+  --button-secondry-bg-error: var(--color-action-erro-secondary); /** Figma : fond secondary/error lié à action/erro-secondary */
+  --button-secondry-text-error: var(--color-feedback-disabled); /** Figma : texte secondary/error lié à button/disabled/bg */
   --button-primary-bg: var(--color-action-primary); /** Figma : button/primary/bg */
   --button-primary-bg-hover: var(--color-action-primary-hover); /** Figma : button/primary/bg-hover */
   --button-primary-bg-press: var(--color-action-primary-press); /** Figma : button/primary/bg-press */
   --button-primary-text-primary: var(--color-text-secondary); /** Figma : button/primary/text-primary */
+  --button-primary-text-hover: var(--color-action-secondary-hover); /** Figma : texte du bouton primary/hover lié à button/secondry/bg-hover */
+  --button-primary-bg-disabled: var(--color-feedback-disabled-strong); /** Figma : fond primary/disabeled lié à input/disabled/bg */
+  --button-primary-text-disabled: var(--color-text-default); /** Figma : texte primary/disabeled lié à input/text */
+  --button-primary-bg-error: var(--color-feedback-error); /** Figma : fond primary/error lié à input/border/error */
+  --button-primary-text-error: var(--color-text-inverse); /** Figma : texte primary/error lié à input/border/error-text */
+  --button-tertiary-text: var(--color-text-secondary); /** Figma : texte tertiary/default lié à button/primary/text-primary */
+  --button-tertiary-text-hover: var(--color-action-secondary-hover); /** Figma : texte tertiary/hover lié à button/secondry/bg-hover */
+  --button-tertiary-text-disabled: var(--color-text-disabled); /** Figma : texte tertiary/disabeled lié à button/disabled/text */
+  --button-tertiary-text-error: var(--color-feedback-error); /** Figma : texte tertiary/error lié à input/border/error */
+  --button-height-large: var(--size-control-large); /** Figma : height/large */
+  --button-height-base: var(--size-control-base); /** Figma : height/base */
+  --button-height-small: var(--size-control-small); /** Figma : height/small */
+  --button-radius-large: var(--shape-corner-full); /** Figma : radius/full */
+  --button-radius-base: var(--shape-corner-medium); /** Figma : radius/md */
+  --button-radius-small: var(--shape-corner-medium); /** Figma : radius/md */
+  --button-padding-inline: var(--space-xl); /** Figma : padding horizontal de 32px, valeur brute non liée à une variable (égale à space/32) */
+  --button-font-family: var(--text-body-font-family); /** Figma : style Desktop_BodyStrong / Desktop_BodyBase (Bilo) */
+  --button-font-size: var(--text-body-size-base); /** Figma : 18px (Desktop_BodyStrong / Desktop_BodyBase) */
+  --button-line-height: var(--text-body-line-height-base); /** Figma : 28px */
+  --button-font-weight-large: var(--text-body-font-weight-strong); /** Figma : Desktop_BodyStrong (Bold) */
+  --button-font-weight-base: var(--text-body-font-weight-strong); /** Figma : Desktop_BodyStrong (Bold), sauf état error en Regular */
+  --button-font-weight-small: var(--text-body-font-weight-base); /** Figma : Desktop_BodyBase (Regular) */
   --checkbox-bg: var(--color-background-default); /** Figma : checkbox/bg */
   --checkbox-bg-coché: var(--color-background-brand); /** Figma : checkbox/bg-coché */
   --checkbox-label: var(--color-background-default); /** Figma : checkbox/label */

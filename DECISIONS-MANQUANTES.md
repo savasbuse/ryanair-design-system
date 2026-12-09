@@ -35,3 +35,12 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 11. **Focus** : la variable `button/focus/ring` existe, mais aucun composant ne montre l'état focus. À quoi ressemble-t-il (épaisseur, décalage du contour) ?
 12. **Active / pressé** : les variables `*-press` existent, mais aucune variante ne les utilise. Faut-il les appliquer à l'état active ?
 13. **Footer** : ce n'est pas un composant dans Figma. Faut-il en faire un `ds-footer` ?
+
+## Phase 3 : ds-button
+
+14. **Focus** : Figma donne la couleur (`button/focus/ring`, violet), mais ni l'épaisseur ni le décalage du contour. J'utilise l'épaisseur par défaut du navigateur (`medium`). Quelle épaisseur, et au nom de quel principe ?
+15. **Pressé (active)** : aucune variante Figma. J'applique les tokens Figma `button/primary/bg-press` et `button/secondry/bg-press` (fond seul). Que fait le texte, et que fait le bouton tertiary ?
+16. **Graisse en état error, taille base** : dans Figma, le texte est en Regular, alors qu'il est en Bold dans tous les autres états de cette taille. J'ai suivi la règle générale (Bold). Est-ce un oubli dans Figma ?
+17. **Liaisons croisées dans Figma** : le bouton utilise des variables d'autres composants (`input/*`), et des couleurs de fond pour du texte (`button/disabled/bg` sur le texte secondary disabled). J'ai créé des tokens `button.*` dédiés, qui pointent vers le même sémantique. Les valeurs sont identiques, mais à valider.
+18. **`button/secondry/text`** existe dans Figma, mais le texte secondary est lié à `button/primary/bg`. J'utilise `button/secondry/text` : même valeur (`yellow/400`), mais intention plus claire.
+19. **Padding horizontal** : 32px en dur dans Figma (non lié à une variable). Relié à `space.xl` (= `space/32`).

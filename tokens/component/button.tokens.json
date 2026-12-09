@@ -39,6 +39,31 @@
         "$type": "color",
         "$value": "{color.text.brand}",
         "$description": "Figma : button/secondry/text"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.action.primary-hover}",
+        "$description": "Figma : texte secondary/hover lié à button/primary/bg-hover"
+      },
+      "bg-disabled": {
+        "$type": "color",
+        "$value": "{color.text.disabled}",
+        "$description": "Figma : fond secondary/disabeled lié à button/disabled/text"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "{color.feedback.disabled}",
+        "$description": "Figma : texte secondary/disabeled lié à button/disabled/bg"
+      },
+      "bg-error": {
+        "$type": "color",
+        "$value": "{color.action.erro-secondary}",
+        "$description": "Figma : fond secondary/error lié à action/erro-secondary"
+      },
+      "text-error": {
+        "$type": "color",
+        "$value": "{color.feedback.disabled}",
+        "$description": "Figma : texte secondary/error lié à button/disabled/bg"
       }
     },
     "primary": {
@@ -61,6 +86,124 @@
         "$type": "color",
         "$value": "{color.text.secondary}",
         "$description": "Figma : button/primary/text-primary"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.action.secondary-hover}",
+        "$description": "Figma : texte du bouton primary/hover lié à button/secondry/bg-hover"
+      },
+      "bg-disabled": {
+        "$type": "color",
+        "$value": "{color.feedback.disabled-strong}",
+        "$description": "Figma : fond primary/disabeled lié à input/disabled/bg"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "{color.text.default}",
+        "$description": "Figma : texte primary/disabeled lié à input/text"
+      },
+      "bg-error": {
+        "$type": "color",
+        "$value": "{color.feedback.error}",
+        "$description": "Figma : fond primary/error lié à input/border/error"
+      },
+      "text-error": {
+        "$type": "color",
+        "$value": "{color.text.inverse}",
+        "$description": "Figma : texte primary/error lié à input/border/error-text"
+      }
+    },
+    "tertiary": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Figma : texte tertiary/default lié à button/primary/text-primary"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.action.secondary-hover}",
+        "$description": "Figma : texte tertiary/hover lié à button/secondry/bg-hover"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "{color.text.disabled}",
+        "$description": "Figma : texte tertiary/disabeled lié à button/disabled/text"
+      },
+      "text-error": {
+        "$type": "color",
+        "$value": "{color.feedback.error}",
+        "$description": "Figma : texte tertiary/error lié à input/border/error"
+      }
+    },
+    "height": {
+      "large": {
+        "$type": "dimension",
+        "$value": "{size.control.large}",
+        "$description": "Figma : height/large"
+      },
+      "base": {
+        "$type": "dimension",
+        "$value": "{size.control.base}",
+        "$description": "Figma : height/base"
+      },
+      "small": {
+        "$type": "dimension",
+        "$value": "{size.control.small}",
+        "$description": "Figma : height/small"
+      }
+    },
+    "radius": {
+      "large": {
+        "$type": "dimension",
+        "$value": "{shape.corner.full}",
+        "$description": "Figma : radius/full"
+      },
+      "base": {
+        "$type": "dimension",
+        "$value": "{shape.corner.medium}",
+        "$description": "Figma : radius/md"
+      },
+      "small": {
+        "$type": "dimension",
+        "$value": "{shape.corner.medium}",
+        "$description": "Figma : radius/md"
+      }
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.xl}",
+      "$description": "Figma : padding horizontal de 32px, valeur brute non liée à une variable (égale à space/32)"
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : style Desktop_BodyStrong / Desktop_BodyBase (Bilo)"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{text.body.size-base}",
+      "$description": "Figma : 18px (Desktop_BodyStrong / Desktop_BodyBase)"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "{text.body.line-height-base}",
+      "$description": "Figma : 28px"
+    },
+    "font-weight": {
+      "large": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-strong}",
+        "$description": "Figma : Desktop_BodyStrong (Bold)"
+      },
+      "base": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-strong}",
+        "$description": "Figma : Desktop_BodyStrong (Bold), sauf état error en Regular"
+      },
+      "small": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-base}",
+        "$description": "Figma : Desktop_BodyBase (Regular)"
       }
     }
   }

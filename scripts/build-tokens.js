@@ -15,6 +15,25 @@ import StyleDictionary from 'style-dictionary';
 const IDENTITES = ['avant', 'apres'];
 const root = path.resolve(import.meta.dirname, '..');
 
+/** Niveau d'un token, d'après le dossier de son fichier source. */
+const niveau = (filePath) => {
+  if (filePath.includes('tokens/component/')) return 'composant';
+  if (filePath.includes('tokens/semantic/')) return 'semantique';
+  return 'primitif'; // tokens/primitives/ et tokens/brands/<id>/
+};
+
+// build/levels.json : { "--nom-de-variable": "primitif" | "semantique" | "composant" }
+// Utilisé par scripts/check-tokens.js pour refuser les primitifs dans les composants.
+StyleDictionary.registerFormat({
+  name: 'json/levels',
+  format: ({ dictionary }) =>
+    JSON.stringify(
+      Object.fromEntries(dictionary.allTokens.map((t) => [`--${t.name}`, niveau(t.filePath)]).sort()),
+      null,
+      2,
+    ) + '\n',
+});
+
 for (const id of IDENTITES) {
   const dir = path.join(root, 'tokens/brands', id);
   const fichiers = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.tokens.json')) : [];
@@ -41,6 +60,7 @@ for (const id of IDENTITES) {
             format: 'css/variables',
             options: { outputReferences: true, selector: ':root' },
           },
+          { destination: 'levels.json', format: 'json/levels' },
         ],
       },
     },
