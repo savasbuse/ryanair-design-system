@@ -94,6 +94,7 @@
   --color-background-default: var(--color-gris-50); /** À justifier. Rôle observé dans Figma : fond de page et de champ. */
   --color-background-brand: var(--color-bleu-800); /** À justifier. Rôle observé dans Figma : fond bleu de marque (header, réservation, cartes). */
   --color-background-dark: var(--color-noir); /** À justifier. Rôle observé dans Figma : fond foncé, bordure de champ. */
+  --color-background-surface: var(--color-blanc); /** À justifier. Rôle observé dans Figma : fond blanc des champs (valeur en dur « white », non liée à une variable). Nom proposé. */
   --color-action-primary: var(--color-yellow-400); /** À justifier. Rôle observé dans Figma : action principale (bouton jaune). */
   --color-action-primary-hover: var(--color-yellow-200); /** À justifier. Rôle observé dans Figma : action principale survolée. */
   --color-action-primary-press: var(--color-yellow-600); /** À justifier. Rôle observé dans Figma : action principale pressée. */
@@ -189,6 +190,16 @@
   --input-border-secondary: var(--color-action-secondary); /** Figma : input/border/secondary */
   --input-help: var(--color-text-secondary); /** Figma : input/help */
   --input-disabled-bg: var(--color-feedback-disabled-strong); /** Figma : input/disabled/bg */
+  --input-surface: var(--color-background-surface); /** Figma : fond blanc en dur sur espace_à_remplir (la variable input/bg = #f4f4f4 n'est pas utilisée) */
+  --input-label-inline: var(--color-text-secondary); /** Figma : libellé « Départ » lié à text/secondary (et non à input/label) */
+  --input-height: var(--size-control-large); /** Figma : height/large */
+  --input-radius: var(--shape-corner-medium); /** Figma : radius/md */
+  --input-padding-top: var(--space-2xs); /** Figma : space/4 */
+  --input-padding-inline-start: var(--space-xs); /** Figma : 8px en dur (égal à space/8) */
+  --input-font-family: var(--text-body-font-family); /** Figma : style Desktop_BodySmall (Bilo) */
+  --input-font-size: var(--text-body-size-small); /** Figma : 16px */
+  --input-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --input-line-height: var(--text-body-line-height-small); /** Figma : variable Body/line_height_small = 28px (style : 24px, question 7) */
   --radio-text: var(--color-text-secondary); /** Figma : texte lié à text/secondary */
   --radio-indicator-border: var(--color-text-secondary); /** Figma : trait #0D49C0 en dur dans le SVG (= Bleu/800, même couleur que text/secondary) */
   --radio-indicator-fill-checked: var(--color-text-secondary); /** Figma : remplissage #0D49C0 en dur dans le SVG de l'état sélectionné */

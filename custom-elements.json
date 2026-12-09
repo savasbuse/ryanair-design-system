@@ -4,6 +4,158 @@
   "modules": [
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-input/ds-input.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Champ de saisie avec libellé intégré (ex. « Départ », « Date de retour »).\nComposant Figma : `espace_à_remplir` (121:3241).\n\nLe champ prend toute la largeur de son conteneur. `taille` (Figma) est reflété en\nattribut : c'est la mise en page (ex. ds-booking) qui donne la largeur correspondante.\nLe champ participe aux formulaires (`<form>`) comme un `<input>` natif.",
+          "name": "DsInput",
+          "cssParts": [
+            {
+              "description": "Le conteneur (fond blanc arrondi).",
+              "name": "field"
+            },
+            {
+              "description": "Le libellé.",
+              "name": "label"
+            },
+            {
+              "description": "L'`<input>` natif.",
+              "name": "input"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "formAssociated",
+              "type": {
+                "text": "boolean"
+              },
+              "static": true,
+              "default": "true"
+            },
+            {
+              "kind": "field",
+              "name": "value"
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"field\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: var(--input-height); padding-block-start: var(--input-padding-top); padding-inline-start: var(--input-padding-inline-start); border-radius: var(--input-radius); background: var(--input-surface); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); cursor: text; } [part=\"label\"] { color: var(--input-label-inline); white-space: nowrap; } input { all: unset; flex: 1; min-inline-size: 0; color: var(--input-text); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); } input::placeholder { color: var(--input-placeholder); } /* Focus : couleur Figma input/border/focus ; épaisseur non définie dans Figma → valeur par défaut du navigateur */ [part=\"field\"]:focus-within { outline: medium solid var(--input-border-focus); } /* Désactivé : absent des variantes Figma ; fond = variable Figma input/disabled/bg */ :host([disabled]) [part=\"field\"] { background: var(--input-disabled-bg); cursor: default; } `"
+            },
+            {
+              "kind": "field",
+              "name": "_internals"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsInput.styles}</style> <label part=\"field\"> <span part=\"label\"></span> <input part=\"input\" /> </label>`"
+            },
+            {
+              "kind": "field",
+              "name": "_label"
+            },
+            {
+              "kind": "field",
+              "name": "_input"
+            }
+          ],
+          "events": [
+            {
+              "description": "À chaque frappe (natif).",
+              "name": "input"
+            },
+            {
+              "description": "À la validation (natif).",
+              "name": "change"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Libellé affiché dans le champ."
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "string"
+              },
+              "description": "Valeur."
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "string"
+              },
+              "description": "Type de l'input natif (text, date…). Défaut : text."
+            },
+            {
+              "name": "placeholder",
+              "type": {
+                "text": "string"
+              },
+              "description": "Texte indicatif."
+            },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Désactive le champ."
+            },
+            {
+              "name": "name",
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom du champ dans le formulaire."
+            },
+            {
+              "type": {
+                "text": "\"large\"|\"base\"|\"small\"|\"xsmall\""
+              },
+              "description": "Taille Figma (largeur dans la grille de réservation).",
+              "name": "taille"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-input",
+          "customElement": true,
+          "summary": "Champ de saisie : libellé en haut, valeur en dessous."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsInput",
+          "declaration": {
+            "name": "DsInput",
+            "module": "src/components/ds-input/ds-input.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-input",
+          "declaration": {
+            "name": "DsInput",
+            "module": "src/components/ds-input/ds-input.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-button/ds-button.js",
       "declarations": [
         {

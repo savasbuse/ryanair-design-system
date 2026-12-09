@@ -51,3 +51,11 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 21. **États absents** : pas de survol, de focus ni de désactivé dans Figma. Le focus reprend `feedback/focus` (violet), avec l'épaisseur par défaut du navigateur. Pas de survol ni de désactivé pour l'instant : à quoi doivent-ils ressembler ?
 22. **Interligne** : le style Figma dit 24px ; la variable `Body/line_height_small` dit 28px. Sans effet visible ici (hauteur fixe de 54px), mais la question 7 reste ouverte.
 23. **Groupe** : Figma n'a pas de composant « groupe de radios ». Dans la page, le conteneur portera `role="radiogroup"` et un libellé (« Type de voyage » proposé).
+
+## Phase 3 : ds-input
+
+24. **Fond du champ** : Figma utilise un blanc en dur, alors que la variable `input/bg` (#f4f4f4, gris clair) existe et n'est pas utilisée. J'ai suivi le rendu Figma (blanc), via le nouveau sémantique `color.background.surface` → `color.blanc`. Lequel fait foi ?
+25. **Couleur du libellé** : liée à `text/secondary` (bleu), alors que la variable `input/label` (noir) existe. J'ai suivi le rendu Figma (bleu).
+26. **Largeurs des tailles** (1507, 745, 369, 184,5 px) : ce sont des largeurs fixes, sans variable. Le champ prend la largeur de son conteneur, et c'est la mise en page (`ds-booking`) qui les donnera. Faut-il des largeurs fixes, ou des fractions de la grille (1, 1/2, 1/4, 1/8) ?
+27. **États absents** : Figma ne dessine ni focus, ni erreur, ni désactivé, ni champ rempli. J'ai utilisé les variables Figma existantes : `input/border/focus` (contour violet, épaisseur du navigateur), `input/disabled/bg` (gris) et `input/text` (valeur saisie en noir). L'état erreur n'est pas implémenté (`input/border/error` existe) : à quoi ressemble-t-il ?
+28. **Contraste à vérifier en Phase 4** : libellé bleu sur fond désactivé gris (#afaeae).

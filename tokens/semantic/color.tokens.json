@@ -79,6 +79,11 @@
         "$type": "color",
         "$value": "{color.noir}",
         "$description": "À justifier. Rôle observé dans Figma : fond foncé, bordure de champ."
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{color.blanc}",
+        "$description": "À justifier. Rôle observé dans Figma : fond blanc des champs (valeur en dur « white », non liée à une variable). Nom proposé."
       }
     },
     "action": {

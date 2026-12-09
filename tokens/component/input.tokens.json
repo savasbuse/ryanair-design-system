@@ -58,6 +58,56 @@
         "$value": "{color.feedback.disabled-strong}",
         "$description": "Figma : input/disabled/bg"
       }
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "{color.background.surface}",
+      "$description": "Figma : fond blanc en dur sur espace_à_remplir (la variable input/bg = #f4f4f4 n'est pas utilisée)"
+    },
+    "label-inline": {
+      "$type": "color",
+      "$value": "{color.text.secondary}",
+      "$description": "Figma : libellé « Départ » lié à text/secondary (et non à input/label)"
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "{size.control.large}",
+      "$description": "Figma : height/large"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{shape.corner.medium}",
+      "$description": "Figma : radius/md"
+    },
+    "padding-top": {
+      "$type": "dimension",
+      "$value": "{space.2xs}",
+      "$description": "Figma : space/4"
+    },
+    "padding-inline-start": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : 8px en dur (égal à space/8)"
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : style Desktop_BodySmall (Bilo)"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{text.body.size-small}",
+      "$description": "Figma : 16px"
+    },
+    "font-weight": {
+      "$type": "fontWeight",
+      "$value": "{text.body.font-weight-base}",
+      "$description": "Figma : Regular"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "{text.body.line-height-small}",
+      "$description": "Figma : variable Body/line_height_small = 28px (style : 24px, question 7)"
     }
   }
 }
