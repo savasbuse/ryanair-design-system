@@ -234,6 +234,15 @@
   --input-font-size: var(--text-body-size-small); /** Figma : 16px */
   --input-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
   --input-line-height: var(--text-body-line-height-small); /** Figma : 24px (style Desktop_BodySmall) */
+  --nav-link-text: var(--color-text-secondary); /** Figma : Default lié à text/secondary */
+  --nav-link-text-hover: var(--color-text-secondary); /** Figma : Variant2 en #0d49c0 en dur (= Bleu/800 = text/secondary) */
+  --nav-link-focus-ring: var(--color-feedback-focus); /** Absent de Figma pour ce composant : reprend feedback/focus */
+  --nav-link-font-family: var(--text-body-font-family); /** Figma : Bilo */
+  --nav-link-size: var(--text-body-size-small); /** Figma : Default en Desktop_BodySmall 16px */
+  --nav-link-line-height: var(--text-body-line-height-small); /** Figma : 24px */
+  --nav-link-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --nav-link-size-hover: var(--text-body-size-base); /** Figma : Variant2 en Desktop_BodyLink 18px, souligné */
+  --nav-link-line-height-hover: var(--text-body-line-height-base); /** Figma : 28px */
   --offer-bg: var(--color-background-surface); /** Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
   --offer-text: var(--color-text-default); /** Figma : textes liés à text/default */
   --offer-padding: var(--space-xl); /** Figma : 30px en dur ; arrondi à space/32 — voir DECISIONS */

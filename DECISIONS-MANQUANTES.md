@@ -85,3 +85,9 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 43. **Badge « promo »** : dans Figma, c'est un `boutons_component`, donc un bouton cliquable sans action. C'est trompeur pour un lecteur d'écran. Faut-il un composant « badge » non cliquable ?
 44. **Largeur du badge** : dans Figma, le bouton remplit sa colonne (138px) ; ici, il garde sa largeur naturelle (117px), centré dans la colonne.
 45. **Ligne entière cliquable ?** Figma ne montre ni lien ni survol sur la ligne. Elle n'est pas interactive pour l'instant.
+
+## Phase 3 : ds-nav-link
+
+46. **`Variant2` = survol ?** Figma contient une interaction de prototype sur ce composant, mais l'outil qui la lit n'est pas disponible. D'après le dessin (souligné, plus grand), j'ai supposé que c'est le survol. Est-ce juste ?
+47. **Changement de taille au survol** (16 → 18px) : le texte grossit, donc il pousse les liens voisins (la mise en page « saute »). C'est déconseillé pour la lisibilité. Garder la taille fixe et ne changer que le soulignement ?
+48. **Couleur en dur** : `Variant2` utilise `#0d49c0` en dur (= `text/secondary`), relié au token.
