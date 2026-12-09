@@ -108,3 +108,12 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 57. **Espacements irréguliers dans Figma** (16, 5, 4 et 25px). J'ai regroupé chaque section dans un groupe accessible (titre + curseurs), avec un écart de 8px entre les éléments et de 24px entre les sections. Le panneau mesure 445px de haut, contre 407px dans Figma.
 58. **Valeurs des curseurs** : Figma n'indique ni les valeurs sélectionnées ni le pas. J'ai pris, pour la démonstration, 10 à 10 000 € (pas de 10) et 00:00 à 23:59 (pas de 5 min). Coquille : « Arrivé » (corrigé en « Arrivée » dans la story).
 59. **Panneau ouvert** : il recouvre le contenu situé dessous (comme le cadre de 407px dans Figma) au lieu de le pousser. Échap le ferme.
+
+## Phase 3 : ds-header
+
+60. **Logo** : les deux SVG Figma ont des couleurs en dur (symbole `#F1C931` = `text/brand`, texte `#F4F4F4` = `background/default`). Je les ai réunis en `src/assets/logo-ryanair.svg`, intégré à l'en-tête, avec ses couleurs reliées à des tokens : il change donc de couleur avec l'identité. Si la **forme** du logo change avec l'identité `avant`, il faudra un second fichier. Lequel ?
+61. **Sélecteur de langue** : ce n'est pas un composant dans Figma (des calques : drapeau en 3 rectangles en dur + chevron). Je l'ai fait avec `ds-nav-menu`, auquel j'ai ajouté une zone `label` pour y placer une image. Le contenu du menu n'existe pas dans Figma : je n'ai mis que « Français ». Quelles langues proposer ?
+62. **Drapeau** : couleurs du drapeau français en dur (`#0D187D`, `#E5270A`, `#F4F4F4`) dans `src/assets/drapeaux/fr.svg`. C'est une image, pas une couleur de marque : elle ne change pas avec l'identité.
+63. **Séparateurs** : trait `#258EFF` en dur. J'ai ajouté le sémantique `color.border.on-brand` (→ `Bleu/500`). Hauteur de 51px en dur, alignée sur la hauteur du contenu.
+64. **Écarts** : le choix de langue a 4px de marge autour (hérités de `ds-nav-menu`), contre 0 dans Figma : les éléments de droite sont décalés de 15px au total. Hauteur de l'en-tête : 104px, contre 103px.
+65. **Attributs `accessible-label`** : pour nommer un menu à image (le drapeau) ou un curseur sans libellé visible, j'utilise `accessible-label` et non `aria-label`, qui serait signalé comme erreur sur un élément sans rôle.

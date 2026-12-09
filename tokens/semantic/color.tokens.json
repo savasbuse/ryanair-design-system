@@ -122,6 +122,13 @@
         "$value": "{color.rouge.300}",
         "$description": "À justifier. Rôle observé dans Figma : bouton secondaire en erreur."
       }
+    },
+    "border": {
+      "on-brand": {
+        "$type": "color",
+        "$value": "{color.bleu.500}",
+        "$description": "À justifier. Rôle observé dans Figma : séparateurs verticaux sur le fond bleu de l'en-tête (#258EFF en dur dans le SVG). Nom proposé."
+      }
     }
   }
 }

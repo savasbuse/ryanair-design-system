@@ -9,7 +9,7 @@
  * @summary Curseur de valeur ou d'intervalle.
  *
  * @attr {string} label - Libellé au-dessus (ex. « Départ »). Facultatif.
- * @attr {string} aria-label - Nom lu par les lecteurs d'écran quand il n'y a pas de `label` visible (ex. « Gamme de prix »).
+ * @attr {string} accessible-label - Nom lu par les lecteurs d'écran quand il n'y a pas de `label` visible (ex. « Gamme de prix »).
  * @attr {number} min - Valeur minimale. Défaut : 0.
  * @attr {number} max - Valeur maximale. Défaut : 100.
  * @attr {number} step - Pas. Défaut : 1.
@@ -25,7 +25,7 @@
  * @fires change - Au relâchement. `detail: { value, valueEnd }`.
  */
 export class DsRange extends HTMLElement {
-  static observedAttributes = ['label', 'aria-label', 'min', 'max', 'step', 'double', 'value', 'value-end', 'format'];
+  static observedAttributes = ['label', 'accessible-label', 'min', 'max', 'step', 'double', 'value', 'value-end', 'format'];
 
   constructor() {
     super();
@@ -101,7 +101,7 @@ export class DsRange extends HTMLElement {
     this._b.value = this._num('value-end', max);
     this._b.hidden = !double;
 
-    const nom = label || this.getAttribute('aria-label') || 'Valeur';
+    const nom = label || this.getAttribute('accessible-label') || 'Valeur';
     this._a.setAttribute('aria-label', double ? `${nom}, minimum` : nom);
     this._b.setAttribute('aria-label', `${nom}, maximum`);
     this._paint();

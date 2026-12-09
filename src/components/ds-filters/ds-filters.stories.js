@@ -7,7 +7,7 @@ const filtres = (variante) => html`
     <ds-filters property-1=${variante}>
       <div role="group" aria-labelledby="titre-prix-${variante}">
         <p id="titre-prix-${variante}">Gamme de prix</p>
-        <ds-range aria-label="Gamme de prix" min="10" max="10000" step="10" value="2700" format="euro"></ds-range>
+        <ds-range accessible-label="Gamme de prix" min="10" max="10000" step="10" value="2700" format="euro"></ds-range>
       </div>
       <div role="group" aria-labelledby="titre-heures-${variante}">
         <p id="titre-heures-${variante}">Heures</p>

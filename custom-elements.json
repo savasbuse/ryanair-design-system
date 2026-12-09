@@ -335,6 +335,82 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-header/ds-header.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "En-tête du site. Composant Figma : `header` (109:2426).\n\nLe logo est intégré (couleurs reliées aux tokens, pour suivre l'identité) ; on peut le\nremplacer par le slot `logo`. Les séparateurs verticaux sont dessinés par le composant.",
+          "name": "DsHeader",
+          "cssParts": [
+            {
+              "description": "Le bandeau.",
+              "name": "header"
+            },
+            {
+              "description": "La zone du logo.",
+              "name": "logo"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Remplace le logo intégré.",
+              "name": "logo"
+            },
+            {
+              "description": "Menus de navigation (`<ds-nav-menu>`).",
+              "name": "nav"
+            },
+            {
+              "description": "Choix de la langue (`<ds-nav-menu>` avec un drapeau).",
+              "name": "lang"
+            },
+            {
+              "description": "Action principale (`<ds-button size=\"small\">Me connecter</ds-button>`).",
+              "name": "action"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"header\"] { box-sizing: border-box; display: flex; align-items: flex-start; justify-content: space-between; padding-block: var(--header-padding-block); border-radius: var(--header-radius); background: var(--header-bg); } [part=\"logo\"] { display: flex; padding-inline: var(--header-padding-inline); } [part=\"logo\"] svg { display: block; } .logo-symbole { fill: var(--header-logo-symbol); } .logo-texte { fill: var(--header-logo-text); } .end { display: flex; align-items: center; gap: var(--header-gap); padding-inline: var(--header-padding-inline); } nav { display: flex; gap: var(--header-gap); } .separator { align-self: stretch; min-block-size: var(--header-separator-height); border-inline-start: var(--header-separator-width) solid var(--header-separator); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsHeader.styles}</style> <header part=\"header\"> <div part=\"logo\"><slot name=\"logo\">${logo}</slot></div> <div class=\"end\"> <nav aria-label=\"Navigation principale\"><slot name=\"nav\"></slot></nav> <span class=\"separator\" aria-hidden=\"true\"></span> <slot name=\"lang\"></slot> <span class=\"separator\" aria-hidden=\"true\"></span> <slot name=\"action\"></slot> </div> </header>`"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-header",
+          "customElement": true,
+          "summary": "Bandeau bleu : logo, menus, choix de langue et action de connexion."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsHeader",
+          "declaration": {
+            "name": "DsHeader",
+            "module": "src/components/ds-header/ds-header.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-header",
+          "declaration": {
+            "name": "DsHeader",
+            "module": "src/components/ds-header/ds-header.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-input/ds-input.js",
       "declarations": [
         {
@@ -487,6 +563,90 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-nav-link/ds-nav-link.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
+          "name": "DsNavLink",
+          "cssParts": [
+            {
+              "description": "Le `<a>` natif.",
+              "name": "link"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Texte du lien.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
+            },
+            {
+              "kind": "field",
+              "name": "_a"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "href",
+              "type": {
+                "text": "string"
+              },
+              "description": "Adresse du lien."
+            },
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma. Variant2 = survolé.",
+              "name": "property-1"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-nav-link",
+          "customElement": true,
+          "summary": "Lien texte de navigation."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsNavLink",
+          "declaration": {
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-nav-link",
+          "declaration": {
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-nav-menu/ds-nav-menu.js",
       "declarations": [
         {
@@ -504,6 +664,10 @@
             }
           ],
           "slots": [
+            {
+              "description": "Contenu du déclencheur à la place du texte (ex. un drapeau pour le choix de langue). Donner alors `accessible-label`.",
+              "name": "label"
+            },
             {
               "description": "Les liens du menu (`<ds-nav-link>`).",
               "name": ""
@@ -544,12 +708,12 @@
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { position: relative; display: inline-block; font-family: var(--nav-menu-font-family); } [part=\"trigger\"] { all: unset; display: inline-flex; align-items: center; gap: var(--nav-menu-trigger-gap); padding: var(--nav-menu-trigger-padding); color: var(--nav-menu-trigger-text); font-size: var(--nav-menu-trigger-size); line-height: var(--nav-menu-trigger-line-height); font-weight: var(--nav-menu-trigger-weight); white-space: nowrap; cursor: pointer; } .chevron, .chevron svg { display: block; } /* Variant2 du déclencheur = survol : souligné */ :host([click=\"Variant2\"]) .label, [part=\"trigger\"]:hover .label { text-decoration: underline; } /* Variant3 du déclencheur = ouvert : gras, chevron vers le haut */ :host([click=\"Variant3\"]) [part=\"trigger\"] { font-weight: var(--nav-menu-trigger-weight-open); } :host([click=\"Variant3\"]) .label { text-decoration: none; } :host([click=\"Variant3\"]) .chevron { transform: scaleY(-1); } [part=\"trigger\"]:focus-visible { outline: medium solid var(--nav-menu-focus-ring); } [part=\"panel\"] { position: absolute; z-index: 1; inset-inline-start: 0; inset-block-start: calc(100% + var(--nav-menu-panel-offset)); display: flex; flex-direction: column; gap: var(--nav-menu-panel-gap); padding-block: var(--nav-menu-panel-padding-block); padding-inline: var(--nav-menu-panel-padding-inline); border-radius: var(--nav-menu-panel-radius); background: var(--nav-menu-panel-bg); box-sizing: border-box; min-inline-size: 100%; inline-size: max-content; } [part=\"panel\"][hidden] { display: none; } `"
+              "default": "` :host { position: relative; display: inline-block; font-family: var(--nav-menu-font-family); } [part=\"trigger\"] { all: unset; display: inline-flex; align-items: center; gap: var(--nav-menu-trigger-gap); padding: var(--nav-menu-trigger-padding); color: var(--nav-menu-trigger-text); font-size: var(--nav-menu-trigger-size); line-height: var(--nav-menu-trigger-line-height); font-weight: var(--nav-menu-trigger-weight); white-space: nowrap; cursor: pointer; } .chevron, .chevron svg { display: block; } .label { display: flex; } ::slotted([slot=\"label\"]) { display: block; } /* Variant2 du déclencheur = survol : souligné */ :host([click=\"Variant2\"]) .label, [part=\"trigger\"]:hover .label { text-decoration: underline; } /* Variant3 du déclencheur = ouvert : gras, chevron vers le haut */ :host([click=\"Variant3\"]) [part=\"trigger\"] { font-weight: var(--nav-menu-trigger-weight-open); } :host([click=\"Variant3\"]) .label { text-decoration: none; } :host([click=\"Variant3\"]) .chevron { transform: scaleY(-1); } [part=\"trigger\"]:focus-visible { outline: medium solid var(--nav-menu-focus-ring); } [part=\"panel\"] { position: absolute; z-index: 1; inset-inline-start: 0; inset-block-start: calc(100% + var(--nav-menu-panel-offset)); display: flex; flex-direction: column; gap: var(--nav-menu-panel-gap); padding-block: var(--nav-menu-panel-padding-block); padding-inline: var(--nav-menu-panel-padding-inline); border-radius: var(--nav-menu-panel-radius); background: var(--nav-menu-panel-bg); box-sizing: border-box; min-inline-size: 100%; inline-size: max-content; } [part=\"panel\"][hidden] { display: none; } `"
             },
             {
               "kind": "field",
               "name": "innerHTML",
-              "default": "`<style>${DsNavMenu.styles}</style> <button part=\"trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"${id}\"> <span class=\"label\"></span><span class=\"chevron\" aria-hidden=\"true\">${chevron}</span> </button> <div part=\"panel\" id=\"${id}\" hidden><slot></slot></div>`"
+              "default": "`<style>${DsNavMenu.styles}</style> <button part=\"trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"${id}\"> <span class=\"label\"><slot name=\"label\"><span class=\"text\"></span></slot></span><span class=\"chevron\" aria-hidden=\"true\">${chevron}</span> </button> <div part=\"panel\" id=\"${id}\" hidden><slot></slot></div>`"
             },
             {
               "kind": "field",
@@ -584,6 +748,13 @@
                 "text": "string"
               },
               "description": "Texte du déclencheur."
+            },
+            {
+              "name": "accessible-label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom du bouton pour les lecteurs d'écran, quand le déclencheur est une image."
             },
             {
               "name": "property-1",
@@ -713,84 +884,128 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-nav-link/ds-nav-link.js",
+      "path": "src/components/ds-radio/ds-radio.js",
       "declarations": [
         {
           "kind": "class",
-          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
-          "name": "DsNavLink",
+          "description": "Choix exclusif (ex. « Aller - retour » / « Aller simple »). Composant Figma : `bouton` (121:3171).\n\nLes `ds-radio` qui partagent le même `name` forment un groupe : en sélectionner un\ndésélectionne les autres. Clavier : Tab entre dans le groupe, flèches pour changer,\nEspace pour sélectionner (motif ARIA « radio group »).",
+          "name": "DsRadio",
           "cssParts": [
             {
-              "description": "Le `<a>` natif.",
-              "name": "link"
+              "description": "Le cercle.",
+              "name": "indicator"
+            },
+            {
+              "description": "Le libellé.",
+              "name": "label"
             }
           ],
           "slots": [
             {
-              "description": "Texte du lien.",
+              "description": "Libellé.",
               "name": ""
             }
           ],
           "members": [
             {
+              "kind": "field",
+              "name": "checked",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "select",
+              "description": "Sélectionne ce radio et désélectionne les autres du groupe."
+            },
+            {
+              "kind": "method",
+              "name": "_group"
+            },
+            {
               "kind": "method",
               "name": "_sync"
+            },
+            {
+              "kind": "method",
+              "name": "_updateTabIndex",
+              "description": "Tabulation « itinérante » : seul le radio coché (ou le premier) reçoit le focus par Tab."
+            },
+            {
+              "kind": "method",
+              "name": "_onKey",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
             },
             {
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
+              "default": "` :host { box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--radio-gap); block-size: var(--radio-height); padding-inline: var(--radio-padding-inline); color: var(--radio-text); font-family: var(--radio-font-family); font-size: var(--radio-font-size); font-weight: var(--radio-font-weight); line-height: var(--radio-line-height); white-space: nowrap; cursor: pointer; user-select: none; } :host(:focus-visible) { outline: medium solid var(--radio-focus-ring); } [part=\"indicator\"] { box-sizing: border-box; flex: none; inline-size: var(--radio-indicator-size); block-size: var(--radio-indicator-size); border: var(--radio-indicator-border-width) solid var(--radio-indicator-border); border-radius: var(--shape-corner-full); } :host([état=\"sélectionné\"]) [part=\"indicator\"] { background: var(--radio-indicator-fill-checked); } `"
             },
             {
               "kind": "field",
               "name": "innerHTML",
-              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
-            },
+              "default": "`<style>${DsRadio.styles}</style><span part=\"indicator\"></span><span part=\"label\"><slot></slot></span>`"
+            }
+          ],
+          "events": [
             {
-              "kind": "field",
-              "name": "_a"
+              "name": "change",
+              "type": {
+                "text": "CustomEvent"
+              },
+              "description": "Quand ce radio devient sélectionné. `detail: { name, value }`."
             }
           ],
           "attributes": [
             {
-              "name": "href",
+              "name": "état",
               "type": {
-                "text": "string"
+                "text": "\"Default\"|\"sélectionné\""
               },
-              "description": "Adresse du lien."
+              "description": "État Figma. `sélectionné` = coché."
             },
             {
               "type": {
-                "text": "\"Default\"|\"Variant2\""
+                "text": "string"
               },
-              "description": "Variante Figma. Variant2 = survolé.",
-              "name": "property-1"
+              "description": "Nom du groupe.",
+              "name": "name"
+            },
+            {
+              "type": {
+                "text": "string"
+              },
+              "description": "Valeur transmise dans l'événement `change`.",
+              "name": "value"
             }
           ],
           "superclass": {
             "name": "HTMLElement"
           },
-          "tagName": "ds-nav-link",
+          "tagName": "ds-radio",
           "customElement": true,
-          "summary": "Lien texte de navigation."
+          "summary": "Bouton radio : un cercle et un libellé."
         }
       ],
       "exports": [
         {
           "kind": "js",
-          "name": "DsNavLink",
+          "name": "DsRadio",
           "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
+            "name": "DsRadio",
+            "module": "src/components/ds-radio/ds-radio.js"
           }
         },
         {
           "kind": "custom-element-definition",
-          "name": "ds-nav-link",
+          "name": "ds-radio",
           "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
+            "name": "DsRadio",
+            "module": "src/components/ds-radio/ds-radio.js"
           }
         }
       ]
@@ -935,7 +1150,7 @@
               "description": "Libellé au-dessus (ex. « Départ »). Facultatif."
             },
             {
-              "name": "aria-label",
+              "name": "accessible-label",
               "type": {
                 "text": "string"
               },
@@ -1014,134 +1229,6 @@
           "declaration": {
             "name": "DsRange",
             "module": "src/components/ds-range/ds-range.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-radio/ds-radio.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Choix exclusif (ex. « Aller - retour » / « Aller simple »). Composant Figma : `bouton` (121:3171).\n\nLes `ds-radio` qui partagent le même `name` forment un groupe : en sélectionner un\ndésélectionne les autres. Clavier : Tab entre dans le groupe, flèches pour changer,\nEspace pour sélectionner (motif ARIA « radio group »).",
-          "name": "DsRadio",
-          "cssParts": [
-            {
-              "description": "Le cercle.",
-              "name": "indicator"
-            },
-            {
-              "description": "Le libellé.",
-              "name": "label"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Libellé.",
-              "name": ""
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "checked",
-              "readonly": true
-            },
-            {
-              "kind": "method",
-              "name": "select",
-              "description": "Sélectionne ce radio et désélectionne les autres du groupe."
-            },
-            {
-              "kind": "method",
-              "name": "_group"
-            },
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "method",
-              "name": "_updateTabIndex",
-              "description": "Tabulation « itinérante » : seul le radio coché (ou le premier) reçoit le focus par Tab."
-            },
-            {
-              "kind": "method",
-              "name": "_onKey",
-              "parameters": [
-                {
-                  "name": "e"
-                }
-              ]
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--radio-gap); block-size: var(--radio-height); padding-inline: var(--radio-padding-inline); color: var(--radio-text); font-family: var(--radio-font-family); font-size: var(--radio-font-size); font-weight: var(--radio-font-weight); line-height: var(--radio-line-height); white-space: nowrap; cursor: pointer; user-select: none; } :host(:focus-visible) { outline: medium solid var(--radio-focus-ring); } [part=\"indicator\"] { box-sizing: border-box; flex: none; inline-size: var(--radio-indicator-size); block-size: var(--radio-indicator-size); border: var(--radio-indicator-border-width) solid var(--radio-indicator-border); border-radius: var(--shape-corner-full); } :host([état=\"sélectionné\"]) [part=\"indicator\"] { background: var(--radio-indicator-fill-checked); } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsRadio.styles}</style><span part=\"indicator\"></span><span part=\"label\"><slot></slot></span>`"
-            }
-          ],
-          "events": [
-            {
-              "name": "change",
-              "type": {
-                "text": "CustomEvent"
-              },
-              "description": "Quand ce radio devient sélectionné. `detail: { name, value }`."
-            }
-          ],
-          "attributes": [
-            {
-              "name": "état",
-              "type": {
-                "text": "\"Default\"|\"sélectionné\""
-              },
-              "description": "État Figma. `sélectionné` = coché."
-            },
-            {
-              "type": {
-                "text": "string"
-              },
-              "description": "Nom du groupe.",
-              "name": "name"
-            },
-            {
-              "type": {
-                "text": "string"
-              },
-              "description": "Valeur transmise dans l'événement `change`.",
-              "name": "value"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-radio",
-          "customElement": true,
-          "summary": "Bouton radio : un cercle et un libellé."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsRadio",
-          "declaration": {
-            "name": "DsRadio",
-            "module": "src/components/ds-radio/ds-radio.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-radio",
-          "declaration": {
-            "name": "DsRadio",
-            "module": "src/components/ds-radio/ds-radio.js"
           }
         }
       ]

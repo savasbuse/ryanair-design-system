@@ -109,6 +109,7 @@
   --color-action-secondary-hover: var(--color-bleu-500); /** À justifier. Rôle observé dans Figma : action secondaire survolée. */
   --color-action-secondary-press: var(--color-bleu-950); /** À justifier. Rôle observé dans Figma : action secondaire pressée. */
   --color-action-erro-secondary: var(--color-rouge-300); /** À justifier. Rôle observé dans Figma : bouton secondaire en erreur. */
+  --color-border-on-brand: var(--color-bleu-500); /** À justifier. Rôle observé dans Figma : séparateurs verticaux sur le fond bleu de l'en-tête (#258EFF en dur dans le SVG). Nom proposé. */
   --shape-corner-small: var(--radius-sm); /** À justifier. Rôle observé dans Figma : arrondi radius/sm (niveau absent de Figma, nom proposé). */
   --shape-corner-medium: var(--radius-md); /** À justifier. Rôle observé dans Figma : arrondi radius/md (niveau absent de Figma, nom proposé). */
   --shape-corner-full: var(--radius-full); /** À justifier. Rôle observé dans Figma : arrondi radius/full (niveau absent de Figma, nom proposé). */
@@ -235,6 +236,17 @@
   --filters-panel-padding: var(--space-l); /** Figma : ≈ 28px (positions absolues) ; arrondi à space/24 — voir DECISIONS */
   --filters-panel-gap: var(--space-l); /** Figma : ≈ 25px entre la gamme de prix et les heures ; arrondi à space/24 */
   --filters-panel-title-weight: var(--text-body-font-weight-strong); /** Figma : titres en Desktop_BodySmallStrong (Bold) */
+  --header-bg: var(--color-background-brand); /** Figma : fond lié à background/brand */
+  --header-radius: var(--shape-corner-medium); /** Figma : radius/md */
+  --header-padding-block: var(--space-l); /** Figma : space/24 */
+  --header-padding-inline: var(--space-xl); /** Figma : space/32 (logo et menus) */
+  --header-gap: var(--space-l); /** Figma : space/24 entre menus, séparateurs, langue et bouton */
+  --header-lang-gap: var(--space-xs); /** Figma : space/8 entre drapeau et chevron */
+  --header-separator: var(--color-border-on-brand); /** Figma : trait #258EFF en dur (SVG) */
+  --header-separator-width: var(--border-width-hairline); /** Figma : trait de 1px */
+  --header-separator-height: var(--size-control-large); /** Figma : 51px en dur ; relié à height/large (54px) — voir DECISIONS */
+  --header-logo-symbol: var(--color-text-brand); /** Figma : symbole du logo #F1C931 en dur (= yellow/400 = text/brand) */
+  --header-logo-text: var(--color-background-default); /** Figma : texte du logo #F4F4F4 en dur (= background/default) */
   --input-bg: var(--color-background-default); /** Figma : input/bg */
   --input-label: var(--color-text-default); /** Figma : input/label */
   --input-text: var(--color-text-default); /** Figma : input/text */

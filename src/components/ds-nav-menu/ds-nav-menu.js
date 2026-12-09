@@ -14,9 +14,11 @@ import chevron from '../../assets/icons/chevron-down.svg?raw';
  * @summary Bouton qui ouvre une liste de liens.
  *
  * @attr {string} label - Texte du déclencheur.
+ * @attr {string} accessible-label - Nom du bouton pour les lecteurs d'écran, quand le déclencheur est une image.
  * @attr {"Default"|"Variant2"} property-1 - Variante Figma du menu. Variant2 = ouvert.
  * @attr {"Default"|"Variant2"|"Variant3"} click - Variante Figma du déclencheur, pour la documentation (Variant2 = survol, Variant3 = ouvert). Calculée automatiquement à l'usage.
  *
+ * @slot label - Contenu du déclencheur à la place du texte (ex. un drapeau pour le choix de langue). Donner alors `accessible-label`.
  * @slot - Les liens du menu (`<ds-nav-link>`).
  *
  * @csspart trigger - Le bouton déclencheur.
@@ -25,7 +27,7 @@ import chevron from '../../assets/icons/chevron-down.svg?raw';
  * @fires toggle - À l'ouverture et à la fermeture. `detail: { open }`.
  */
 export class DsNavMenu extends HTMLElement {
-  static observedAttributes = ['label', 'property-1'];
+  static observedAttributes = ['label', 'accessible-label', 'property-1'];
   static #count = 0;
 
   constructor() {
@@ -34,11 +36,11 @@ export class DsNavMenu extends HTMLElement {
     const root = this.attachShadow({ mode: 'open' });
     root.innerHTML = `<style>${DsNavMenu.styles}</style>
       <button part="trigger" type="button" aria-expanded="false" aria-controls="${id}">
-        <span class="label"></span><span class="chevron" aria-hidden="true">${chevron}</span>
+        <span class="label"><slot name="label"><span class="text"></span></slot></span><span class="chevron" aria-hidden="true">${chevron}</span>
       </button>
       <div part="panel" id="${id}" hidden><slot></slot></div>`;
     this._trigger = root.querySelector('button');
-    this._label = root.querySelector('.label');
+    this._label = root.querySelector('.text');
     this._panel = root.querySelector('[part="panel"]');
 
     this._trigger.addEventListener('click', () => this.toggle());
@@ -80,6 +82,9 @@ export class DsNavMenu extends HTMLElement {
   _sync() {
     if (!this._trigger) return;
     this._label.textContent = this.getAttribute('label') ?? '';
+    const name = this.getAttribute('accessible-label');
+    if (name) this._trigger.setAttribute('aria-label', name);
+    else this._trigger.removeAttribute('aria-label');
     this._trigger.setAttribute('aria-expanded', String(this.open));
     this._panel.hidden = !this.open;
     // Le déclencheur suit l'ouverture (Variant3) ; on ne touche pas à une variante forcée menu fermé.
@@ -105,6 +110,8 @@ export class DsNavMenu extends HTMLElement {
       cursor: pointer;
     }
     .chevron, .chevron svg { display: block; }
+    .label { display: flex; }
+    ::slotted([slot="label"]) { display: block; }
 
     /* Variant2 du déclencheur = survol : souligné */
     :host([click="Variant2"]) .label,

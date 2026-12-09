@@ -1,0 +1,61 @@
+{
+  "header": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.brand}",
+      "$description": "Figma : fond lié à background/brand"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{shape.corner.medium}",
+      "$description": "Figma : radius/md"
+    },
+    "padding-block": {
+      "$type": "dimension",
+      "$value": "{space.l}",
+      "$description": "Figma : space/24"
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.xl}",
+      "$description": "Figma : space/32 (logo et menus)"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.l}",
+      "$description": "Figma : space/24 entre menus, séparateurs, langue et bouton"
+    },
+    "lang-gap": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : space/8 entre drapeau et chevron"
+    },
+    "separator": {
+      "$type": "color",
+      "$value": "{color.border.on-brand}",
+      "$description": "Figma : trait #258EFF en dur (SVG)"
+    },
+    "separator-width": {
+      "$type": "dimension",
+      "$value": "{border.width.hairline}",
+      "$description": "Figma : trait de 1px"
+    },
+    "separator-height": {
+      "$type": "dimension",
+      "$value": "{size.control.large}",
+      "$description": "Figma : 51px en dur ; relié à height/large (54px) — voir DECISIONS"
+    },
+    "logo": {
+      "symbol": {
+        "$type": "color",
+        "$value": "{color.text.brand}",
+        "$description": "Figma : symbole du logo #F1C931 en dur (= yellow/400 = text/brand)"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.background.default}",
+        "$description": "Figma : texte du logo #F4F4F4 en dur (= background/default)"
+      }
+    }
+  }
+}
