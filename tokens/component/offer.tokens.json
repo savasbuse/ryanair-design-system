@@ -1,0 +1,122 @@
+{
+  "offer": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.surface}",
+      "$description": "Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.default}",
+      "$description": "Figma : textes liés à text/default"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.xl}",
+      "$description": "Figma : 30px en dur ; arrondi à space/32 — voir DECISIONS"
+    },
+    "media-size": {
+      "$type": "dimension",
+      "$value": "{size.media.thumbnail}",
+      "$description": "Figma : 139×140 en dur"
+    },
+    "media-radius": {
+      "$type": "dimension",
+      "$value": "{shape.corner.medium}",
+      "$description": "Figma : 12px en dur (= radius/md)"
+    },
+    "media-gap": {
+      "$type": "dimension",
+      "$value": "{space.xl}",
+      "$description": "Figma : 34px (position absolue) ; arrondi à space/32 — voir DECISIONS"
+    },
+    "col-place": {
+      "$type": "dimension",
+      "$value": "{size.column.l}",
+      "$description": "Figma : bloc ville/pays de 186px"
+    },
+    "col-badge": {
+      "$type": "dimension",
+      "$value": "{size.column.s}",
+      "$description": "Figma : colonne du badge de 158px"
+    },
+    "col-trip": {
+      "$type": "dimension",
+      "$value": "{size.column.m}",
+      "$description": "Figma : texte « Aller-retour » de 179px"
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : Bilo"
+    },
+    "city": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.subtitle.size}",
+        "$description": "Figma : Desktop_Subtitle 32px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.subtitle.font-weight}",
+        "$description": "Figma : Regular"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.subtitle.line-height}",
+        "$description": "Figma : 40px"
+      }
+    },
+    "country": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.body.size-small}",
+        "$description": "Figma : Desktop_BodySmall 16px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-base}",
+        "$description": "Figma : Regular"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.body.line-height-small}",
+        "$description": "Figma : 24px"
+      }
+    },
+    "trip": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.body.size-base}",
+        "$description": "Figma : Desktop_BodyBase 18px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-base}",
+        "$description": "Figma : Regular"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.body.line-height-base}",
+        "$description": "Figma : 28px"
+      }
+    },
+    "price": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.header.size}",
+        "$description": "Figma : Desktop_Header 24px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.header.font-weight}",
+        "$description": "Figma : Bold"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.header.line-height}",
+        "$description": "Figma : 32px"
+      }
+    }
+  }
+}

@@ -74,8 +74,8 @@
       },
       "size": {
         "$type": "dimension",
-        "$value": "{font.size.scale-05}",
-        "$description": "À justifier. Rôle observé dans Figma : style « Header »."
+        "$value": "{font.size.scale-04}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Header ». Aligné sur le style Desktop_Header (24px) ; la variable Figma Header/size disait 32px."
       },
       "font-weight": {
         "$type": "fontWeight",
@@ -84,8 +84,8 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{font.line-height.lh-04}",
-        "$description": "À justifier. Rôle observé dans Figma : style « Header »."
+        "$value": "{font.line-height.lh-03}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Header ». Aligné sur le style Desktop_Header (32px) ; la variable Figma disait 40px."
       }
     },
     "sub-heading": {
@@ -148,8 +148,8 @@
       },
       "line-height-small": {
         "$type": "dimension",
-        "$value": "{font.line-height.lh-02}",
-        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+        "$value": "{font.line-height.lh-01}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body ». Aligné sur le style Desktop_BodySmall (24px) ; la variable Figma Body/line_height_small disait 28px."
       }
     }
   }

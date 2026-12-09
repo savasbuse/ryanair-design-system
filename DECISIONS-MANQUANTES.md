@@ -25,7 +25,7 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 4. **Tailles sémantiques absentes** : `space/*`, `radius/*` et `height/*` n'existent qu'en primitifs. Quelles intentions veux-tu nommer (par exemple `space.inset.m`, `radius.control`, `size.control.large`) ?
 5. **`input/disabled/bg` → `Gris/300`** : ce token de composant pointe vers un primitif. Faut-il un sémantique intermédiaire, et lequel ?
 6. **Composant vers composant** : `checkbox/*` pointe vers `input/*` et `button/*`. Faut-il garder ces renvois, ou les faire pointer vers des sémantiques ?
-7. **Typographie** : `Header/size` vaut 32, mais le style `Desktop_Header` est en 24. `Body/line_height_small` vaut 28, mais le style `Desktop_BodySmall` est en 24. Lesquels font foi ? Et faut-il des tokens pour le mobile ?
+7. ✅ **Tranché en Phase 3 (ds-offer)** : les *styles* de texte appliqués dans Figma font foi. `text.header` passe à 24/32 et `text.body.line-height-small` à 24. Question d'origine : **Typographie** : `Header/size` vaut 32, mais le style `Desktop_Header` est en 24. `Body/line_height_small` vaut 28, mais le style `Desktop_BodySmall` est en 24. Lesquels font foi ? Et faut-il des tokens pour le mobile ?
 8. **`checkbox/label` → `background/default`** : c'est une couleur de fond utilisée pour un texte. Est-ce voulu ?
 
 ## Composants
@@ -77,3 +77,11 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 38. **Taille** : 798×173 dans le composant, 798 et 815 de large dans la page. La tuile prend la taille de son conteneur ; la marge intérieure de 10px (en dur) n'a pas d'effet visible et n'est pas reprise.
 39. **Icône** : le SVG Figma existe en deux couleurs, avec le même tracé. J'en ai fait une seule icône `src/assets/icons/briefcase.svg` qui prend la couleur du texte (`currentColor`). L'original reste dans `figma-extract/assets/ds-tile/`.
 40. **Infos trafique** : dans la capture de la page ACCUEIL, les tuiles n'ont pas d'icône. À vérifier en Phase 5.
+
+## Phase 3 : ds-offer
+
+41. **Règle typographique** : quand une variable Figma et un style de texte se contredisent, je suis le style, car c'est lui qui est appliqué aux calques. Cela corrige `text.header` (24/32 au lieu de 32/40) et `text.body.line-height-small` (24 au lieu de 28). Le radio, le champ et la carte sont aussi plus fidèles. À reporter dans les variables Figma ?
+42. **Largeurs en dur** : les colonnes (186, 158, 179px), la photo (139×140) et les marges (30 et 34px) ne sont liées à aucune variable. J'ai ajouté les primitifs `column.*` et `media.140` (photo arrondie à 140×140), et arrondi 30 et 34px à `space/32`. Écart de 2px au maximum.
+43. **Badge « promo »** : dans Figma, c'est un `boutons_component`, donc un bouton cliquable sans action. C'est trompeur pour un lecteur d'écran. Faut-il un composant « badge » non cliquable ?
+44. **Largeur du badge** : dans Figma, le bouton remplit sa colonne (138px) ; ici, il garde sa largeur naturelle (117px), centré dans la colonne.
+45. **Ligne entière cliquable ?** Figma ne montre ni lien ni survol sur la ligne. Elle n'est pas interactive pour l'instant.

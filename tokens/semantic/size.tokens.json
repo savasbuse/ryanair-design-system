@@ -80,6 +80,28 @@
         "$type": "dimension",
         "$value": "{media.180}",
         "$description": "À justifier. Rôle observé dans Figma : hauteur de l'image des cartes, 180px en dur. Nom proposé."
+      },
+      "thumbnail": {
+        "$type": "dimension",
+        "$value": "{media.140}",
+        "$description": "À justifier. Rôle observé dans Figma : vignette photo des offres. Nom proposé."
+      }
+    },
+    "column": {
+      "s": {
+        "$type": "dimension",
+        "$value": "{column.158}",
+        "$description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (158px). Nom proposé."
+      },
+      "m": {
+        "$type": "dimension",
+        "$value": "{column.179}",
+        "$description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (179px). Nom proposé."
+      },
+      "l": {
+        "$type": "dimension",
+        "$value": "{column.186}",
+        "$description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (186px). Nom proposé."
       }
     }
   },

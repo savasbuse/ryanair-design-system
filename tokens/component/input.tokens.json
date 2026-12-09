@@ -107,7 +107,7 @@
     "line-height": {
       "$type": "dimension",
       "$value": "{text.body.line-height-small}",
-      "$description": "Figma : variable Body/line_height_small = 28px (style : 24px, question 7)"
+      "$description": "Figma : 24px (style Desktop_BodySmall)"
     }
   }
 }

@@ -108,6 +108,103 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-card/ds-card.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Carte de mise en avant (Carte Cadeau, Location Auto, Hôtels…). Composant Figma : `Card` (145:2585).\n\nLa propriété Figma « Property 1 » devient l'attribut `property-1` (les espaces sont\ninterdits dans un nom d'attribut). `Variant2` est l'apparence survolée : elle s'applique\naussi au survol réel et quand le focus clavier est dans la carte.\n\nLa carte prend la largeur et la hauteur de son conteneur.",
+          "name": "DsCard",
+          "cssParts": [
+            {
+              "description": "Le conteneur.",
+              "name": "card"
+            },
+            {
+              "description": "La zone image.",
+              "name": "media"
+            },
+            {
+              "description": "La zone de texte.",
+              "name": "content"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Image du haut (`<img>`), recadrée pour remplir la zone.",
+              "name": "image"
+            },
+            {
+              "description": "Titre (ex. `<h3>`), style Subtitle.",
+              "name": "title"
+            },
+            {
+              "description": "Accroche en gras.",
+              "name": "subtitle"
+            },
+            {
+              "description": "Texte de description.",
+              "name": ""
+            },
+            {
+              "description": "Lien souligné (ex. « À partir de 25€ »).",
+              "name": "link"
+            },
+            {
+              "description": "Bouton d'action (`<ds-button size=\"small\">`).",
+              "name": "action"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; block-size: 100%; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsCard.styles}</style> <article part=\"card\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div part=\"content\"> <div class=\"heading\"><slot name=\"title\"></slot><slot name=\"subtitle\"></slot></div> <div class=\"description\"><slot></slot></div> <div class=\"footer\"><slot name=\"link\"></slot><slot name=\"action\"></slot></div> </div> </article>`"
+            }
+          ],
+          "attributes": [
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma. `Variant2` = survolée.",
+              "name": "property-1"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-card",
+          "customElement": true,
+          "summary": "Carte : image, titre, accroche, texte, lien et bouton d'action."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsCard",
+          "declaration": {
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-card",
+          "declaration": {
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-input/ds-input.js",
       "declarations": [
         {
@@ -260,50 +357,46 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-card/ds-card.js",
+      "path": "src/components/ds-offer/ds-offer.js",
       "declarations": [
         {
           "kind": "class",
-          "description": "Carte de mise en avant (Carte Cadeau, Location Auto, Hôtels…). Composant Figma : `Card` (145:2585).\n\nLa propriété Figma « Property 1 » devient l'attribut `property-1` (les espaces sont\ninterdits dans un nom d'attribut). `Variant2` est l'apparence survolée : elle s'applique\naussi au survol réel et quand le focus clavier est dans la carte.\n\nLa carte prend la largeur et la hauteur de son conteneur.",
-          "name": "DsCard",
+          "description": "Ligne d'offre de destination (Agadir, Faro, Barcelone…). Composant Figma : `menu pays` (73:2257).\n\nLe composant Figma n'a ni propriété ni variante. Les colonnes ont des largeurs fixes\npour que les lignes empilées restent alignées.",
+          "name": "DsOffer",
           "cssParts": [
             {
-              "description": "Le conteneur.",
-              "name": "card"
+              "description": "La ligne.",
+              "name": "row"
             },
             {
-              "description": "La zone image.",
+              "description": "La zone photo.",
               "name": "media"
-            },
-            {
-              "description": "La zone de texte.",
-              "name": "content"
             }
           ],
           "slots": [
             {
-              "description": "Image du haut (`<img>`), recadrée pour remplir la zone.",
+              "description": "Photo de la destination (`<img>`), recadrée.",
               "name": "image"
             },
             {
-              "description": "Titre (ex. `<h3>`), style Subtitle.",
-              "name": "title"
+              "description": "Ville (ex. `<h3>`).",
+              "name": "city"
             },
             {
-              "description": "Accroche en gras.",
-              "name": "subtitle"
+              "description": "Pays (ex. « (Maroc) »).",
+              "name": "country"
             },
             {
-              "description": "Texte de description.",
-              "name": ""
+              "description": "Badge (Figma : un `ds-button` « promo »).",
+              "name": "badge"
             },
             {
-              "description": "Lien souligné (ex. « À partir de 25€ »).",
-              "name": "link"
+              "description": "Type de trajet (ex. « Aller-retour »).",
+              "name": "trip"
             },
             {
-              "description": "Bouton d'action (`<ds-button size=\"small\">`).",
-              "name": "action"
+              "description": "Prix (ex. « À partir de 30 EUR »).",
+              "name": "price"
             }
           ],
           "members": [
@@ -311,46 +404,37 @@
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { display: block; block-size: 100%; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
+              "default": "` :host { display: block; } [part=\"row\"] { box-sizing: border-box; display: flex; align-items: center; padding: var(--offer-padding); background: var(--offer-bg); color: var(--offer-text); font-family: var(--offer-font-family); } .place { display: flex; align-items: center; gap: var(--offer-media-gap); } [part=\"media\"] { flex: none; inline-size: var(--offer-media-size); block-size: var(--offer-media-size); border-radius: var(--offer-media-radius); overflow: hidden; } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } .names { display: flex; flex-direction: column; inline-size: var(--offer-col-place); } ::slotted([slot=\"city\"]) { margin: 0; font-size: var(--offer-city-size); font-weight: var(--offer-city-weight); line-height: var(--offer-city-line-height); } ::slotted([slot=\"country\"]) { margin: 0; font-size: var(--offer-country-size); font-weight: var(--offer-country-weight); line-height: var(--offer-country-line-height); } .badge { flex: none; display: flex; justify-content: center; inline-size: var(--offer-col-badge); } .trip { flex: none; inline-size: var(--offer-col-trip); font-size: var(--offer-trip-size); font-weight: var(--offer-trip-weight); line-height: var(--offer-trip-line-height); } .price { flex: 1; font-size: var(--offer-price-size); font-weight: var(--offer-price-weight); line-height: var(--offer-price-line-height); } `"
             },
             {
               "kind": "field",
               "name": "innerHTML",
-              "default": "`<style>${DsCard.styles}</style> <article part=\"card\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div part=\"content\"> <div class=\"heading\"><slot name=\"title\"></slot><slot name=\"subtitle\"></slot></div> <div class=\"description\"><slot></slot></div> <div class=\"footer\"><slot name=\"link\"></slot><slot name=\"action\"></slot></div> </div> </article>`"
-            }
-          ],
-          "attributes": [
-            {
-              "type": {
-                "text": "\"Default\"|\"Variant2\""
-              },
-              "description": "Variante Figma. `Variant2` = survolée.",
-              "name": "property-1"
+              "default": "`<style>${DsOffer.styles}</style> <div part=\"row\"> <div class=\"place\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div class=\"names\"><slot name=\"city\"></slot><slot name=\"country\"></slot></div> </div> <div class=\"badge\"><slot name=\"badge\"></slot></div> <div class=\"trip\"><slot name=\"trip\"></slot></div> <div class=\"price\"><slot name=\"price\"></slot></div> </div>`"
             }
           ],
           "superclass": {
             "name": "HTMLElement"
           },
-          "tagName": "ds-card",
+          "tagName": "ds-offer",
           "customElement": true,
-          "summary": "Carte : image, titre, accroche, texte, lien et bouton d'action."
+          "summary": "Ligne d'offre : photo, ville, pays, badge, type de trajet et prix."
         }
       ],
       "exports": [
         {
           "kind": "js",
-          "name": "DsCard",
+          "name": "DsOffer",
           "declaration": {
-            "name": "DsCard",
-            "module": "src/components/ds-card/ds-card.js"
+            "name": "DsOffer",
+            "module": "src/components/ds-offer/ds-offer.js"
           }
         },
         {
           "kind": "custom-element-definition",
-          "name": "ds-card",
+          "name": "ds-offer",
           "declaration": {
-            "name": "DsCard",
-            "module": "src/components/ds-card/ds-card.js"
+            "name": "DsOffer",
+            "module": "src/components/ds-offer/ds-offer.js"
           }
         }
       ]
@@ -516,7 +600,7 @@
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { display: block; block-size: 100%; } [part=\"control\"] { all: unset; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--tile-gap); inline-size: 100%; block-size: 100%; border-radius: var(--tile-radius); background: var(--tile-bg); color: var(--tile-text); font-family: var(--tile-font-family); font-size: var(--tile-font-size); font-weight: var(--tile-font-weight); line-height: var(--tile-line-height); text-align: center; cursor: pointer; } .icon { display: flex; } .icon:not(:has(::slotted(*))) { display: none; } /* Variant2 = survol */ :host([click=\"Variant2\"]) [part=\"control\"], [part=\"control\"]:hover { background: var(--tile-bg-hover); color: var(--tile-text-hover); } /* Variant3 = pressé */ :host([click=\"Variant3\"]) [part=\"control\"], [part=\"control\"]:active { background: var(--tile-bg-press); color: var(--tile-text-press); } /* Focus clavier : absent de Figma, reprend feedback/focus ; épaisseur par défaut du navigateur */ [part=\"control\"]:focus-visible { outline: medium solid var(--tile-focus-ring); } `"
+              "default": "` :host { display: block; block-size: 100%; } [part=\"control\"] { all: unset; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--tile-gap); inline-size: 100%; block-size: 100%; border-radius: var(--tile-radius); background: var(--tile-bg); color: var(--tile-text); font-family: var(--tile-font-family); font-size: var(--tile-font-size); font-weight: var(--tile-font-weight); line-height: var(--tile-line-height); text-align: center; cursor: pointer; } .icon { display: flex; } ::slotted([slot=\"icon\"]) { display: flex; } .icon:not(:has(::slotted(*))) { display: none; } /* Variant2 = survol */ :host([click=\"Variant2\"]) [part=\"control\"], [part=\"control\"]:hover { background: var(--tile-bg-hover); color: var(--tile-text-hover); } /* Variant3 = pressé */ :host([click=\"Variant3\"]) [part=\"control\"], [part=\"control\"]:active { background: var(--tile-bg-press); color: var(--tile-text-press); } /* Focus clavier : absent de Figma, reprend feedback/focus ; épaisseur par défaut du navigateur */ [part=\"control\"]:focus-visible { outline: medium solid var(--tile-focus-ring); } `"
             }
           ],
           "events": [

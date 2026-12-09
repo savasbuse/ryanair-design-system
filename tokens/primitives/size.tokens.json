@@ -65,6 +65,28 @@
       "$type": "dimension",
       "$value": "180px",
       "$description": "Valeur brute trouvée dans Figma (hauteur de l'image de Card, 145:2585). Aucune variable Figma."
+    },
+    "140": {
+      "$type": "dimension",
+      "$value": "140px",
+      "$description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. Image de 139×140, arrondie à 140×140."
+    }
+  },
+  "column": {
+    "158": {
+      "$type": "dimension",
+      "$value": "158px",
+      "$description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
+    },
+    "179": {
+      "$type": "dimension",
+      "$value": "179px",
+      "$description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
+    },
+    "186": {
+      "$type": "dimension",
+      "$value": "186px",
+      "$description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
     }
   }
 }

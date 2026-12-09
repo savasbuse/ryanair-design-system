@@ -16,7 +16,11 @@
   --height-base: 48px;
   --height-small: 40px;
   --border-width-2: 2px; /** Valeur brute trouvée dans Figma (trait du cercle de `bouton`, 121:3171). Aucune variable Figma. */
+  --media-140: 140px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. Image de 139×140, arrondie à 140×140. */
   --media-180: 180px; /** Valeur brute trouvée dans Figma (hauteur de l'image de Card, 145:2585). Aucune variable Figma. */
+  --column-158: 158px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
+  --column-179: 179px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
+  --column-186: 186px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
   --font-size-scale-01: 16px;
   --font-size-scale-02: 18px;
   --font-size-scale-03: 20px;
@@ -111,6 +115,10 @@
   --size-control-large: var(--height-large); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/large (niveau absent de Figma, nom proposé). */
   --size-icon-m: var(--space-24); /** À justifier. Rôle observé dans Figma : cercle du radio, 24px en dur dans Figma (égal à space/24). Nom proposé. */
   --size-media-card: var(--media-180); /** À justifier. Rôle observé dans Figma : hauteur de l'image des cartes, 180px en dur. Nom proposé. */
+  --size-media-thumbnail: var(--media-140); /** À justifier. Rôle observé dans Figma : vignette photo des offres. Nom proposé. */
+  --size-column-s: var(--column-158); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (158px). Nom proposé. */
+  --size-column-m: var(--column-179); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (179px). Nom proposé. */
+  --size-column-l: var(--column-186); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (186px). Nom proposé. */
   --border-width-control: var(--border-width-2); /** À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé. */
   --text-title-hero-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
   --text-title-hero-size: var(--font-size-scale-07); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
@@ -125,9 +133,9 @@
   --text-subtitle-font-weight: var(--font-weight-regular); /** À justifier. Rôle observé dans Figma : style « Subtitle ». */
   --text-subtitle-line-height: var(--font-line-height-lh-04); /** À justifier. Rôle observé dans Figma : style « Subtitle ». */
   --text-header-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Header ». */
-  --text-header-size: var(--font-size-scale-05); /** À justifier. Rôle observé dans Figma : style « Header ». */
+  --text-header-size: var(--font-size-scale-04); /** À justifier. Rôle observé dans Figma : style « Header ». Aligné sur le style Desktop_Header (24px) ; la variable Figma Header/size disait 32px. */
   --text-header-font-weight: var(--font-weight-bold); /** À justifier. Rôle observé dans Figma : style « Header ». */
-  --text-header-line-height: var(--font-line-height-lh-04); /** À justifier. Rôle observé dans Figma : style « Header ». */
+  --text-header-line-height: var(--font-line-height-lh-03); /** À justifier. Rôle observé dans Figma : style « Header ». Aligné sur le style Desktop_Header (32px) ; la variable Figma disait 40px. */
   --text-sub-heading-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Sub Heading ». */
   --text-sub-heading-size: var(--font-size-scale-03); /** À justifier. Rôle observé dans Figma : style « Sub Heading ». */
   --text-sub-heading-font-weight: var(--font-weight-medium); /** À justifier. Rôle observé dans Figma : style « Sub Heading ». */
@@ -139,7 +147,7 @@
   --text-body-font-weight-strong: var(--font-weight-bold); /** À justifier. Rôle observé dans Figma : style « Body ». */
   --text-body-font-style-emphasis: var(--font-style-italic); /** À justifier. Rôle observé dans Figma : style « Body ». */
   --text-body-line-height-base: var(--font-line-height-lh-02); /** À justifier. Rôle observé dans Figma : style « Body ». */
-  --text-body-line-height-small: var(--font-line-height-lh-02); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-line-height-small: var(--font-line-height-lh-01); /** À justifier. Rôle observé dans Figma : style « Body ». Aligné sur le style Desktop_BodySmall (24px) ; la variable Figma Body/line_height_small disait 28px. */
   --button-disabled-bg: var(--color-feedback-disabled); /** Figma : button/disabled/bg */
   --button-disabled-text: var(--color-text-disabled); /** Figma : button/disabled/text */
   --button-focus-ring: var(--color-feedback-focus); /** Figma : button/focus/ring */
@@ -197,7 +205,7 @@
   --card-subtitle-line-height: var(--text-body-line-height-base); /** Figma : 28px */
   --card-description-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
   --card-description-weight: var(--text-body-font-weight-base); /** Figma : Regular */
-  --card-description-line-height: var(--text-body-line-height-small); /** Figma : variable 28px (style : 24px, question 7) */
+  --card-description-line-height: var(--text-body-line-height-small); /** Figma : 24px (style Desktop_BodySmall) */
   --card-link-size: var(--text-body-size-base); /** Figma : Desktop_BodyLink 18px, souligné */
   --card-link-weight: var(--text-body-font-weight-base); /** Figma : Regular */
   --card-link-line-height: var(--text-body-line-height-base); /** Figma : 28px */
@@ -225,7 +233,29 @@
   --input-font-family: var(--text-body-font-family); /** Figma : style Desktop_BodySmall (Bilo) */
   --input-font-size: var(--text-body-size-small); /** Figma : 16px */
   --input-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
-  --input-line-height: var(--text-body-line-height-small); /** Figma : variable Body/line_height_small = 28px (style : 24px, question 7) */
+  --input-line-height: var(--text-body-line-height-small); /** Figma : 24px (style Desktop_BodySmall) */
+  --offer-bg: var(--color-background-surface); /** Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
+  --offer-text: var(--color-text-default); /** Figma : textes liés à text/default */
+  --offer-padding: var(--space-xl); /** Figma : 30px en dur ; arrondi à space/32 — voir DECISIONS */
+  --offer-media-size: var(--size-media-thumbnail); /** Figma : 139×140 en dur */
+  --offer-media-radius: var(--shape-corner-medium); /** Figma : 12px en dur (= radius/md) */
+  --offer-media-gap: var(--space-xl); /** Figma : 34px (position absolue) ; arrondi à space/32 — voir DECISIONS */
+  --offer-col-place: var(--size-column-l); /** Figma : bloc ville/pays de 186px */
+  --offer-col-badge: var(--size-column-s); /** Figma : colonne du badge de 158px */
+  --offer-col-trip: var(--size-column-m); /** Figma : texte « Aller-retour » de 179px */
+  --offer-font-family: var(--text-body-font-family); /** Figma : Bilo */
+  --offer-city-size: var(--text-subtitle-size); /** Figma : Desktop_Subtitle 32px */
+  --offer-city-weight: var(--text-subtitle-font-weight); /** Figma : Regular */
+  --offer-city-line-height: var(--text-subtitle-line-height); /** Figma : 40px */
+  --offer-country-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
+  --offer-country-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --offer-country-line-height: var(--text-body-line-height-small); /** Figma : 24px */
+  --offer-trip-size: var(--text-body-size-base); /** Figma : Desktop_BodyBase 18px */
+  --offer-trip-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --offer-trip-line-height: var(--text-body-line-height-base); /** Figma : 28px */
+  --offer-price-size: var(--text-header-size); /** Figma : Desktop_Header 24px */
+  --offer-price-weight: var(--text-header-font-weight); /** Figma : Bold */
+  --offer-price-line-height: var(--text-header-line-height); /** Figma : 32px */
   --radio-text: var(--color-text-secondary); /** Figma : texte lié à text/secondary */
   --radio-indicator-border: var(--color-text-secondary); /** Figma : trait #0D49C0 en dur dans le SVG (= Bleu/800, même couleur que text/secondary) */
   --radio-indicator-fill-checked: var(--color-text-secondary); /** Figma : remplissage #0D49C0 en dur dans le SVG de l'état sélectionné */
@@ -238,7 +268,7 @@
   --radio-font-family: var(--text-body-font-family); /** Figma : style Desktop_BodySmall (Bilo) */
   --radio-font-size: var(--text-body-size-small); /** Figma : 16px */
   --radio-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
-  --radio-line-height: var(--text-body-line-height-small); /** Figma : variable Body/line_height_small = 28px (le style Desktop_BodySmall dit 24px, voir question 7) */
+  --radio-line-height: var(--text-body-line-height-small); /** Figma : 24px (style Desktop_BodySmall) */
   --tile-bg: var(--color-background-surface); /** Figma : fond Default lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
   --tile-bg-hover: var(--color-action-primary-hover); /** Figma : fond Variant2 (survol) lié à action/primary-hover */
   --tile-bg-press: var(--color-action-primary); /** Figma : fond Variant3 (pressé) #f1c931 en dur (= yellow/400 = action/primary) */
