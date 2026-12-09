@@ -99,3 +99,12 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 51. **Chevron** : les 3 SVG Figma sont identiques (blanc). J'en ai fait une icône `currentColor`, retournée quand le menu est ouvert.
 52. **Coquilles dans Figma** : « Bus et tains » (corrigé en « Bus et trains » dans la story) et « Témoignages » suivi de deux espaces.
 53. **Comportement** : clic ou Entrée pour ouvrir, Échap ou clic à l'extérieur pour fermer. Figma a des interactions de prototype, que je n'ai pas pu lire (outil indisponible) : ouverture au survol ou au clic ?
+
+## Phase 3 : ds-filters et ds-range
+
+54. ⚠️ **Contraste illisible** : dans le panneau ouvert, tous les textes sont **blancs (en dur) sur jaune** (#ffffff sur #f1c931, contraste d'environ 1,6:1, alors que le minimum WCAG est de 4,5:1). Le principe de lisibilité exige mieux. Je n'ai rien corrigé : faut-il passer ces textes en `text/secondary` (bleu, comme « Filtres ») ou en `text/default` ? Je le mesurerai en Phase 4.
+55. **Nouveau composant `ds-range`** : dans Figma, les curseurs sont de simples calques (`bar prix`), pas un composant. J'en ai fait un composant réutilisable, à une ou deux poignées, basé sur des curseurs natifs (clavier et lecteurs d'écran). Faut-il le créer aussi dans Figma ?
+56. **Valeurs en dur** : barre et poignée de 9px, trait de 1px, bordure de 2px, marges d'environ 28px. J'ai ajouté les primitifs `slider.9` et `border-width.1`, et les sémantiques `size.slider.*` et `border.width.hairline`. Les marges sont arrondies à `space/24`.
+57. **Espacements irréguliers dans Figma** (16, 5, 4 et 25px). J'ai regroupé chaque section dans un groupe accessible (titre + curseurs), avec un écart de 8px entre les éléments et de 24px entre les sections. Le panneau mesure 445px de haut, contre 407px dans Figma.
+58. **Valeurs des curseurs** : Figma n'indique ni les valeurs sélectionnées ni le pas. J'ai pris, pour la démonstration, 10 à 10 000 € (pas de 10) et 00:00 à 23:59 (pas de 5 min). Coquille : « Arrivé » (corrigé en « Arrivée » dans la story).
+59. **Panneau ouvert** : il recouvre le contenu situé dessous (comme le cadre de 407px dans Figma) au lieu de le pousser. Échap le ferme.

@@ -1,0 +1,91 @@
+{
+  "filters": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.action.primary}",
+      "$description": "Figma : fond lié à button/primary/bg (→ action/primary)"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.action.secondary}",
+      "$description": "Figma : bordure liée à input/border/secondary (→ action/secondary)"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{border.width.control}",
+      "$description": "Figma : bordure de 2px en dur"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{shape.corner.medium}",
+      "$description": "Figma : radius/md"
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "{size.control.large}",
+      "$description": "Figma : height/large"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : space/8 (haut) et 8px en dur (autres côtés)"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : space/8"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.secondary}",
+      "$description": "Figma : « Filtres » et icône liés à text/secondary"
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : Bilo"
+    },
+    "size": {
+      "$type": "dimension",
+      "$value": "{text.body.size-small}",
+      "$description": "Figma : Desktop_BodySmall 16px"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "{text.body.line-height-small}",
+      "$description": "Figma : 24px"
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "$value": "{text.body.font-weight-base}",
+      "$description": "Figma : Regular"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{color.feedback.focus}",
+      "$description": "Absent de Figma pour ce composant : reprend feedback/focus"
+    },
+    "panel": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.inverse}",
+        "$description": "Figma : textes du panneau en blanc en dur (text-white) — contraste très faible sur jaune, voir DECISIONS"
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{space.l}",
+        "$description": "Figma : ≈ 28px (positions absolues) ; arrondi à space/24 — voir DECISIONS"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.l}",
+        "$description": "Figma : ≈ 25px entre la gamme de prix et les heures ; arrondi à space/24"
+      },
+      "title-weight": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-strong}",
+        "$description": "Figma : titres en Desktop_BodySmallStrong (Bold)"
+      }
+    }
+  }
+}

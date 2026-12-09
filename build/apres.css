@@ -15,12 +15,14 @@
   --height-large: 54px;
   --height-base: 48px;
   --height-small: 40px;
+  --border-width-1: 1px; /** Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Bordure des barres de curseur. */
   --border-width-2: 2px; /** Valeur brute trouvée dans Figma (trait du cercle de `bouton`, 121:3171). Aucune variable Figma. */
   --media-140: 140px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. Image de 139×140, arrondie à 140×140. */
   --media-180: 180px; /** Valeur brute trouvée dans Figma (hauteur de l'image de Card, 145:2585). Aucune variable Figma. */
   --column-158: 158px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
   --column-179: 179px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
   --column-186: 186px; /** Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma. */
+  --slider-9: 9px; /** Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Hauteur de barre et diamètre de poignée. */
   --font-size-scale-01: 16px;
   --font-size-scale-02: 18px;
   --font-size-scale-03: 20px;
@@ -119,7 +121,10 @@
   --size-column-s: var(--column-158); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (158px). Nom proposé. */
   --size-column-m: var(--column-179); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (179px). Nom proposé. */
   --size-column-l: var(--column-186); /** À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (186px). Nom proposé. */
+  --size-slider-track: var(--slider-9); /** À justifier. Rôle observé dans Figma : hauteur de la barre d'un curseur (9px en dur). Nom proposé. */
+  --size-slider-thumb: var(--slider-9); /** À justifier. Rôle observé dans Figma : diamètre de la poignée d'un curseur (9px en dur). Nom proposé. */
   --border-width-control: var(--border-width-2); /** À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé. */
+  --border-width-hairline: var(--border-width-1); /** À justifier. Rôle observé dans Figma : contour fin des barres de curseur. Nom proposé. */
   --text-title-hero-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
   --text-title-hero-size: var(--font-size-scale-07); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
   --text-title-hero-font-weight: var(--font-weight-extra-bold); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
@@ -213,6 +218,23 @@
   --checkbox-bg: var(--color-background-default); /** Figma : checkbox/bg */
   --checkbox-bg-coché: var(--color-background-brand); /** Figma : checkbox/bg-coché */
   --checkbox-label: var(--color-background-default); /** Figma : checkbox/label */
+  --filters-bg: var(--color-action-primary); /** Figma : fond lié à button/primary/bg (→ action/primary) */
+  --filters-border: var(--color-action-secondary); /** Figma : bordure liée à input/border/secondary (→ action/secondary) */
+  --filters-border-width: var(--border-width-control); /** Figma : bordure de 2px en dur */
+  --filters-radius: var(--shape-corner-medium); /** Figma : radius/md */
+  --filters-height: var(--size-control-large); /** Figma : height/large */
+  --filters-padding: var(--space-xs); /** Figma : space/8 (haut) et 8px en dur (autres côtés) */
+  --filters-gap: var(--space-xs); /** Figma : space/8 */
+  --filters-text: var(--color-text-secondary); /** Figma : « Filtres » et icône liés à text/secondary */
+  --filters-font-family: var(--text-body-font-family); /** Figma : Bilo */
+  --filters-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
+  --filters-line-height: var(--text-body-line-height-small); /** Figma : 24px */
+  --filters-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --filters-focus-ring: var(--color-feedback-focus); /** Absent de Figma pour ce composant : reprend feedback/focus */
+  --filters-panel-text: var(--color-text-inverse); /** Figma : textes du panneau en blanc en dur (text-white) — contraste très faible sur jaune, voir DECISIONS */
+  --filters-panel-padding: var(--space-l); /** Figma : ≈ 28px (positions absolues) ; arrondi à space/24 — voir DECISIONS */
+  --filters-panel-gap: var(--space-l); /** Figma : ≈ 25px entre la gamme de prix et les heures ; arrondi à space/24 */
+  --filters-panel-title-weight: var(--text-body-font-weight-strong); /** Figma : titres en Desktop_BodySmallStrong (Bold) */
   --input-bg: var(--color-background-default); /** Figma : input/bg */
   --input-label: var(--color-text-default); /** Figma : input/label */
   --input-text: var(--color-text-default); /** Figma : input/text */
@@ -293,6 +315,22 @@
   --radio-font-size: var(--text-body-size-small); /** Figma : 16px */
   --radio-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
   --radio-line-height: var(--text-body-line-height-small); /** Figma : 24px (style Desktop_BodySmall) */
+  --range-text: var(--color-text-inverse); /** Figma : libellés en blanc en dur (text-white) — voir DECISIONS */
+  --range-font-family: var(--text-body-font-family); /** Figma : Bilo */
+  --range-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
+  --range-line-height: var(--text-body-line-height-small); /** Figma : 24px */
+  --range-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --range-gap: var(--space-2xs); /** Figma : 4 à 5px entre libellés ; space/4 */
+  --range-bar-gap: var(--space-xs); /** Figma : space/8 entre libellés et barre */
+  --range-track-height: var(--size-slider-track); /** Figma : 9px */
+  --range-track-border: var(--color-action-secondary); /** Figma : bordure liée à input/border/secondary */
+  --range-track-border-width: var(--border-width-hairline); /** Figma : 1px */
+  --range-track-radius: var(--shape-corner-medium); /** Figma : radius/md */
+  --range-fill: var(--color-background-brand); /** Figma : remplissage lié à background/brand */
+  --range-thumb-size: var(--size-slider-thumb); /** Figma : 9px */
+  --range-thumb-bg: var(--color-action-secondary-press); /** Figma : poignée liée à action/secondary-press */
+  --range-thumb-radius: var(--shape-corner-full); /** Figma : radius/full */
+  --range-focus-ring: var(--color-feedback-focus); /** Absent de Figma : reprend feedback/focus */
   --tile-bg: var(--color-background-surface); /** Figma : fond Default lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
   --tile-bg-hover: var(--color-action-primary-hover); /** Figma : fond Variant2 (survol) lié à action/primary-hover */
   --tile-bg-press: var(--color-action-primary); /** Figma : fond Variant3 (pressé) #f1c931 en dur (= yellow/400 = action/primary) */

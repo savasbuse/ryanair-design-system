@@ -4,103 +4,6 @@
   "modules": [
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-card/ds-card.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Carte de mise en avant (Carte Cadeau, Location Auto, Hôtels…). Composant Figma : `Card` (145:2585).\n\nLa propriété Figma « Property 1 » devient l'attribut `property-1` (les espaces sont\ninterdits dans un nom d'attribut). `Variant2` est l'apparence survolée : elle s'applique\naussi au survol réel et quand le focus clavier est dans la carte.\n\nLa carte prend la largeur et la hauteur de son conteneur.",
-          "name": "DsCard",
-          "cssParts": [
-            {
-              "description": "Le conteneur.",
-              "name": "card"
-            },
-            {
-              "description": "La zone image.",
-              "name": "media"
-            },
-            {
-              "description": "La zone de texte.",
-              "name": "content"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Image du haut (`<img>`), recadrée pour remplir la zone.",
-              "name": "image"
-            },
-            {
-              "description": "Titre (ex. `<h3>`), style Subtitle.",
-              "name": "title"
-            },
-            {
-              "description": "Accroche en gras.",
-              "name": "subtitle"
-            },
-            {
-              "description": "Texte de description.",
-              "name": ""
-            },
-            {
-              "description": "Lien souligné (ex. « À partir de 25€ »).",
-              "name": "link"
-            },
-            {
-              "description": "Bouton d'action (`<ds-button size=\"small\">`).",
-              "name": "action"
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: block; block-size: 100%; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsCard.styles}</style> <article part=\"card\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div part=\"content\"> <div class=\"heading\"><slot name=\"title\"></slot><slot name=\"subtitle\"></slot></div> <div class=\"description\"><slot></slot></div> <div class=\"footer\"><slot name=\"link\"></slot><slot name=\"action\"></slot></div> </div> </article>`"
-            }
-          ],
-          "attributes": [
-            {
-              "type": {
-                "text": "\"Default\"|\"Variant2\""
-              },
-              "description": "Variante Figma. `Variant2` = survolée.",
-              "name": "property-1"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-card",
-          "customElement": true,
-          "summary": "Carte : image, titre, accroche, texte, lien et bouton d'action."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsCard",
-          "declaration": {
-            "name": "DsCard",
-            "module": "src/components/ds-card/ds-card.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-card",
-          "declaration": {
-            "name": "DsCard",
-            "module": "src/components/ds-card/ds-card.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
       "path": "src/components/ds-button/ds-button.js",
       "declarations": [
         {
@@ -199,6 +102,233 @@
           "declaration": {
             "name": "DsButton",
             "module": "src/components/ds-button/ds-button.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-card/ds-card.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Carte de mise en avant (Carte Cadeau, Location Auto, Hôtels…). Composant Figma : `Card` (145:2585).\n\nLa propriété Figma « Property 1 » devient l'attribut `property-1` (les espaces sont\ninterdits dans un nom d'attribut). `Variant2` est l'apparence survolée : elle s'applique\naussi au survol réel et quand le focus clavier est dans la carte.\n\nLa carte prend la largeur et la hauteur de son conteneur.",
+          "name": "DsCard",
+          "cssParts": [
+            {
+              "description": "Le conteneur.",
+              "name": "card"
+            },
+            {
+              "description": "La zone image.",
+              "name": "media"
+            },
+            {
+              "description": "La zone de texte.",
+              "name": "content"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Image du haut (`<img>`), recadrée pour remplir la zone.",
+              "name": "image"
+            },
+            {
+              "description": "Titre (ex. `<h3>`), style Subtitle.",
+              "name": "title"
+            },
+            {
+              "description": "Accroche en gras.",
+              "name": "subtitle"
+            },
+            {
+              "description": "Texte de description.",
+              "name": ""
+            },
+            {
+              "description": "Lien souligné (ex. « À partir de 25€ »).",
+              "name": "link"
+            },
+            {
+              "description": "Bouton d'action (`<ds-button size=\"small\">`).",
+              "name": "action"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; block-size: 100%; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsCard.styles}</style> <article part=\"card\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div part=\"content\"> <div class=\"heading\"><slot name=\"title\"></slot><slot name=\"subtitle\"></slot></div> <div class=\"description\"><slot></slot></div> <div class=\"footer\"><slot name=\"link\"></slot><slot name=\"action\"></slot></div> </div> </article>`"
+            }
+          ],
+          "attributes": [
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma. `Variant2` = survolée.",
+              "name": "property-1"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-card",
+          "customElement": true,
+          "summary": "Carte : image, titre, accroche, texte, lien et bouton d'action."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsCard",
+          "declaration": {
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-card",
+          "declaration": {
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-filters/ds-filters.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Bouton « Filtres » qui ouvre un panneau de filtres. Composant Figma : `Component 1` (101:4791).\n\n« Property 1 » devient l'attribut `property-1` : `filtres` = fermé, `filtre` = ouvert\n(valeurs Figma). Ouvert, le panneau recouvre le contenu situé dessous, comme dans Figma.\nMotif ARIA « disclosure » : Échap ferme et rend le focus au bouton.",
+          "name": "DsFilters",
+          "cssParts": [
+            {
+              "description": "Le bouton.",
+              "name": "trigger"
+            },
+            {
+              "description": "Le panneau.",
+              "name": "panel"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Contenu du panneau : des sections `<div role=\"group\" aria-labelledby>` contenant un titre et des `<ds-range>`.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "#count",
+              "privacy": "private",
+              "type": {
+                "text": "number"
+              },
+              "static": true,
+              "default": "0"
+            },
+            {
+              "kind": "field",
+              "name": "open",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "toggle",
+              "parameters": [
+                {
+                  "name": "force",
+                  "default": "!this.open"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { position: relative; display: block; font-family: var(--filters-font-family); } [part=\"trigger\"] { all: unset; position: relative; z-index: 2; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: var(--filters-gap); inline-size: 100%; block-size: var(--filters-height); padding: var(--filters-padding); border: var(--filters-border-width) solid var(--filters-border); border-radius: var(--filters-radius); background: var(--filters-bg); color: var(--filters-text); font-size: var(--filters-size); line-height: var(--filters-line-height); font-weight: var(--filters-weight); cursor: pointer; } .icon, .icon svg { display: block; } [part=\"trigger\"]:focus-visible { outline: medium solid var(--filters-focus-ring); } /* Ouvert : un seul cadre jaune qui contient le bouton (en haut) et le panneau (dessous) */ [part=\"panel\"] { position: absolute; z-index: 1; inset-inline: 0; inset-block-start: 0; box-sizing: border-box; padding-block-start: var(--filters-height); border: var(--filters-border-width) solid var(--filters-border); border-radius: var(--filters-radius); background: var(--filters-bg); color: var(--filters-panel-text); } [part=\"panel\"][hidden] { display: none; } .content { display: flex; flex-direction: column; gap: var(--filters-panel-gap); padding: var(--filters-panel-padding); } /* Une section = un groupe (role=\"group\") : titre en gras puis curseurs */ ::slotted([role=\"group\"]) { display: flex; flex-direction: column; gap: var(--filters-gap); margin: 0; font-size: var(--filters-size); line-height: var(--filters-line-height); font-weight: var(--filters-panel-title-weight); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsFilters.styles}</style> <button part=\"trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"${id}\"> <span class=\"icon\" aria-hidden=\"true\">${sliders}</span><span class=\"label\"></span> </button> <div part=\"panel\" id=\"${id}\" hidden><div class=\"content\"><slot></slot></div></div>`"
+            },
+            {
+              "kind": "field",
+              "name": "_trigger"
+            },
+            {
+              "kind": "field",
+              "name": "_label"
+            },
+            {
+              "kind": "field",
+              "name": "_panel"
+            }
+          ],
+          "events": [
+            {
+              "name": "toggle",
+              "type": {
+                "text": "CustomEvent"
+              },
+              "description": "À l'ouverture et à la fermeture. `detail: { open }`."
+            }
+          ],
+          "attributes": [
+            {
+              "name": "property-1",
+              "type": {
+                "text": "\"filtres\"|\"filtre\""
+              },
+              "description": "Variante Figma : `filtres` = fermé, `filtre` = ouvert."
+            },
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Texte du bouton. Défaut : « Filtres »."
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-filters",
+          "customElement": true,
+          "summary": "Bouton qui déplie un panneau de filtres."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsFilters",
+          "declaration": {
+            "name": "DsFilters",
+            "module": "src/components/ds-filters/ds-filters.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-filters",
+          "declaration": {
+            "name": "DsFilters",
+            "module": "src/components/ds-filters/ds-filters.js"
           }
         }
       ]
@@ -351,90 +481,6 @@
           "declaration": {
             "name": "DsInput",
             "module": "src/components/ds-input/ds-input.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-nav-link/ds-nav-link.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
-          "name": "DsNavLink",
-          "cssParts": [
-            {
-              "description": "Le `<a>` natif.",
-              "name": "link"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Texte du lien.",
-              "name": ""
-            }
-          ],
-          "members": [
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
-            },
-            {
-              "kind": "field",
-              "name": "_a"
-            }
-          ],
-          "attributes": [
-            {
-              "name": "href",
-              "type": {
-                "text": "string"
-              },
-              "description": "Adresse du lien."
-            },
-            {
-              "type": {
-                "text": "\"Default\"|\"Variant2\""
-              },
-              "description": "Variante Figma. Variant2 = survolé.",
-              "name": "property-1"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-nav-link",
-          "customElement": true,
-          "summary": "Lien texte de navigation."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsNavLink",
-          "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-nav-link",
-          "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
           }
         }
       ]
@@ -661,6 +707,313 @@
           "declaration": {
             "name": "DsOffer",
             "module": "src/components/ds-offer/ds-offer.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-nav-link/ds-nav-link.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
+          "name": "DsNavLink",
+          "cssParts": [
+            {
+              "description": "Le `<a>` natif.",
+              "name": "link"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Texte du lien.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
+            },
+            {
+              "kind": "field",
+              "name": "_a"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "href",
+              "type": {
+                "text": "string"
+              },
+              "description": "Adresse du lien."
+            },
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma. Variant2 = survolé.",
+              "name": "property-1"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-nav-link",
+          "customElement": true,
+          "summary": "Lien texte de navigation."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsNavLink",
+          "declaration": {
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-nav-link",
+          "declaration": {
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-range/ds-range.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Curseur à une ou deux poignées (gamme de prix, heures de départ / d'arrivée).\nDans Figma, ce ne sont pas des composants mais des calques (`bar prix`, `bar heure arrive`)\nà l'intérieur de `Component 1` (101:4791).\n\nRepose sur des `<input type=\"range\">` natifs : flèches du clavier, Début/Fin, lecteurs d'écran.",
+          "name": "DsRange",
+          "cssParts": [
+            {
+              "description": "La barre.",
+              "name": "track"
+            },
+            {
+              "description": "La partie remplie.",
+              "name": "fill"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "value",
+              "readonly": true
+            },
+            {
+              "kind": "field",
+              "name": "valueEnd",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "_num",
+              "parameters": [
+                {
+                  "name": "name"
+                },
+                {
+                  "name": "fallback"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_format",
+              "parameters": [
+                {
+                  "name": "n"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "method",
+              "name": "_onInput",
+              "parameters": [
+                {
+                  "name": "input"
+                },
+                {
+                  "name": "type"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_paint"
+            },
+            {
+              "kind": "method",
+              "name": "_emit",
+              "parameters": [
+                {
+                  "name": "type"
+                }
+              ]
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; color: var(--range-text); font-family: var(--range-font-family); font-size: var(--range-size); line-height: var(--range-line-height); font-weight: var(--range-weight); } .labels { display: flex; flex-direction: column; gap: var(--range-gap); margin-block-end: var(--range-bar-gap); } .label[hidden] { display: none; } .ends { display: flex; justify-content: space-between; white-space: nowrap; } [part=\"track\"] { position: relative; box-sizing: border-box; block-size: var(--range-track-height); border: var(--range-track-border-width) solid var(--range-track-border); border-radius: var(--range-track-radius); } [part=\"fill\"] { position: absolute; inset-block: 0; inset-inline-start: var(--_from); inset-inline-end: calc(100% - var(--_to)); border-radius: var(--range-track-radius); background: var(--range-fill); } input { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; margin: 0; appearance: none; background: transparent; pointer-events: none; } input[hidden] { display: none; } input:focus-visible { outline: medium solid var(--range-focus-ring); } input::-webkit-slider-thumb { appearance: none; pointer-events: auto; inline-size: var(--range-thumb-size); block-size: var(--range-thumb-size); border: none; border-radius: var(--range-thumb-radius); background: var(--range-thumb-bg); cursor: pointer; } input::-moz-range-thumb { pointer-events: auto; inline-size: var(--range-thumb-size); block-size: var(--range-thumb-size); border: none; border-radius: var(--range-thumb-radius); background: var(--range-thumb-bg); cursor: pointer; } input::-webkit-slider-runnable-track { background: transparent; } input::-moz-range-track { background: transparent; } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsRange.styles}</style> <div class=\"labels\"> <span class=\"label\"></span> <span class=\"ends\"><span class=\"min\"></span><span class=\"max\"></span></span> </div> <div part=\"track\"> <div part=\"fill\"></div> <input type=\"range\" class=\"a\" /> <input type=\"range\" class=\"b\" /> </div>`"
+            },
+            {
+              "kind": "field",
+              "name": "_label"
+            },
+            {
+              "kind": "field",
+              "name": "_min"
+            },
+            {
+              "kind": "field",
+              "name": "_max"
+            },
+            {
+              "kind": "field",
+              "name": "_fill"
+            },
+            {
+              "kind": "field",
+              "name": "_a"
+            },
+            {
+              "kind": "field",
+              "name": "_b"
+            }
+          ],
+          "events": [
+            {
+              "name": "type",
+              "type": {
+                "text": "CustomEvent"
+              }
+            },
+            {
+              "description": "Pendant le déplacement. `detail: { value, valueEnd }`.",
+              "name": "input"
+            },
+            {
+              "description": "Au relâchement. `detail: { value, valueEnd }`.",
+              "name": "change"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Libellé au-dessus (ex. « Départ »). Facultatif."
+            },
+            {
+              "name": "aria-label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom lu par les lecteurs d'écran quand il n'y a pas de `label` visible (ex. « Gamme de prix »)."
+            },
+            {
+              "name": "min",
+              "type": {
+                "text": "number"
+              },
+              "description": "Valeur minimale. Défaut : 0."
+            },
+            {
+              "name": "max",
+              "type": {
+                "text": "number"
+              },
+              "description": "Valeur maximale. Défaut : 100."
+            },
+            {
+              "name": "step",
+              "type": {
+                "text": "number"
+              },
+              "description": "Pas. Défaut : 1."
+            },
+            {
+              "name": "double",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Deux poignées (intervalle)."
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "number"
+              },
+              "description": "Valeur (une poignée), ou début de l'intervalle (deux poignées)."
+            },
+            {
+              "name": "value-end",
+              "type": {
+                "text": "number"
+              },
+              "description": "Fin de l'intervalle (deux poignées)."
+            },
+            {
+              "name": "format",
+              "type": {
+                "text": "\"nombre\"|\"euro\"|\"heure\""
+              },
+              "description": "Affichage des bornes et texte lu par les lecteurs d'écran. `heure` : valeurs en minutes (0–1439)."
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-range",
+          "customElement": true,
+          "summary": "Curseur de valeur ou d'intervalle."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsRange",
+          "declaration": {
+            "name": "DsRange",
+            "module": "src/components/ds-range/ds-range.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-range",
+          "declaration": {
+            "name": "DsRange",
+            "module": "src/components/ds-range/ds-range.js"
           }
         }
       ]

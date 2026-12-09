@@ -58,6 +58,11 @@
       "$type": "dimension",
       "$value": "2px",
       "$description": "Valeur brute trouvée dans Figma (trait du cercle de `bouton`, 121:3171). Aucune variable Figma."
+    },
+    "1": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$description": "Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Bordure des barres de curseur."
     }
   },
   "media": {
@@ -87,6 +92,13 @@
       "$type": "dimension",
       "$value": "186px",
       "$description": "Valeur brute trouvée dans Figma (menu pays, 73:2257). Aucune variable Figma."
+    }
+  },
+  "slider": {
+    "9": {
+      "$type": "dimension",
+      "$value": "9px",
+      "$description": "Valeur brute trouvée dans Figma (Component 1 / filtres, 101:4791). Aucune variable Figma. Hauteur de barre et diamètre de poignée."
     }
   }
 }

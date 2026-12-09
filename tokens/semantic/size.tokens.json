@@ -103,6 +103,18 @@
         "$value": "{column.186}",
         "$description": "À justifier. Rôle observé dans Figma : largeur de colonne fixe des lignes d'offre (186px). Nom proposé."
       }
+    },
+    "slider": {
+      "track": {
+        "$type": "dimension",
+        "$value": "{slider.9}",
+        "$description": "À justifier. Rôle observé dans Figma : hauteur de la barre d'un curseur (9px en dur). Nom proposé."
+      },
+      "thumb": {
+        "$type": "dimension",
+        "$value": "{slider.9}",
+        "$description": "À justifier. Rôle observé dans Figma : diamètre de la poignée d'un curseur (9px en dur). Nom proposé."
+      }
     }
   },
   "border": {
@@ -111,6 +123,11 @@
         "$type": "dimension",
         "$value": "{border-width.2}",
         "$description": "À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé."
+      },
+      "hairline": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$description": "À justifier. Rôle observé dans Figma : contour fin des barres de curseur. Nom proposé."
       }
     }
   }
