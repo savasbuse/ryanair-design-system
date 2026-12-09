@@ -1,0 +1,27 @@
+{
+  "name": "ryanair-design-system",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "storybook": "storybook dev -p 6006 --disable-telemetry",
+    "build-storybook": "storybook build",
+    "analyze": "cem analyze --globs 'src/components/**/*.js' --exclude 'src/**/*.stories.js'",
+    "tokens": "style-dictionary build --config sd.config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@custom-elements-manifest/analyzer": "^0.11.0",
+    "@storybook/addon-a11y": "^11.0.3",
+    "@storybook/addon-docs": "^11.0.3",
+    "@storybook/web-components-vite": "^11.0.3",
+    "lit": "latest",
+    "storybook": "^11.0.3",
+    "style-dictionary": "^5.8.0",
+    "typescript": "^6",
+    "vite": "^8.4.2"
+  }
+}
