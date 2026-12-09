@@ -1,0 +1,132 @@
+{
+  "card": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.brand}",
+      "$description": "Figma : fond Default lié à background/brand"
+    },
+    "bg-hover": {
+      "$type": "color",
+      "$value": "{color.action.secondary-press}",
+      "$description": "Figma : fond Variant2 (survol) lié à action/secondary-press"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.inverse}",
+      "$description": "Figma : textes liés à text/inverse"
+    },
+    "action-text-hover": {
+      "$type": "color",
+      "$value": "{color.action.secondary-press}",
+      "$description": "Figma : texte du bouton en Variant2 lié à action/secondary-press"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{text.sub-heading.size}",
+      "$description": "Figma : arrondi lié à la variable typographique Sub Heading/size (20px) — voir DECISIONS"
+    },
+    "media-height": {
+      "$type": "dimension",
+      "$value": "{size.media.card}",
+      "$description": "Figma : image de 180px en dur"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.m}",
+      "$description": "Figma : space/16"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.m}",
+      "$description": "Figma : space/16"
+    },
+    "heading-gap": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : space/8"
+    },
+    "footer-gap": {
+      "$type": "dimension",
+      "$value": "{space.s}",
+      "$description": "Figma : space/12"
+    },
+    "title": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{text.subtitle.font-family}",
+        "$description": "Figma : Desktop_Subtitle"
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.subtitle.size}",
+        "$description": "Figma : 32px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.subtitle.font-weight}",
+        "$description": "Figma : Regular"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.subtitle.line-height}",
+        "$description": "Figma : 40px"
+      }
+    },
+    "subtitle": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.body.size-base}",
+        "$description": "Figma : Desktop_BodyStrong 18px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-strong}",
+        "$description": "Figma : Bold"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.body.line-height-base}",
+        "$description": "Figma : 28px"
+      }
+    },
+    "description": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.body.size-small}",
+        "$description": "Figma : Desktop_BodySmall 16px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-base}",
+        "$description": "Figma : Regular"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.body.line-height-small}",
+        "$description": "Figma : variable 28px (style : 24px, question 7)"
+      }
+    },
+    "link": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.body.size-base}",
+        "$description": "Figma : Desktop_BodyLink 18px, souligné"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-base}",
+        "$description": "Figma : Regular"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.body.line-height-base}",
+        "$description": "Figma : 28px"
+      }
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : Bilo"
+    }
+  }
+}

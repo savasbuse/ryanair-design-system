@@ -59,3 +59,12 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 26. **Largeurs des tailles** (1507, 745, 369, 184,5 px) : ce sont des largeurs fixes, sans variable. Le champ prend la largeur de son conteneur, et c'est la mise en page (`ds-booking`) qui les donnera. Faut-il des largeurs fixes, ou des fractions de la grille (1, 1/2, 1/4, 1/8) ?
 27. **États absents** : Figma ne dessine ni focus, ni erreur, ni désactivé, ni champ rempli. J'ai utilisé les variables Figma existantes : `input/border/focus` (contour violet, épaisseur du navigateur), `input/disabled/bg` (gris) et `input/text` (valeur saisie en noir). L'état erreur n'est pas implémenté (`input/border/error` existe) : à quoi ressemble-t-il ?
 28. **Contraste à vérifier en Phase 4** : libellé bleu sur fond désactivé gris (#afaeae).
+
+## Phase 3 : ds-card
+
+29. **Noms Figma** : « Property 1 » devient l'attribut `property-1` (un nom d'attribut ne peut pas contenir d'espace), avec les valeurs `Default` et `Variant2`. `Variant2` est en fait l'état survolé. Le renommer en Figma (par exemple `état : default / hover`) ?
+30. **Arrondi lié à une variable de typo** : l'arrondi de 20px est lié à `Sub Heading/size` (une taille de police). Je l'ai gardé tel quel. Faut-il un vrai token d'arrondi (`radius/lg` = 20 ?) ?
+31. **Hauteur de l'image** : 180px en dur. J'ai ajouté le primitif `media.180` et le sémantique `size.media.card` (noms à valider).
+32. **Taille de la carte** : 321×472 dans le composant, mais 282×459 dans la page ACCUEIL. La carte prend donc la taille de son conteneur.
+33. **Survol** : `Variant2` s'applique au survol, et aussi quand le focus clavier est dans la carte (pour l'accessibilité). Le texte du bouton change alors de couleur (`action/secondary-press`), comme dans Figma.
+34. **Texte du bouton** : Figma écrit « Achéter Maintenant » dans le composant, et « Acheter Maintenant » dans la page. J'ai utilisé l'orthographe de la page.

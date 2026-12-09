@@ -16,6 +16,7 @@
   --height-base: 48px;
   --height-small: 40px;
   --border-width-2: 2px; /** Valeur brute trouvée dans Figma (trait du cercle de `bouton`, 121:3171). Aucune variable Figma. */
+  --media-180: 180px; /** Valeur brute trouvée dans Figma (hauteur de l'image de Card, 145:2585). Aucune variable Figma. */
   --font-size-scale-01: 16px;
   --font-size-scale-02: 18px;
   --font-size-scale-03: 20px;
@@ -109,6 +110,7 @@
   --size-control-base: var(--height-base); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/base (niveau absent de Figma, nom proposé). */
   --size-control-large: var(--height-large); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/large (niveau absent de Figma, nom proposé). */
   --size-icon-m: var(--space-24); /** À justifier. Rôle observé dans Figma : cercle du radio, 24px en dur dans Figma (égal à space/24). Nom proposé. */
+  --size-media-card: var(--media-180); /** À justifier. Rôle observé dans Figma : hauteur de l'image des cartes, 180px en dur. Nom proposé. */
   --border-width-control: var(--border-width-2); /** À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé. */
   --text-title-hero-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
   --text-title-hero-size: var(--font-size-scale-07); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
@@ -176,6 +178,30 @@
   --button-font-weight-large: var(--text-body-font-weight-strong); /** Figma : Desktop_BodyStrong (Bold) */
   --button-font-weight-base: var(--text-body-font-weight-strong); /** Figma : Desktop_BodyStrong (Bold), sauf état error en Regular */
   --button-font-weight-small: var(--text-body-font-weight-base); /** Figma : Desktop_BodyBase (Regular) */
+  --card-bg: var(--color-background-brand); /** Figma : fond Default lié à background/brand */
+  --card-bg-hover: var(--color-action-secondary-press); /** Figma : fond Variant2 (survol) lié à action/secondary-press */
+  --card-text: var(--color-text-inverse); /** Figma : textes liés à text/inverse */
+  --card-action-text-hover: var(--color-action-secondary-press); /** Figma : texte du bouton en Variant2 lié à action/secondary-press */
+  --card-radius: var(--text-sub-heading-size); /** Figma : arrondi lié à la variable typographique Sub Heading/size (20px) — voir DECISIONS */
+  --card-media-height: var(--size-media-card); /** Figma : image de 180px en dur */
+  --card-padding: var(--space-m); /** Figma : space/16 */
+  --card-gap: var(--space-m); /** Figma : space/16 */
+  --card-heading-gap: var(--space-xs); /** Figma : space/8 */
+  --card-footer-gap: var(--space-s); /** Figma : space/12 */
+  --card-title-font-family: var(--text-subtitle-font-family); /** Figma : Desktop_Subtitle */
+  --card-title-size: var(--text-subtitle-size); /** Figma : 32px */
+  --card-title-weight: var(--text-subtitle-font-weight); /** Figma : Regular */
+  --card-title-line-height: var(--text-subtitle-line-height); /** Figma : 40px */
+  --card-subtitle-size: var(--text-body-size-base); /** Figma : Desktop_BodyStrong 18px */
+  --card-subtitle-weight: var(--text-body-font-weight-strong); /** Figma : Bold */
+  --card-subtitle-line-height: var(--text-body-line-height-base); /** Figma : 28px */
+  --card-description-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
+  --card-description-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --card-description-line-height: var(--text-body-line-height-small); /** Figma : variable 28px (style : 24px, question 7) */
+  --card-link-size: var(--text-body-size-base); /** Figma : Desktop_BodyLink 18px, souligné */
+  --card-link-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --card-link-line-height: var(--text-body-line-height-base); /** Figma : 28px */
+  --card-font-family: var(--text-body-font-family); /** Figma : Bilo */
   --checkbox-bg: var(--color-background-default); /** Figma : checkbox/bg */
   --checkbox-bg-coché: var(--color-background-brand); /** Figma : checkbox/bg-coché */
   --checkbox-label: var(--color-background-default); /** Figma : checkbox/label */

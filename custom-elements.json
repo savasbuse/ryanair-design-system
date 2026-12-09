@@ -4,6 +4,110 @@
   "modules": [
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-button/ds-button.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Bouton du design system. Composant Figma : `boutons_component` (13:7274).\n\nLes propriétés Figma deviennent des attributs, avec les mêmes noms et valeurs,\ny compris `état=\"disabeled\"` tel qu'écrit dans Figma.",
+          "name": "DsButton",
+          "cssParts": [
+            {
+              "description": "Le `<button>` natif interne.",
+              "name": "button"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Libellé du bouton.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: inline-flex; vertical-align: middle; --_height: var(--button-height-large); --_radius: var(--button-radius-large); --_weight: var(--button-font-weight-large); --_bg: var(--button-primary-bg); --_bg-hover: var(--button-primary-bg-hover); --_bg-press: var(--button-primary-bg-press); --_text: var(--button-primary-text-primary); --_text-hover: var(--button-primary-text-hover); } :host([size=\"base\"]) { --_height: var(--button-height-base); --_radius: var(--button-radius-base); --_weight: var(--button-font-weight-base); } :host([size=\"small\"]) { --_height: var(--button-height-small); --_radius: var(--button-radius-small); --_weight: var(--button-font-weight-small); } :host([variant=\"secondary\"]) { --_bg: var(--button-secondry-bg); --_bg-hover: var(--button-secondry-bg-hover); --_bg-press: var(--button-secondry-bg-press); --_text: var(--button-secondry-text); --_text-hover: var(--button-secondry-text-hover); } :host([variant=\"tertiary\"]) { --_bg: transparent; --_bg-hover: transparent; --_bg-press: transparent; --_text: var(--button-tertiary-text); --_text-hover: var(--button-tertiary-text-hover); } button { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; block-size: var(--_height); padding-inline: var(--button-padding-inline); border-radius: var(--_radius); background: var(--_bg); color: var(--_text); font-family: var(--button-font-family); font-size: var(--button-font-size); line-height: var(--button-line-height); font-weight: var(--_weight); white-space: nowrap; cursor: pointer; } /* Survol : réel (:hover) ou forcé par l'attribut Figma état=\"hover\" */ button:hover, :host([état=\"hover\"]) button { background: var(--_bg-hover); color: var(--_text-hover); } /* Pressé : absent des variantes Figma ; tokens *-bg-press de Figma (voir DECISIONS-MANQUANTES) */ button:active { background: var(--_bg-press); } /* Focus clavier : couleur Figma button/focus/ring ; épaisseur non définie dans Figma → valeur par défaut du navigateur */ button:focus-visible { outline: medium solid var(--button-focus-ring); } /* État error */ :host([état=\"error\"]) button { background: var(--button-primary-bg-error); color: var(--button-primary-text-error); } :host([état=\"error\"][variant=\"secondary\"]) button { background: var(--button-secondry-bg-error); color: var(--button-secondry-text-error); } :host([état=\"error\"][variant=\"tertiary\"]) button { background: transparent; color: var(--button-tertiary-text-error); } /* État disabeled (orthographe Figma) */ :host([état=\"disabeled\"]) { pointer-events: none; } :host([état=\"disabeled\"]) button { cursor: default; background: var(--button-primary-bg-disabled); color: var(--button-primary-text-disabled); } :host([état=\"disabeled\"][variant=\"secondary\"]) button { background: var(--button-secondry-bg-disabled); color: var(--button-secondry-text-disabled); } :host([état=\"disabeled\"][variant=\"tertiary\"]) button { background: transparent; color: var(--button-tertiary-text-disabled); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsButton.styles}</style><button part=\"button\" type=\"button\"><slot></slot></button>`"
+            },
+            {
+              "kind": "field",
+              "name": "_button"
+            }
+          ],
+          "events": [
+            {
+              "description": "Événement natif, bloqué quand `état=\"disabeled\"`.",
+              "name": "click"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "état",
+              "type": {
+                "text": "\"default\"|\"hover\"|\"disabeled\"|\"error\""
+              },
+              "description": "État Figma. `hover` force l'apparence survolée (documentation) ; `disabeled` désactive le bouton."
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "\"button\"|\"submit\"|\"reset\""
+              },
+              "description": "Type du bouton natif interne."
+            },
+            {
+              "type": {
+                "text": "\"large\"|\"base\"|\"small\""
+              },
+              "description": "Taille Figma.",
+              "name": "size"
+            },
+            {
+              "type": {
+                "text": "\"primary\"|\"secondary\"|\"tertiary\""
+              },
+              "description": "Variante Figma.",
+              "name": "variant"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-button",
+          "customElement": true,
+          "summary": "Bouton d'action : primary (jaune), secondary (bleu), tertiary (texte seul)."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsButton",
+          "declaration": {
+            "name": "DsButton",
+            "module": "src/components/ds-button/ds-button.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-button",
+          "declaration": {
+            "name": "DsButton",
+            "module": "src/components/ds-button/ds-button.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-input/ds-input.js",
       "declarations": [
         {
@@ -156,104 +260,97 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-button/ds-button.js",
+      "path": "src/components/ds-card/ds-card.js",
       "declarations": [
         {
           "kind": "class",
-          "description": "Bouton du design system. Composant Figma : `boutons_component` (13:7274).\n\nLes propriétés Figma deviennent des attributs, avec les mêmes noms et valeurs,\ny compris `état=\"disabeled\"` tel qu'écrit dans Figma.",
-          "name": "DsButton",
+          "description": "Carte de mise en avant (Carte Cadeau, Location Auto, Hôtels…). Composant Figma : `Card` (145:2585).\n\nLa propriété Figma « Property 1 » devient l'attribut `property-1` (les espaces sont\ninterdits dans un nom d'attribut). `Variant2` est l'apparence survolée : elle s'applique\naussi au survol réel et quand le focus clavier est dans la carte.\n\nLa carte prend la largeur et la hauteur de son conteneur.",
+          "name": "DsCard",
           "cssParts": [
             {
-              "description": "Le `<button>` natif interne.",
-              "name": "button"
+              "description": "Le conteneur.",
+              "name": "card"
+            },
+            {
+              "description": "La zone image.",
+              "name": "media"
+            },
+            {
+              "description": "La zone de texte.",
+              "name": "content"
             }
           ],
           "slots": [
             {
-              "description": "Libellé du bouton.",
+              "description": "Image du haut (`<img>`), recadrée pour remplir la zone.",
+              "name": "image"
+            },
+            {
+              "description": "Titre (ex. `<h3>`), style Subtitle.",
+              "name": "title"
+            },
+            {
+              "description": "Accroche en gras.",
+              "name": "subtitle"
+            },
+            {
+              "description": "Texte de description.",
               "name": ""
+            },
+            {
+              "description": "Lien souligné (ex. « À partir de 25€ »).",
+              "name": "link"
+            },
+            {
+              "description": "Bouton d'action (`<ds-button size=\"small\">`).",
+              "name": "action"
             }
           ],
           "members": [
             {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
               "kind": "field",
               "name": "styles",
               "static": true,
-              "default": "` :host { display: inline-flex; vertical-align: middle; --_height: var(--button-height-large); --_radius: var(--button-radius-large); --_weight: var(--button-font-weight-large); --_bg: var(--button-primary-bg); --_bg-hover: var(--button-primary-bg-hover); --_bg-press: var(--button-primary-bg-press); --_text: var(--button-primary-text-primary); --_text-hover: var(--button-primary-text-hover); } :host([size=\"base\"]) { --_height: var(--button-height-base); --_radius: var(--button-radius-base); --_weight: var(--button-font-weight-base); } :host([size=\"small\"]) { --_height: var(--button-height-small); --_radius: var(--button-radius-small); --_weight: var(--button-font-weight-small); } :host([variant=\"secondary\"]) { --_bg: var(--button-secondry-bg); --_bg-hover: var(--button-secondry-bg-hover); --_bg-press: var(--button-secondry-bg-press); --_text: var(--button-secondry-text); --_text-hover: var(--button-secondry-text-hover); } :host([variant=\"tertiary\"]) { --_bg: transparent; --_bg-hover: transparent; --_bg-press: transparent; --_text: var(--button-tertiary-text); --_text-hover: var(--button-tertiary-text-hover); } button { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; block-size: var(--_height); padding-inline: var(--button-padding-inline); border-radius: var(--_radius); background: var(--_bg); color: var(--_text); font-family: var(--button-font-family); font-size: var(--button-font-size); line-height: var(--button-line-height); font-weight: var(--_weight); white-space: nowrap; cursor: pointer; } /* Survol : réel (:hover) ou forcé par l'attribut Figma état=\"hover\" */ button:hover, :host([état=\"hover\"]) button { background: var(--_bg-hover); color: var(--_text-hover); } /* Pressé : absent des variantes Figma ; tokens *-bg-press de Figma (voir DECISIONS-MANQUANTES) */ button:active { background: var(--_bg-press); } /* Focus clavier : couleur Figma button/focus/ring ; épaisseur non définie dans Figma → valeur par défaut du navigateur */ button:focus-visible { outline: medium solid var(--button-focus-ring); } /* État error */ :host([état=\"error\"]) button { background: var(--button-primary-bg-error); color: var(--button-primary-text-error); } :host([état=\"error\"][variant=\"secondary\"]) button { background: var(--button-secondry-bg-error); color: var(--button-secondry-text-error); } :host([état=\"error\"][variant=\"tertiary\"]) button { background: transparent; color: var(--button-tertiary-text-error); } /* État disabeled (orthographe Figma) */ :host([état=\"disabeled\"]) { pointer-events: none; } :host([état=\"disabeled\"]) button { cursor: default; background: var(--button-primary-bg-disabled); color: var(--button-primary-text-disabled); } :host([état=\"disabeled\"][variant=\"secondary\"]) button { background: var(--button-secondry-bg-disabled); color: var(--button-secondry-text-disabled); } :host([état=\"disabeled\"][variant=\"tertiary\"]) button { background: transparent; color: var(--button-tertiary-text-disabled); } `"
+              "default": "` :host { display: block; } [part=\"card\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: 100%; border-radius: var(--card-radius); background: var(--card-bg); color: var(--card-text); font-family: var(--card-font-family); overflow: hidden; } /* Variant2 Figma = survol (réel, forcé, ou focus clavier à l'intérieur) */ :host([property-1=\"Variant2\"]) [part=\"card\"], :host(:hover) [part=\"card\"], :host(:focus-within) [part=\"card\"] { background: var(--card-bg-hover); } :host([property-1=\"Variant2\"]) ::slotted(ds-button), :host(:hover) ::slotted(ds-button), :host(:focus-within) ::slotted(ds-button) { --button-primary-text-primary: var(--card-action-text-hover); } [part=\"media\"] { flex: none; block-size: var(--card-media-height); } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } [part=\"content\"] { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: var(--card-gap); padding: var(--card-padding); } .heading { display: flex; flex-direction: column; gap: var(--card-heading-gap); } ::slotted([slot=\"title\"]) { margin: 0; font-family: var(--card-title-font-family); font-size: var(--card-title-size); font-weight: var(--card-title-weight); line-height: var(--card-title-line-height); } ::slotted([slot=\"subtitle\"]) { margin: 0; font-size: var(--card-subtitle-size); font-weight: var(--card-subtitle-weight); line-height: var(--card-subtitle-line-height); } .description { font-size: var(--card-description-size); font-weight: var(--card-description-weight); line-height: var(--card-description-line-height); } .footer { display: flex; flex-direction: column; align-items: flex-start; gap: var(--card-footer-gap); } ::slotted([slot=\"link\"]) { color: inherit; text-decoration: underline; font-size: var(--card-link-size); font-weight: var(--card-link-weight); line-height: var(--card-link-line-height); } `"
             },
             {
               "kind": "field",
               "name": "innerHTML",
-              "default": "`<style>${DsButton.styles}</style><button part=\"button\" type=\"button\"><slot></slot></button>`"
-            },
-            {
-              "kind": "field",
-              "name": "_button"
-            }
-          ],
-          "events": [
-            {
-              "description": "Événement natif, bloqué quand `état=\"disabeled\"`.",
-              "name": "click"
+              "default": "`<style>${DsCard.styles}</style> <article part=\"card\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div part=\"content\"> <div class=\"heading\"><slot name=\"title\"></slot><slot name=\"subtitle\"></slot></div> <div class=\"description\"><slot></slot></div> <div class=\"footer\"><slot name=\"link\"></slot><slot name=\"action\"></slot></div> </div> </article>`"
             }
           ],
           "attributes": [
             {
-              "name": "état",
               "type": {
-                "text": "\"default\"|\"hover\"|\"disabeled\"|\"error\""
+                "text": "\"Default\"|\"Variant2\""
               },
-              "description": "État Figma. `hover` force l'apparence survolée (documentation) ; `disabeled` désactive le bouton."
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "\"button\"|\"submit\"|\"reset\""
-              },
-              "description": "Type du bouton natif interne."
-            },
-            {
-              "type": {
-                "text": "\"large\"|\"base\"|\"small\""
-              },
-              "description": "Taille Figma.",
-              "name": "size"
-            },
-            {
-              "type": {
-                "text": "\"primary\"|\"secondary\"|\"tertiary\""
-              },
-              "description": "Variante Figma.",
-              "name": "variant"
+              "description": "Variante Figma. `Variant2` = survolée.",
+              "name": "property-1"
             }
           ],
           "superclass": {
             "name": "HTMLElement"
           },
-          "tagName": "ds-button",
+          "tagName": "ds-card",
           "customElement": true,
-          "summary": "Bouton d'action : primary (jaune), secondary (bleu), tertiary (texte seul)."
+          "summary": "Carte : image, titre, accroche, texte, lien et bouton d'action."
         }
       ],
       "exports": [
         {
           "kind": "js",
-          "name": "DsButton",
+          "name": "DsCard",
           "declaration": {
-            "name": "DsButton",
-            "module": "src/components/ds-button/ds-button.js"
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
           }
         },
         {
           "kind": "custom-element-definition",
-          "name": "ds-button",
+          "name": "ds-card",
           "declaration": {
-            "name": "DsButton",
-            "module": "src/components/ds-button/ds-button.js"
+            "name": "DsCard",
+            "module": "src/components/ds-card/ds-card.js"
           }
         }
       ]

@@ -74,6 +74,13 @@
         "$value": "{space.24}",
         "$description": "À justifier. Rôle observé dans Figma : cercle du radio, 24px en dur dans Figma (égal à space/24). Nom proposé."
       }
+    },
+    "media": {
+      "card": {
+        "$type": "dimension",
+        "$value": "{media.180}",
+        "$description": "À justifier. Rôle observé dans Figma : hauteur de l'image des cartes, 180px en dur. Nom proposé."
+      }
     }
   },
   "border": {
