@@ -117,3 +117,19 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 63. **Séparateurs** : trait `#258EFF` en dur. J'ai ajouté le sémantique `color.border.on-brand` (→ `Bleu/500`). Hauteur de 51px en dur, alignée sur la hauteur du contenu.
 64. **Écarts** : le choix de langue a 4px de marge autour (hérités de `ds-nav-menu`), contre 0 dans Figma : les éléments de droite sont décalés de 15px au total. Hauteur de l'en-tête : 104px, contre 103px.
 65. **Attributs `accessible-label`** : pour nommer un menu à image (le drapeau) ou un curseur sans libellé visible, j'utilise `accessible-label` et non `aria-label`, qui serait signalé comme erreur sur un élément sans rôle.
+
+## Phase 3 : ds-search-form
+
+66. **Variantes = choix de l'utilisateur** : `avion_a/r` ↔ `avion_aller simple` se fait par les radios, et `voiture_1` ↔ `voiture_2` par l'option « ville différente ». Les valeurs saisies sont conservées au changement. `hotel` est choisi depuis l'extérieur (par les onglets de `ds-booking`).
+67. ⚠️ **Cases à cocher dessinées comme des radios** : « Je suis une personne à mobilité réduite », « Je rends la voiture dans une ville différente… » et « Le conducteur a entre 30 et 65 ans » sont des options indépendantes, mais Figma utilise le composant radio. J'ai ajouté à `ds-radio` un mode `toggle` (même dessin, rôle `checkbox`) pour que les lecteurs d'écran les annoncent correctement. Faut-il un vrai composant « case à cocher » (les variables `checkbox/*` existent déjà) ?
+68. **Contenus à vérifier dans Figma** :
+   - aller simple : le champ « Date de retour » est toujours affiché ;
+   - voiture_2 : les deux champs s'appellent « Il me faut une voiture au départ de » (le second devrait sans doute être « Je rends la voiture à ») ;
+   - hôtel : « Date de retrait » et « Heure de retrait » (vocabulaire de location de voiture ; « Date d'arrivée » ?) ;
+   - aller-retour : deux rangées Départ / Arrivée (l'aller et le retour ?).
+   J'ai gardé les textes Figma tels quels.
+69. **Coquilles corrigées** : « Le conducteur à entre » → « a entre », « hotels » → « hôtels ».
+70. **Fond jaune** lié à `text/brand` (une couleur de texte) : j'ai ajouté le sémantique `color.background.accent` (→ `yellow/400`).
+71. **Bouton d'inversion** : cercle de 40px gris clair dans un anneau jaune de 45px (en dur), flèches `#0D49C0` en dur. L'anneau est arrondi à 2px de chaque côté (44px). Les deux flèches Figma (même tracé, tournées) sont réunies dans l'icône `src/assets/icons/swap.svg`. Elle inverse réellement les villes de départ et d'arrivée.
+72. **Écarts mesurés** : hauteurs des 5 variantes identiques à Figma (336, 270, 336, 336, 284). Largeurs : champs de 746px (745), « Qui voyage » 181px (184,5), Filtres 354px (347). Marges du formulaire de 16px (17 × 16 dans Figma).
+73. **Types des champs** : les dates et les heures sont des champs texte, comme dans Figma. Un sélecteur de date natif changerait l'apparence : à décider.

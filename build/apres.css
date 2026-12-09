@@ -102,6 +102,7 @@
   --color-background-brand: var(--color-bleu-800); /** À justifier. Rôle observé dans Figma : fond bleu de marque (header, réservation, cartes). */
   --color-background-dark: var(--color-noir); /** À justifier. Rôle observé dans Figma : fond foncé, bordure de champ. */
   --color-background-surface: var(--color-blanc); /** À justifier. Rôle observé dans Figma : fond blanc des champs (valeur en dur « white », non liée à une variable). Nom proposé. */
+  --color-background-accent: var(--color-yellow-400); /** À justifier. Rôle observé dans Figma : fond jaune du formulaire de recherche (lié à text/brand, une couleur de texte). Nom proposé. */
   --color-action-primary: var(--color-yellow-400); /** À justifier. Rôle observé dans Figma : action principale (bouton jaune). */
   --color-action-primary-hover: var(--color-yellow-200); /** À justifier. Rôle observé dans Figma : action principale survolée. */
   --color-action-primary-press: var(--color-yellow-600); /** À justifier. Rôle observé dans Figma : action principale pressée. */
@@ -343,6 +344,23 @@
   --range-thumb-bg: var(--color-action-secondary-press); /** Figma : poignée liée à action/secondary-press */
   --range-thumb-radius: var(--shape-corner-full); /** Figma : radius/full */
   --range-focus-ring: var(--color-feedback-focus); /** Absent de Figma : reprend feedback/focus */
+  --search-form-bg: var(--color-background-accent); /** Figma : fond lié à text/brand (#f1c931) */
+  --search-form-radius: var(--shape-corner-medium); /** Figma : radius/md */
+  --search-form-padding: var(--space-m); /** Figma : 17px × 16px en dur ; arrondi à space/16 */
+  --search-form-gap: var(--space-s); /** Figma : 12px en dur (= space/12) entre les rangées */
+  --search-form-column-gap: var(--space-m); /** Figma : space/16 entre les deux colonnes */
+  --search-form-pair-gap: var(--space-xs); /** Figma : space/8 entre deux champs d'une même colonne */
+  --search-form-fields-inset: var(--space-s); /** Figma : 12px en dur à gauche des champs (= space/12) */
+  --search-form-choice-gap: var(--space-s); /** Figma : space/12 entre les options */
+  --search-form-choice-padding-block: var(--space-xs); /** Figma : 8px en dur */
+  --search-form-choice-padding-inline: var(--space-s); /** Figma : space/12 à gauche, 8px à droite ; uniformisé à space/12 */
+  --search-form-choice-height: var(--size-icon-m); /** Figma : options de 24px de haut dans le formulaire (54px pour le composant seul) */
+  --search-form-swap-bg: var(--color-background-default); /** Figma : cercle intérieur lié à background/default */
+  --search-form-swap-ring: var(--color-background-accent); /** Figma : cercle extérieur de 45px #f1c931 en dur (anneau jaune) */
+  --search-form-swap-ring-width: var(--border-width-control); /** Figma : anneau de 2,5px (45 − 40) ; arrondi à 2px */
+  --search-form-swap-size: var(--size-control-small); /** Figma : cercle de 40px (= height/small) */
+  --search-form-swap-icon: var(--color-text-secondary); /** Figma : flèches #0D49C0 en dur (= text/secondary) */
+  --search-form-swap-focus-ring: var(--color-feedback-focus); /** Absent de Figma : reprend feedback/focus */
   --tile-bg: var(--color-background-surface); /** Figma : fond Default lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
   --tile-bg-hover: var(--color-action-primary-hover); /** Figma : fond Variant2 (survol) lié à action/primary-hover */
   --tile-bg-press: var(--color-action-primary); /** Figma : fond Variant3 (pressé) #f1c931 en dur (= yellow/400 = action/primary) */

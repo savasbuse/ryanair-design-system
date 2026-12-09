@@ -84,6 +84,11 @@
         "$type": "color",
         "$value": "{color.blanc}",
         "$description": "À justifier. Rôle observé dans Figma : fond blanc des champs (valeur en dur « white », non liée à une variable). Nom proposé."
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{color.yellow.400}",
+        "$description": "À justifier. Rôle observé dans Figma : fond jaune du formulaire de recherche (lié à text/brand, une couleur de texte). Nom proposé."
       }
     },
     "action": {

@@ -1,0 +1,93 @@
+{
+  "search-form": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.accent}",
+      "$description": "Figma : fond lié à text/brand (#f1c931)"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{shape.corner.medium}",
+      "$description": "Figma : radius/md"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.m}",
+      "$description": "Figma : 17px × 16px en dur ; arrondi à space/16"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.s}",
+      "$description": "Figma : 12px en dur (= space/12) entre les rangées"
+    },
+    "column-gap": {
+      "$type": "dimension",
+      "$value": "{space.m}",
+      "$description": "Figma : space/16 entre les deux colonnes"
+    },
+    "pair-gap": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : space/8 entre deux champs d'une même colonne"
+    },
+    "fields-inset": {
+      "$type": "dimension",
+      "$value": "{space.s}",
+      "$description": "Figma : 12px en dur à gauche des champs (= space/12)"
+    },
+    "choice": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.s}",
+        "$description": "Figma : space/12 entre les options"
+      },
+      "padding-block": {
+        "$type": "dimension",
+        "$value": "{space.xs}",
+        "$description": "Figma : 8px en dur"
+      },
+      "padding-inline": {
+        "$type": "dimension",
+        "$value": "{space.s}",
+        "$description": "Figma : space/12 à gauche, 8px à droite ; uniformisé à space/12"
+      },
+      "height": {
+        "$type": "dimension",
+        "$value": "{size.icon.m}",
+        "$description": "Figma : options de 24px de haut dans le formulaire (54px pour le composant seul)"
+      }
+    },
+    "swap": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.background.default}",
+        "$description": "Figma : cercle intérieur lié à background/default"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "{color.background.accent}",
+        "$description": "Figma : cercle extérieur de 45px #f1c931 en dur (anneau jaune)"
+      },
+      "ring-width": {
+        "$type": "dimension",
+        "$value": "{border.width.control}",
+        "$description": "Figma : anneau de 2,5px (45 − 40) ; arrondi à 2px"
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{size.control.small}",
+        "$description": "Figma : cercle de 40px (= height/small)"
+      },
+      "icon": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Figma : flèches #0D49C0 en dur (= text/secondary)"
+      },
+      "focus-ring": {
+        "$type": "color",
+        "$value": "{color.feedback.focus}",
+        "$description": "Absent de Figma : reprend feedback/focus"
+      }
+    }
+  }
+}

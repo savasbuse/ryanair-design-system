@@ -11,13 +11,14 @@
  * @attr {"Default"|"sélectionné"} état - État Figma. `sélectionné` = coché.
  * @attr {string} name - Nom du groupe.
  * @attr {string} value - Valeur transmise dans l'événement `change`.
+ * @attr {boolean} toggle - Option indépendante (case à cocher) : même dessin Figma, mais rôle `checkbox` ; un clic coche ou décoche.
  *
  * @slot - Libellé.
  *
  * @csspart indicator - Le cercle.
  * @csspart label - Le libellé.
  *
- * @fires change - Quand ce radio devient sélectionné. `detail: { name, value }`.
+ * @fires change - Quand ce radio devient sélectionné (ou, en mode `toggle`, coché / décoché). `detail: { name, value, checked }`.
  */
 export class DsRadio extends HTMLElement {
   static observedAttributes = ['état'];
@@ -31,7 +32,7 @@ export class DsRadio extends HTMLElement {
   }
 
   connectedCallback() {
-    this.setAttribute('role', 'radio');
+    this.setAttribute('role', this.hasAttribute('toggle') ? 'checkbox' : 'radio');
     if (!this.hasAttribute('état')) this.setAttribute('état', 'Default');
     this._sync();
     this._updateTabIndex();
@@ -47,16 +48,25 @@ export class DsRadio extends HTMLElement {
 
   /** Sélectionne ce radio et désélectionne les autres du groupe. */
   select() {
+    if (this.hasAttribute('toggle')) {
+      this.setAttribute('état', this.checked ? 'Default' : 'sélectionné');
+      this._emitChange();
+      return;
+    }
     if (this.checked) return;
     for (const r of this._group()) if (r !== this) r.setAttribute('état', 'Default');
     this.setAttribute('état', 'sélectionné');
     this._updateTabIndex();
-    this.dispatchEvent(new CustomEvent('change', { bubbles: true, composed: true, detail: { name: this.getAttribute('name'), value: this.getAttribute('value') } }));
+    this._emitChange();
+  }
+
+  _emitChange() {
+    this.dispatchEvent(new CustomEvent('change', { bubbles: true, composed: true, detail: { name: this.getAttribute('name'), value: this.getAttribute('value'), checked: this.checked } }));
   }
 
   _group() {
     const name = this.getAttribute('name');
-    if (!name) return [this];
+    if (!name || this.hasAttribute('toggle')) return [this];
     return [...this.getRootNode().querySelectorAll(`ds-radio[name="${CSS.escape(name)}"]`)];
   }
 
@@ -72,6 +82,13 @@ export class DsRadio extends HTMLElement {
   }
 
   _onKey(e) {
+    if (this.hasAttribute('toggle')) {
+      if (e.key === ' ') {
+        e.preventDefault();
+        this.select();
+      }
+      return;
+    }
     const group = this._group();
     const i = group.indexOf(this);
     let next = null;
