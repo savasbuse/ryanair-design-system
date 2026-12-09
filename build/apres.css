@@ -15,6 +15,7 @@
   --height-large: 54px;
   --height-base: 48px;
   --height-small: 40px;
+  --border-width-2: 2px; /** Valeur brute trouvée dans Figma (trait du cercle de `bouton`, 121:3171). Aucune variable Figma. */
   --font-size-scale-01: 16px;
   --font-size-scale-02: 18px;
   --font-size-scale-03: 20px;
@@ -106,6 +107,8 @@
   --size-control-small: var(--height-small); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/small (niveau absent de Figma, nom proposé). */
   --size-control-base: var(--height-base); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/base (niveau absent de Figma, nom proposé). */
   --size-control-large: var(--height-large); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/large (niveau absent de Figma, nom proposé). */
+  --size-icon-m: var(--space-24); /** À justifier. Rôle observé dans Figma : cercle du radio, 24px en dur dans Figma (égal à space/24). Nom proposé. */
+  --border-width-control: var(--border-width-2); /** À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé. */
   --text-title-hero-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
   --text-title-hero-size: var(--font-size-scale-07); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
   --text-title-hero-font-weight: var(--font-weight-extra-bold); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
@@ -186,6 +189,19 @@
   --input-border-secondary: var(--color-action-secondary); /** Figma : input/border/secondary */
   --input-help: var(--color-text-secondary); /** Figma : input/help */
   --input-disabled-bg: var(--color-feedback-disabled-strong); /** Figma : input/disabled/bg */
+  --radio-text: var(--color-text-secondary); /** Figma : texte lié à text/secondary */
+  --radio-indicator-border: var(--color-text-secondary); /** Figma : trait #0D49C0 en dur dans le SVG (= Bleu/800, même couleur que text/secondary) */
+  --radio-indicator-fill-checked: var(--color-text-secondary); /** Figma : remplissage #0D49C0 en dur dans le SVG de l'état sélectionné */
+  --radio-indicator-size: var(--size-icon-m); /** Figma : cercle de 24px */
+  --radio-indicator-border-width: var(--border-width-control); /** Figma : trait de 2px */
+  --radio-focus-ring: var(--color-feedback-focus); /** Absent de Figma pour ce composant : reprend feedback/focus comme button/focus/ring */
+  --radio-height: var(--size-control-large); /** Figma : hauteur 54px en dur (égale à height/large) */
+  --radio-gap: var(--space-xs); /** Figma : space/8 */
+  --radio-padding-inline: var(--space-xs); /** Figma : space/8 */
+  --radio-font-family: var(--text-body-font-family); /** Figma : style Desktop_BodySmall (Bilo) */
+  --radio-font-size: var(--text-body-size-small); /** Figma : 16px */
+  --radio-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
+  --radio-line-height: var(--text-body-line-height-small); /** Figma : variable Body/line_height_small = 28px (le style Desktop_BodySmall dit 24px, voir question 7) */
   --checkbox-border: var(--input-border-primary); /** Figma : checkbox/border */
   --checkbox-focus-ring: var(--button-focus-ring); /** Figma : checkbox/focus-ring */
   --checkbox-disabled: var(--button-disabled-bg); /** Figma : checkbox/disabled */

@@ -105,6 +105,134 @@
           }
         }
       ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-radio/ds-radio.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Choix exclusif (ex. « Aller - retour » / « Aller simple »). Composant Figma : `bouton` (121:3171).\n\nLes `ds-radio` qui partagent le même `name` forment un groupe : en sélectionner un\ndésélectionne les autres. Clavier : Tab entre dans le groupe, flèches pour changer,\nEspace pour sélectionner (motif ARIA « radio group »).",
+          "name": "DsRadio",
+          "cssParts": [
+            {
+              "description": "Le cercle.",
+              "name": "indicator"
+            },
+            {
+              "description": "Le libellé.",
+              "name": "label"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Libellé.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "checked",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "select",
+              "description": "Sélectionne ce radio et désélectionne les autres du groupe."
+            },
+            {
+              "kind": "method",
+              "name": "_group"
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "method",
+              "name": "_updateTabIndex",
+              "description": "Tabulation « itinérante » : seul le radio coché (ou le premier) reçoit le focus par Tab."
+            },
+            {
+              "kind": "method",
+              "name": "_onKey",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--radio-gap); block-size: var(--radio-height); padding-inline: var(--radio-padding-inline); color: var(--radio-text); font-family: var(--radio-font-family); font-size: var(--radio-font-size); font-weight: var(--radio-font-weight); line-height: var(--radio-line-height); white-space: nowrap; cursor: pointer; user-select: none; } :host(:focus-visible) { outline: medium solid var(--radio-focus-ring); } [part=\"indicator\"] { box-sizing: border-box; flex: none; inline-size: var(--radio-indicator-size); block-size: var(--radio-indicator-size); border: var(--radio-indicator-border-width) solid var(--radio-indicator-border); border-radius: var(--shape-corner-full); } :host([état=\"sélectionné\"]) [part=\"indicator\"] { background: var(--radio-indicator-fill-checked); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsRadio.styles}</style><span part=\"indicator\"></span><span part=\"label\"><slot></slot></span>`"
+            }
+          ],
+          "events": [
+            {
+              "name": "change",
+              "type": {
+                "text": "CustomEvent"
+              },
+              "description": "Quand ce radio devient sélectionné. `detail: { name, value }`."
+            }
+          ],
+          "attributes": [
+            {
+              "name": "état",
+              "type": {
+                "text": "\"Default\"|\"sélectionné\""
+              },
+              "description": "État Figma. `sélectionné` = coché."
+            },
+            {
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom du groupe.",
+              "name": "name"
+            },
+            {
+              "type": {
+                "text": "string"
+              },
+              "description": "Valeur transmise dans l'événement `change`.",
+              "name": "value"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-radio",
+          "customElement": true,
+          "summary": "Bouton radio : un cercle et un libellé."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsRadio",
+          "declaration": {
+            "name": "DsRadio",
+            "module": "src/components/ds-radio/ds-radio.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-radio",
+          "declaration": {
+            "name": "DsRadio",
+            "module": "src/components/ds-radio/ds-radio.js"
+          }
+        }
+      ]
     }
   ]
 }

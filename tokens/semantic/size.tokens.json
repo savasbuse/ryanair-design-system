@@ -67,6 +67,22 @@
         "$value": "{height.large}",
         "$description": "À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/large (niveau absent de Figma, nom proposé)."
       }
+    },
+    "icon": {
+      "m": {
+        "$type": "dimension",
+        "$value": "{space.24}",
+        "$description": "À justifier. Rôle observé dans Figma : cercle du radio, 24px en dur dans Figma (égal à space/24). Nom proposé."
+      }
+    }
+  },
+  "border": {
+    "width": {
+      "control": {
+        "$type": "dimension",
+        "$value": "{border-width.2}",
+        "$description": "À justifier. Rôle observé dans Figma : trait du cercle du radio, 2px en dur dans Figma. Nom proposé."
+      }
     }
   }
 }

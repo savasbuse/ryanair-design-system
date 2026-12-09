@@ -44,3 +44,10 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 17. **Liaisons croisées dans Figma** : le bouton utilise des variables d'autres composants (`input/*`), et des couleurs de fond pour du texte (`button/disabled/bg` sur le texte secondary disabled). J'ai créé des tokens `button.*` dédiés, qui pointent vers le même sémantique. Les valeurs sont identiques, mais à valider.
 18. **`button/secondry/text`** existe dans Figma, mais le texte secondary est lié à `button/primary/bg`. J'utilise `button/secondry/text` : même valeur (`yellow/400`), mais intention plus claire.
 19. **Padding horizontal** : 32px en dur dans Figma (non lié à une variable). Relié à `space.xl` (= `space/32`).
+
+## Phase 3 : ds-radio
+
+20. **Valeurs en dur dans Figma** : le cercle (24px, trait de 2px, couleur `#0D49C0`) est une image SVG non liée à des variables. Je l'ai redessiné en CSS pour qu'il change avec l'identité. J'ai ajouté le primitif `border-width.2` et les sémantiques `size.icon.m` (→ `space/24`) et `border.width.control`. Les noms sont à valider. Couleur reliée à `text/secondary`.
+21. **États absents** : pas de survol, de focus ni de désactivé dans Figma. Le focus reprend `feedback/focus` (violet), avec l'épaisseur par défaut du navigateur. Pas de survol ni de désactivé pour l'instant : à quoi doivent-ils ressembler ?
+22. **Interligne** : le style Figma dit 24px ; la variable `Body/line_height_small` dit 28px. Sans effet visible ici (hauteur fixe de 54px), mais la question 7 reste ouverte.
+23. **Groupe** : Figma n'a pas de composant « groupe de radios ». Dans la page, le conteneur portera `role="radiogroup"` et un libellé (« Type de voyage » proposé).

@@ -52,5 +52,12 @@
       "$type": "dimension",
       "$value": "40px"
     }
+  },
+  "border-width": {
+    "2": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Valeur brute trouvée dans Figma (trait du cercle de `bouton`, 121:3171). Aucune variable Figma."
+    }
   }
 }

@@ -1,0 +1,71 @@
+{
+  "radio": {
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.secondary}",
+      "$description": "Figma : texte lié à text/secondary"
+    },
+    "indicator": {
+      "border": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Figma : trait #0D49C0 en dur dans le SVG (= Bleu/800, même couleur que text/secondary)"
+      },
+      "fill-checked": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Figma : remplissage #0D49C0 en dur dans le SVG de l'état sélectionné"
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{size.icon.m}",
+        "$description": "Figma : cercle de 24px"
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border.width.control}",
+        "$description": "Figma : trait de 2px"
+      }
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{color.feedback.focus}",
+      "$description": "Absent de Figma pour ce composant : reprend feedback/focus comme button/focus/ring"
+    },
+    "height": {
+      "$type": "dimension",
+      "$value": "{size.control.large}",
+      "$description": "Figma : hauteur 54px en dur (égale à height/large)"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : space/8"
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.xs}",
+      "$description": "Figma : space/8"
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : style Desktop_BodySmall (Bilo)"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{text.body.size-small}",
+      "$description": "Figma : 16px"
+    },
+    "font-weight": {
+      "$type": "fontWeight",
+      "$value": "{text.body.font-weight-base}",
+      "$description": "Figma : Regular"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "{text.body.line-height-small}",
+      "$description": "Figma : variable Body/line_height_small = 28px (le style Desktop_BodySmall dit 24px, voir question 7)"
+    }
+  }
+}
