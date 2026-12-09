@@ -31,6 +31,16 @@
   --illustration-115: 115px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Dépassement au-dessus du bandeau. */
   --illustration-190: 190px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur d'un téléphone. */
   --illustration-285: 285px; /** Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur du visuel. */
+  --layout-22: 22px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre l'en-tête et la réservation. */
+  --layout-43: 43px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre le titre « Offres et destinations » et la liste. */
+  --layout-46: 46px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Marge au-dessus de l'en-tête. */
+  --layout-90: 90px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre les sections. */
+  --layout-162: 162px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur de la zone du bouton « Découvrir toutes les offres ». */
+  --layout-173: 173px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur des tuiles « Mes réservations » / « Infos trafic ». */
+  --layout-459: 459px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur des cartes dans la page. */
+  --layout-968: 968px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur de la section Offres. */
+  --layout-1200: 1200px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur de la rangée de cartes. */
+  --layout-1629: 1629px; /** Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur du contenu (en-tête, réservation, tuiles). */
   --font-size-scale-01: 16px;
   --font-size-scale-02: 18px;
   --font-size-scale-03: 20px;
@@ -94,6 +104,16 @@
   --space-m: var(--space-16); /** À justifier. Rôle observé dans Figma : espacement 16px (niveau absent de Figma, nom proposé). */
   --space-l: var(--space-24); /** À justifier. Rôle observé dans Figma : espacement 24px (niveau absent de Figma, nom proposé). */
   --space-xl: var(--space-32); /** À justifier. Rôle observé dans Figma : espacement 32px (niveau absent de Figma, nom proposé). */
+  --layout-content-width: var(--layout-1629); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur du contenu principal. Nom proposé. */
+  --layout-cards-width: var(--layout-1200); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur de la rangée de cartes. Nom proposé. */
+  --layout-section-width: var(--layout-968); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur d'une section de contenu (Offres). Nom proposé. */
+  --layout-section-gap: var(--layout-90); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : écart vertical entre les grandes sections. Nom proposé. */
+  --layout-page-top: var(--layout-46); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : marge au-dessus de l'en-tête. Nom proposé. */
+  --layout-header-gap: var(--layout-22); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre l'en-tête et le bloc de réservation. Nom proposé. */
+  --layout-title-gap: var(--layout-43); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre un titre de section et son contenu. Nom proposé. */
+  --layout-card-height: var(--layout-459); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur des cartes de mise en avant. Nom proposé. */
+  --layout-more-height: var(--layout-162); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur de la zone « voir plus » sous une liste. Nom proposé. */
+  --layout-tile-height: var(--layout-173); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur des tuiles d'accès rapide. Nom proposé. */
   --color-feedback-error: var(--color-rouge-500); /** À justifier. Rôle observé dans Figma : signaler une erreur. */
   --color-feedback-success: var(--color-vert-500); /** À justifier. Rôle observé dans Figma : signaler un succès. */
   --color-feedback-disabled: var(--color-gris-200); /** À justifier. Rôle observé dans Figma : fond d’un élément désactivé. */
@@ -174,6 +194,8 @@
   --text-body-font-style-emphasis: var(--font-style-italic); /** À justifier. Rôle observé dans Figma : style « Body ». */
   --text-body-line-height-base: var(--font-line-height-lh-02); /** À justifier. Rôle observé dans Figma : style « Body ». */
   --text-body-line-height-small: var(--font-line-height-lh-01); /** À justifier. Rôle observé dans Figma : style « Body ». Aligné sur le style Desktop_BodySmall (24px) ; la variable Figma Body/line_height_small disait 28px. */
+  --layout-tiles-gap: var(--space-m); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre les deux tuiles (16px en dur = space/16). */
+  --layout-cards-gap: var(--space-l); /** À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre les cartes (space/24). */
   --booking-bg: var(--color-background-brand); /** Figma : fond #0d49c0 en dur (= Bleu/800 = background/brand) */
   --booking-radius: var(--shape-corner-medium); /** Figma : radius/md */
   --booking-padding-inline: var(--space-xl); /** Figma : 38px en dur ; arrondi à space/32 — voir DECISIONS */

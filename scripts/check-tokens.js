@@ -1,7 +1,7 @@
 /**
  * npm run check:tokens
  *
- * Échoue si un fichier de src/components/ contient :
+ * Échoue si un fichier de src/components/ ou src/pages/ contient :
  *   - une valeur en dur : couleur (#hex, rgb(), hsl()…), longueur (px, rem, em…), nom de police ;
  *   - une variable CSS qui n'est pas un token sémantique ou de composant (donc un primitif,
  *     ou un nom inconnu).
@@ -39,6 +39,7 @@ const walk = (dir) => {
   }
 };
 walk(path.join(root, 'src/components'));
+walk(path.join(root, 'src/pages'));
 
 // Retire les commentaires (JSDoc, /* */ CSS, //) en gardant les numéros de ligne.
 const stripComments = (s) =>
@@ -67,7 +68,7 @@ for (const file of files) {
 }
 
 if (errors) {
-  console.error(`\n${errors} problème(s) dans src/components/.`);
+  console.error(`\n${errors} problème(s) dans src/components/ et src/pages/.`);
   process.exit(1);
 }
-console.log(`✓ check:tokens : ${files.length} fichier(s) de composant, aucune valeur en dur ni primitif.`);
+console.log(`✓ check:tokens : ${files.length} fichier(s) (composants et page), aucune valeur en dur ni primitif.`);

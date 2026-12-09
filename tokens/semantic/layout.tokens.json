@@ -1,0 +1,64 @@
+{
+  "layout": {
+    "content-width": {
+      "$type": "dimension",
+      "$value": "{layout.1629}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur du contenu principal. Nom proposé."
+    },
+    "cards-width": {
+      "$type": "dimension",
+      "$value": "{layout.1200}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur de la rangée de cartes. Nom proposé."
+    },
+    "section-width": {
+      "$type": "dimension",
+      "$value": "{layout.968}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur d'une section de contenu (Offres). Nom proposé."
+    },
+    "section-gap": {
+      "$type": "dimension",
+      "$value": "{layout.90}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart vertical entre les grandes sections. Nom proposé."
+    },
+    "page-top": {
+      "$type": "dimension",
+      "$value": "{layout.46}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : marge au-dessus de l'en-tête. Nom proposé."
+    },
+    "header-gap": {
+      "$type": "dimension",
+      "$value": "{layout.22}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre l'en-tête et le bloc de réservation. Nom proposé."
+    },
+    "title-gap": {
+      "$type": "dimension",
+      "$value": "{layout.43}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre un titre de section et son contenu. Nom proposé."
+    },
+    "card-height": {
+      "$type": "dimension",
+      "$value": "{layout.459}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur des cartes de mise en avant. Nom proposé."
+    },
+    "more-height": {
+      "$type": "dimension",
+      "$value": "{layout.162}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur de la zone « voir plus » sous une liste. Nom proposé."
+    },
+    "tiles-gap": {
+      "$type": "dimension",
+      "$value": "{space.m}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre les deux tuiles (16px en dur = space/16)."
+    },
+    "cards-gap": {
+      "$type": "dimension",
+      "$value": "{space.l}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre les cartes (space/24)."
+    },
+    "tile-height": {
+      "$type": "dimension",
+      "$value": "{layout.173}",
+      "$description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur des tuiles d'accès rapide. Nom proposé."
+    }
+  }
+}

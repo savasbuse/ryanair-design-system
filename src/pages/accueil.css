@@ -1,0 +1,67 @@
+/*
+ * Mise en page de la page ACCUEIL : uniquement des tokens (layout.*, space.*, text.*, color.*).
+ * Aucune valeur en dur (vérifié par npm run check:tokens, qui contrôle aussi src/pages/).
+ */
+
+.accueil {
+  padding-block-start: var(--layout-page-top);
+  background: var(--color-background-default);
+  font-family: var(--text-body-font-family);
+}
+
+.accueil > ds-header,
+.contenu {
+  inline-size: min(100%, var(--layout-content-width));
+  margin-inline: auto;
+}
+
+.contenu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-section-gap);
+  margin-block-start: var(--layout-header-gap);
+}
+
+/* Deux tuiles côte à côte */
+.tuiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--layout-tiles-gap);
+  block-size: var(--layout-tile-height);
+}
+
+/* Quatre cartes centrées */
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--layout-cards-gap);
+  inline-size: min(100%, var(--layout-cards-width));
+  block-size: var(--layout-card-height);
+  margin-inline: auto;
+}
+
+/* Section Offres et destinations */
+.offres {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-title-gap);
+  inline-size: min(100%, var(--layout-section-width));
+  margin-inline: auto;
+}
+.titre-section {
+  margin: 0;
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: var(--text-title-page-size);
+  line-height: var(--text-title-page-line-height);
+  font-weight: var(--text-title-page-font-weight);
+}
+.liste {
+  border-radius: var(--shape-corner-medium);
+  overflow: hidden;
+}
+.plus {
+  display: grid;
+  place-items: center;
+  block-size: var(--layout-more-height);
+}

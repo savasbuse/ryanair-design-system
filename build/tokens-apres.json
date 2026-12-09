@@ -272,6 +272,182 @@
     "description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Largeur du visuel."
   },
   {
+    "nom": "--layout-22",
+    "chemin": "layout.22",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "22px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre l'en-tête et la réservation."
+  },
+  {
+    "nom": "--layout-43",
+    "chemin": "layout.43",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "43px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre le titre « Offres et destinations » et la liste."
+  },
+  {
+    "nom": "--layout-46",
+    "chemin": "layout.46",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "46px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Marge au-dessus de l'en-tête."
+  },
+  {
+    "nom": "--layout-90",
+    "chemin": "layout.90",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "90px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre les sections."
+  },
+  {
+    "nom": "--layout-162",
+    "chemin": "layout.162",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "162px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur de la zone du bouton « Découvrir toutes les offres »."
+  },
+  {
+    "nom": "--layout-173",
+    "chemin": "layout.173",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "173px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur des tuiles « Mes réservations » / « Infos trafic »."
+  },
+  {
+    "nom": "--layout-459",
+    "chemin": "layout.459",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "459px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur des cartes dans la page."
+  },
+  {
+    "nom": "--layout-968",
+    "chemin": "layout.968",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "968px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur de la section Offres."
+  },
+  {
+    "nom": "--layout-1200",
+    "chemin": "layout.1200",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "1200px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur de la rangée de cartes."
+  },
+  {
+    "nom": "--layout-1629",
+    "chemin": "layout.1629",
+    "niveau": "primitif",
+    "reference": null,
+    "valeur": "1629px",
+    "description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur du contenu (en-tête, réservation, tuiles)."
+  },
+  {
+    "nom": "--layout-content-width",
+    "chemin": "layout.content-width",
+    "niveau": "semantique",
+    "reference": "{layout.1629}",
+    "valeur": "1629px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur du contenu principal. Nom proposé."
+  },
+  {
+    "nom": "--layout-cards-width",
+    "chemin": "layout.cards-width",
+    "niveau": "semantique",
+    "reference": "{layout.1200}",
+    "valeur": "1200px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur de la rangée de cartes. Nom proposé."
+  },
+  {
+    "nom": "--layout-section-width",
+    "chemin": "layout.section-width",
+    "niveau": "semantique",
+    "reference": "{layout.968}",
+    "valeur": "968px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : largeur d'une section de contenu (Offres). Nom proposé."
+  },
+  {
+    "nom": "--layout-section-gap",
+    "chemin": "layout.section-gap",
+    "niveau": "semantique",
+    "reference": "{layout.90}",
+    "valeur": "90px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart vertical entre les grandes sections. Nom proposé."
+  },
+  {
+    "nom": "--layout-page-top",
+    "chemin": "layout.page-top",
+    "niveau": "semantique",
+    "reference": "{layout.46}",
+    "valeur": "46px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : marge au-dessus de l'en-tête. Nom proposé."
+  },
+  {
+    "nom": "--layout-header-gap",
+    "chemin": "layout.header-gap",
+    "niveau": "semantique",
+    "reference": "{layout.22}",
+    "valeur": "22px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre l'en-tête et le bloc de réservation. Nom proposé."
+  },
+  {
+    "nom": "--layout-title-gap",
+    "chemin": "layout.title-gap",
+    "niveau": "semantique",
+    "reference": "{layout.43}",
+    "valeur": "43px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre un titre de section et son contenu. Nom proposé."
+  },
+  {
+    "nom": "--layout-card-height",
+    "chemin": "layout.card-height",
+    "niveau": "semantique",
+    "reference": "{layout.459}",
+    "valeur": "459px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur des cartes de mise en avant. Nom proposé."
+  },
+  {
+    "nom": "--layout-more-height",
+    "chemin": "layout.more-height",
+    "niveau": "semantique",
+    "reference": "{layout.162}",
+    "valeur": "162px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur de la zone « voir plus » sous une liste. Nom proposé."
+  },
+  {
+    "nom": "--layout-tiles-gap",
+    "chemin": "layout.tiles-gap",
+    "niveau": "semantique",
+    "reference": "{space.m}",
+    "valeur": "16px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre les deux tuiles (16px en dur = space/16)."
+  },
+  {
+    "nom": "--layout-cards-gap",
+    "chemin": "layout.cards-gap",
+    "niveau": "semantique",
+    "reference": "{space.l}",
+    "valeur": "24px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : écart entre les cartes (space/24)."
+  },
+  {
+    "nom": "--layout-tile-height",
+    "chemin": "layout.tile-height",
+    "niveau": "semantique",
+    "reference": "{layout.173}",
+    "valeur": "173px",
+    "description": "À justifier. Rôle observé dans Figma (page ACCUEIL) : hauteur des tuiles d'accès rapide. Nom proposé."
+  },
+  {
     "nom": "--font-size-scale-01",
     "chemin": "font.size.scale-01",
     "niveau": "primitif",

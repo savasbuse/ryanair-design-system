@@ -76,7 +76,7 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 37. **Position icône / libellé** : en position absolue dans Figma, avec un écart d'environ 5,6px. Je les ai empilés avec un écart `space/4` (4px). Écart total de moins de 3px. Faut-il un espacement précis ?
 38. **Taille** : 798×173 dans le composant, 798 et 815 de large dans la page. La tuile prend la taille de son conteneur ; la marge intérieure de 10px (en dur) n'a pas d'effet visible et n'est pas reprise.
 39. **Icône** : le SVG Figma existe en deux couleurs, avec le même tracé. J'en ai fait une seule icône `src/assets/icons/briefcase.svg` qui prend la couleur du texte (`currentColor`). L'original reste dans `figma-extract/assets/ds-tile/`.
-40. **Infos trafique** : dans la capture de la page ACCUEIL, les tuiles n'ont pas d'icône. À vérifier en Phase 5.
+40. ✅ **Réglé en Phase 5** : dans la page, « Mes réservations » a l'icône valise et « Infos trafic » l'icône Info (lue dans Figma). Question d'origine : **Infos trafique** : dans la capture de la page ACCUEIL, les tuiles n'ont pas d'icône. À vérifier en Phase 5.
 
 ## Phase 3 : ds-offer
 
@@ -180,3 +180,17 @@ Hors règle : les états **désactivés** sont exemptés par les WCAG, mais leur
 ### Identité `avant`
 
 **Non auditée** : aucune valeur dans Figma (`tokens/brands/avant/` vide, pas de `build/avant.css`). L'audit sera relancé dès que le mode `avant` existera.
+
+## Phase 5 : page ACCUEIL
+
+87. **Comparaison avec la maquette** (page de 1728px) : positions verticales identiques à 1px près jusqu'au titre « Offres et destinations » (46 / 172 / 750 / 1013 / 1562, contre 46 / 171 / 749 / 1012 / 1561 dans Figma). Le pied de page commence 25px plus bas (marges des 6 lignes d'offre arrondies de 30 à 32px). La page fait 4052px de haut, contre 4139px (pied de page plus court, voir n° 82).
+88. **Tokens de mise en page** (noms à valider) : `layout.content-width` (1629), `cards-width` (1200), `section-width` (968), `section-gap` (90), `page-top` (46), `header-gap` (22), `title-gap` (43), `card-height` (459), `tile-height` (173), `more-height` (162). Ce sont des valeurs en dur dans Figma, ajoutées comme primitifs `layout.*`.
+89. **Titre « Offres et destinations »** : couleur `#0d49c0` en dur dans Figma, reliée à `text/secondary`, style Title page (48/56). La page n'a pas de titre de niveau 1 (`<h1>`) dans Figma : faut-il en ajouter un, éventuellement invisible, pour les lecteurs d'écran ?
+90. **Contenus corrigés** : « Infos trafique » → « Infos trafic », « Les meilleurs prix pour du la marché » → « Les meilleurs prix du marché », double espace retiré dans « Profitez d'un transfert ».
+91. **Lisbonne** utilise la photo d'Agadir dans Figma. Je l'ai gardée : quelle photo mettre ?
+92. **Cartes de la page** : leurs textes sont en `background/default` (#f4f4f4) dans la page, mais en `text/inverse` (blanc) dans le composant. J'ai gardé le composant (différence à peine visible). Même chose pour l'accroche de « Location Auto », en 20px au lieu de 18px.
+93. **Recadrage des photos de destination** : Figma positionne certaines images à la main (Faro, Barcelone). La page les recadre automatiquement, centrées : le cadrage peut légèrement différer.
+94. ⚠️ **Poids des images** : environ 37 Mo pour les 9 photos (jusqu'à 7 Mo pour une vignette affichée en 140px), plus 2,5 Mo pour les téléphones. Fichiers Figma gardés tels quels : des versions allégées sont fortement recommandées avant la mise en ligne.
+95. **Page non adaptée aux petits écrans** : la maquette n'existe qu'en version bureau (1728px). Sur un écran étroit, la page se resserre sans mise en page dédiée. Une maquette mobile est-elle prévue ? (Les styles de texte `mobile/*` existent dans Figma.)
+96. **Identité par l'adresse** : `?identite=apres` (par défaut) ou `?identite=avant`. Sans valeurs `avant`, la page reste en `apres` et l'indique seulement dans la console du navigateur (aucun élément d'interface, comme demandé).
+97. **Accessibilité de la page complète** (identité `apres`, au repos) : une seule violation visible, A7 (texte blanc sur le bandeau bleu clair du pied de page, 3,28:1). Les autres (A1 – A6) apparaissent au survol ou avec les filtres ouverts.

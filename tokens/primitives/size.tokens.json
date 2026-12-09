@@ -142,5 +142,57 @@
       "$value": "39px",
       "$description": "Valeur brute trouvée dans Figma (téléphones du pied de page, 88:2865). Aucune variable Figma. Décalage vertical du second téléphone."
     }
+  },
+  "layout": {
+    "1629": {
+      "$type": "dimension",
+      "$value": "1629px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur du contenu (en-tête, réservation, tuiles)."
+    },
+    "1200": {
+      "$type": "dimension",
+      "$value": "1200px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur de la rangée de cartes."
+    },
+    "968": {
+      "$type": "dimension",
+      "$value": "968px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Largeur de la section Offres."
+    },
+    "90": {
+      "$type": "dimension",
+      "$value": "90px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre les sections."
+    },
+    "46": {
+      "$type": "dimension",
+      "$value": "46px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Marge au-dessus de l'en-tête."
+    },
+    "22": {
+      "$type": "dimension",
+      "$value": "22px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre l'en-tête et la réservation."
+    },
+    "43": {
+      "$type": "dimension",
+      "$value": "43px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Écart entre le titre « Offres et destinations » et la liste."
+    },
+    "459": {
+      "$type": "dimension",
+      "$value": "459px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur des cartes dans la page."
+    },
+    "162": {
+      "$type": "dimension",
+      "$value": "162px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur de la zone du bouton « Découvrir toutes les offres »."
+    },
+    "173": {
+      "$type": "dimension",
+      "$value": "173px",
+      "$description": "Valeur brute trouvée dans Figma (maquette ACCUEIL, 63:1786). Aucune variable Figma. Hauteur des tuiles « Mes réservations » / « Infos trafic »."
+    }
   }
 }

@@ -1,6 +1,6 @@
 import { html } from 'lit';
 import './ds-card.js';
-import image from '../../assets/carte-cadeau.png';
+import image from '../../assets/cartes/carte-cadeau.png';
 
 const carte = (variante) => html`
   <div style="inline-size:321px;block-size:472px">
