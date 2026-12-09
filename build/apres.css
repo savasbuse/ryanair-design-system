@@ -243,6 +243,21 @@
   --nav-link-weight: var(--text-body-font-weight-base); /** Figma : Regular */
   --nav-link-size-hover: var(--text-body-size-base); /** Figma : Variant2 en Desktop_BodyLink 18px, souligné */
   --nav-link-line-height-hover: var(--text-body-line-height-base); /** Figma : 28px */
+  --nav-menu-trigger-text: var(--color-text-inverse); /** Figma : texte et chevron liés à text/inverse (blanc sur le header bleu) */
+  --nav-menu-trigger-gap: var(--space-xs); /** Figma : space/8 */
+  --nav-menu-trigger-padding: var(--space-2xs); /** Figma : space/4 */
+  --nav-menu-trigger-size: var(--text-body-size-base); /** Figma : Desktop_BodyBase 18px */
+  --nav-menu-trigger-line-height: var(--text-body-line-height-base); /** Figma : 28px */
+  --nav-menu-trigger-weight: var(--text-body-font-weight-base); /** Figma : Regular (fermé) */
+  --nav-menu-trigger-weight-open: var(--text-body-font-weight-strong); /** Figma : Bold quand le menu est ouvert (Variant3) */
+  --nav-menu-panel-bg: var(--color-background-surface); /** Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
+  --nav-menu-panel-radius: var(--shape-corner-medium); /** Figma : 12px en dur (= radius/md) */
+  --nav-menu-panel-padding-block: var(--space-m); /** Figma : 18px en dur ; arrondi à space/16 — voir DECISIONS */
+  --nav-menu-panel-padding-inline: var(--space-m); /** Figma : 16px en dur (= space/16) */
+  --nav-menu-panel-gap: var(--space-xs); /** Figma : 8px en dur (= space/8) */
+  --nav-menu-panel-offset: var(--space-xs); /** Figma : 7px entre déclencheur et panneau ; arrondi à space/8 */
+  --nav-menu-font-family: var(--text-body-font-family); /** Figma : Bilo */
+  --nav-menu-focus-ring: var(--color-feedback-focus); /** Absent de Figma pour ce composant : reprend feedback/focus */
   --offer-bg: var(--color-background-surface); /** Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur */
   --offer-text: var(--color-text-default); /** Figma : textes liés à text/default */
   --offer-padding: var(--space-xl); /** Figma : 30px en dur ; arrondi à space/32 — voir DECISIONS */

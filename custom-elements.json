@@ -205,90 +205,6 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/components/ds-nav-link/ds-nav-link.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
-          "name": "DsNavLink",
-          "cssParts": [
-            {
-              "description": "Le `<a>` natif.",
-              "name": "link"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Texte du lien.",
-              "name": ""
-            }
-          ],
-          "members": [
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
-            },
-            {
-              "kind": "field",
-              "name": "_a"
-            }
-          ],
-          "attributes": [
-            {
-              "name": "href",
-              "type": {
-                "text": "string"
-              },
-              "description": "Adresse du lien."
-            },
-            {
-              "type": {
-                "text": "\"Default\"|\"Variant2\""
-              },
-              "description": "Variante Figma. Variant2 = survolé.",
-              "name": "property-1"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-nav-link",
-          "customElement": true,
-          "summary": "Lien texte de navigation."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsNavLink",
-          "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-nav-link",
-          "declaration": {
-            "name": "DsNavLink",
-            "module": "src/components/ds-nav-link/ds-nav-link.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
       "path": "src/components/ds-input/ds-input.js",
       "declarations": [
         {
@@ -435,6 +351,232 @@
           "declaration": {
             "name": "DsInput",
             "module": "src/components/ds-input/ds-input.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-nav-link/ds-nav-link.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Lien de menu (entrées des menus « Suppléments de voyage », « Explorer nos offres »…).\nComposant Figma : `texte menu burger` (116:3053).\n\n« Property 1 » devient l'attribut `property-1`. `Variant2` (souligné, plus grand) est\ninterprété comme l'état survolé : il s'applique aussi au survol réel et au focus clavier.",
+          "name": "DsNavLink",
+          "cssParts": [
+            {
+              "description": "Le `<a>` natif.",
+              "name": "link"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Texte du lien.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: inline-block; } a { color: var(--nav-link-text); font-family: var(--nav-link-font-family); font-size: var(--nav-link-size); line-height: var(--nav-link-line-height); font-weight: var(--nav-link-weight); text-decoration: none; white-space: nowrap; } /* Variant2 = survol (forcé, réel, ou focus clavier) */ :host([property-1=\"Variant2\"]) a, a:hover, a:focus-visible { color: var(--nav-link-text-hover); font-size: var(--nav-link-size-hover); line-height: var(--nav-link-line-height-hover); text-decoration: underline; } a:focus-visible { outline: medium solid var(--nav-link-focus-ring); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsNavLink.styles}</style><a part=\"link\"><slot></slot></a>`"
+            },
+            {
+              "kind": "field",
+              "name": "_a"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "href",
+              "type": {
+                "text": "string"
+              },
+              "description": "Adresse du lien."
+            },
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma. Variant2 = survolé.",
+              "name": "property-1"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-nav-link",
+          "customElement": true,
+          "summary": "Lien texte de navigation."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsNavLink",
+          "declaration": {
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-nav-link",
+          "declaration": {
+            "name": "DsNavLink",
+            "module": "src/components/ds-nav-link/ds-nav-link.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-nav-menu/ds-nav-menu.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Menu déroulant de l'en-tête (« Suppléments de voyage », « Explorer nos offres »).\nRéunit trois composants Figma :\n- `supplément de voyage` (116:3004), le déclencheur : `click` = Default / Variant2 (survol) / Variant3 (ouvert) ;\n- `Menu suppléments de voyage` (116:3143) et `Menu explorer nos offres` (116:3271), le menu :\n  « Property 1 » = Default (fermé) / Variant2 (ouvert).\n\nMotif ARIA « disclosure » : le bouton porte `aria-expanded` ; Échap ferme le menu et\nrend le focus au bouton ; un clic à l'extérieur le ferme.",
+          "name": "DsNavMenu",
+          "cssParts": [
+            {
+              "description": "Le bouton déclencheur.",
+              "name": "trigger"
+            },
+            {
+              "description": "Le panneau blanc.",
+              "name": "panel"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Les liens du menu (`<ds-nav-link>`).",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "#count",
+              "privacy": "private",
+              "type": {
+                "text": "number"
+              },
+              "static": true,
+              "default": "0"
+            },
+            {
+              "kind": "field",
+              "name": "open",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "toggle",
+              "parameters": [
+                {
+                  "name": "force",
+                  "default": "!this.open"
+                }
+              ],
+              "description": "Ouvre, ferme ou inverse l'état du menu."
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { position: relative; display: inline-block; font-family: var(--nav-menu-font-family); } [part=\"trigger\"] { all: unset; display: inline-flex; align-items: center; gap: var(--nav-menu-trigger-gap); padding: var(--nav-menu-trigger-padding); color: var(--nav-menu-trigger-text); font-size: var(--nav-menu-trigger-size); line-height: var(--nav-menu-trigger-line-height); font-weight: var(--nav-menu-trigger-weight); white-space: nowrap; cursor: pointer; } .chevron, .chevron svg { display: block; } /* Variant2 du déclencheur = survol : souligné */ :host([click=\"Variant2\"]) .label, [part=\"trigger\"]:hover .label { text-decoration: underline; } /* Variant3 du déclencheur = ouvert : gras, chevron vers le haut */ :host([click=\"Variant3\"]) [part=\"trigger\"] { font-weight: var(--nav-menu-trigger-weight-open); } :host([click=\"Variant3\"]) .label { text-decoration: none; } :host([click=\"Variant3\"]) .chevron { transform: scaleY(-1); } [part=\"trigger\"]:focus-visible { outline: medium solid var(--nav-menu-focus-ring); } [part=\"panel\"] { position: absolute; z-index: 1; inset-inline-start: 0; inset-block-start: calc(100% + var(--nav-menu-panel-offset)); display: flex; flex-direction: column; gap: var(--nav-menu-panel-gap); padding-block: var(--nav-menu-panel-padding-block); padding-inline: var(--nav-menu-panel-padding-inline); border-radius: var(--nav-menu-panel-radius); background: var(--nav-menu-panel-bg); box-sizing: border-box; min-inline-size: 100%; inline-size: max-content; } [part=\"panel\"][hidden] { display: none; } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsNavMenu.styles}</style> <button part=\"trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"${id}\"> <span class=\"label\"></span><span class=\"chevron\" aria-hidden=\"true\">${chevron}</span> </button> <div part=\"panel\" id=\"${id}\" hidden><slot></slot></div>`"
+            },
+            {
+              "kind": "field",
+              "name": "_trigger"
+            },
+            {
+              "kind": "field",
+              "name": "_label"
+            },
+            {
+              "kind": "field",
+              "name": "_panel"
+            },
+            {
+              "kind": "field",
+              "name": "_onDocClick"
+            }
+          ],
+          "events": [
+            {
+              "name": "toggle",
+              "type": {
+                "text": "CustomEvent"
+              },
+              "description": "À l'ouverture et à la fermeture. `detail: { open }`."
+            }
+          ],
+          "attributes": [
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Texte du déclencheur."
+            },
+            {
+              "name": "property-1",
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma du menu. Variant2 = ouvert."
+            },
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\"|\"Variant3\""
+              },
+              "description": "Variante Figma du déclencheur, pour la documentation (Variant2 = survol, Variant3 = ouvert). Calculée automatiquement à l'usage.",
+              "name": "click"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-nav-menu",
+          "customElement": true,
+          "summary": "Bouton qui ouvre une liste de liens."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsNavMenu",
+          "declaration": {
+            "name": "DsNavMenu",
+            "module": "src/components/ds-nav-menu/ds-nav-menu.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-nav-menu",
+          "declaration": {
+            "name": "DsNavMenu",
+            "module": "src/components/ds-nav-menu/ds-nav-menu.js"
           }
         }
       ]

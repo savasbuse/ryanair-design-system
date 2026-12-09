@@ -1,0 +1,83 @@
+{
+  "nav-menu": {
+    "trigger": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.inverse}",
+        "$description": "Figma : texte et chevron liés à text/inverse (blanc sur le header bleu)"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.xs}",
+        "$description": "Figma : space/8"
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{space.2xs}",
+        "$description": "Figma : space/4"
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.body.size-base}",
+        "$description": "Figma : Desktop_BodyBase 18px"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.body.line-height-base}",
+        "$description": "Figma : 28px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-base}",
+        "$description": "Figma : Regular (fermé)"
+      },
+      "weight-open": {
+        "$type": "fontWeight",
+        "$value": "{text.body.font-weight-strong}",
+        "$description": "Figma : Bold quand le menu est ouvert (Variant3)"
+      }
+    },
+    "panel": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.background.surface}",
+        "$description": "Figma : fond lié à text/inverse (blanc) — remplacé par le sémantique de surface, même valeur"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{shape.corner.medium}",
+        "$description": "Figma : 12px en dur (= radius/md)"
+      },
+      "padding-block": {
+        "$type": "dimension",
+        "$value": "{space.m}",
+        "$description": "Figma : 18px en dur ; arrondi à space/16 — voir DECISIONS"
+      },
+      "padding-inline": {
+        "$type": "dimension",
+        "$value": "{space.m}",
+        "$description": "Figma : 16px en dur (= space/16)"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.xs}",
+        "$description": "Figma : 8px en dur (= space/8)"
+      },
+      "offset": {
+        "$type": "dimension",
+        "$value": "{space.xs}",
+        "$description": "Figma : 7px entre déclencheur et panneau ; arrondi à space/8"
+      }
+    },
+    "font-family": {
+      "$type": "fontFamily",
+      "$value": "{text.body.font-family}",
+      "$description": "Figma : Bilo"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{color.feedback.focus}",
+      "$description": "Absent de Figma pour ce composant : reprend feedback/focus"
+    }
+  }
+}

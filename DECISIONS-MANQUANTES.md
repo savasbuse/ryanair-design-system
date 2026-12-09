@@ -91,3 +91,11 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 46. **`Variant2` = survol ?** Figma contient une interaction de prototype sur ce composant, mais l'outil qui la lit n'est pas disponible. D'après le dessin (souligné, plus grand), j'ai supposé que c'est le survol. Est-ce juste ?
 47. **Changement de taille au survol** (16 → 18px) : le texte grossit, donc il pousse les liens voisins (la mise en page « saute »). C'est déconseillé pour la lisibilité. Garder la taille fixe et ne changer que le soulignement ?
 48. **Couleur en dur** : `Variant2` utilise `#0d49c0` en dur (= `text/secondary`), relié au token.
+
+## Phase 3 : ds-nav-menu
+
+49. **Trois composants Figma réunis en un** : le déclencheur `supplément de voyage` (`click` : Default / Variant2 / Variant3) et les deux menus (`Property 1` : Default / Variant2). Un seul `ds-nav-menu` garde les deux attributs : `property-1` = ouvert ou fermé, `click` = apparence du déclencheur (Variant2 = survol, Variant3 = ouvert, mis automatiquement).
+50. **Valeurs en dur** : marges du panneau de 18×16px (18 arrondi à `space/16`), écart de 7px sous le déclencheur (arrondi à `space/8`), arrondi de 12px (= `radius/md`). Le fond blanc est lié à `text/inverse` ; je l'ai relié à `color.background.surface`.
+51. **Chevron** : les 3 SVG Figma sont identiques (blanc). J'en ai fait une icône `currentColor`, retournée quand le menu est ouvert.
+52. **Coquilles dans Figma** : « Bus et tains » (corrigé en « Bus et trains » dans la story) et « Témoignages » suivi de deux espaces.
+53. **Comportement** : clic ou Entrée pour ouvrir, Échap ou clic à l'extérieur pour fermer. Figma a des interactions de prototype, que je n'ai pas pu lire (outil indisponible) : ouverture au survol ou au clic ?
