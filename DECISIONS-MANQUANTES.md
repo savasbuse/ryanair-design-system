@@ -9,6 +9,16 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
    - ❓ Où sont les valeurs de `avant` : un second mode à créer dans Figma, un autre fichier, une liste à me donner ?
 2. **Principes et stratégie** : `CLAUDE.md` (ligne 12) désigne le lien Figma comme source de la stratégie et des principes, mais le fichier n'en contient aucun (la page `PPT` n'a pas été lue). Où sont-ils rédigés ? Sans eux, toutes les `$description` sémantiques seront « À justifier ».
 
+## Phase 2 : tokens
+
+> Le 2026-12-09, le designer a répondu « on s'en fout, go » aux questions de structure (3 à 10) : j'ai appliqué mes propositions. Elles restent listées ci-dessous pour être revues plus tard.
+
+- **Toutes les `$description` sémantiques valent « À justifier »** (62 tokens : `color.*`, `text.*`, `space.*`, `shape.*`, `size.*`), faute de principes de marque. Chacune décrit le rôle observé dans Figma, mais aucune ne cite de principe.
+- **Identité `avant` absente** : le dossier `tokens/brands/avant/` est vide, donc `build/avant.css` n'est pas généré. Quand le mode `avant` existera dans Figma, il suffira d'y écrire les valeurs ; rien d'autre ne changera.
+- **Police Bilo** : aucun fichier de police n'est fourni. Le navigateur affichera une police de remplacement tant que Bilo n'est pas chargée. Où récupérer les fichiers (Adobe Fonts ?) et sous quelle licence ?
+- **Noms proposés** (à valider) : `color.noir`, `color.blanc`, `color.gris.50` (valeurs brutes de Figma remontées en primitifs) ; `color.feedback.disabled-strong` (pour `input/disabled/bg`) ; `space.2xs → xl`, `shape.corner.small·medium·full`, `size.control.small·base·large`.
+- **Typographie** : j'ai gardé les valeurs des *variables* Figma (`Header/size` = 32), pas celles des *styles* (24). Cet écart reste à trancher (question 7).
+
 ## Structure des tokens
 
 3. **Primitifs manquants** : `text/default`, `text/inverse`, `background/default` et `background/dark` ont des valeurs brutes (#000000, #ffffff, #f4f4f4). Faut-il ajouter les primitifs correspondants (par exemple `Gris/0`, `Gris/50`, `Gris/1000`) ? Quels noms ?

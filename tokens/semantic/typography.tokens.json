@@ -1,0 +1,156 @@
+{
+  "text": {
+    "title-hero": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.bilo}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.scale-07}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.extra-bold}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.lh-06}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title hero »."
+      }
+    },
+    "title-page": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.bilo}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title page »."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.scale-06}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title page »."
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.bold}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title page »."
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.lh-05}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Title page »."
+      }
+    },
+    "subtitle": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.bilo}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.scale-05}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.lh-04}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Subtitle »."
+      }
+    },
+    "header": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.bilo}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Header »."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.scale-05}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Header »."
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.bold}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Header »."
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.lh-04}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Header »."
+      }
+    },
+    "sub-heading": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.bilo}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{font.size.scale-03}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.medium}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.lh-02}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Sub Heading »."
+      }
+    },
+    "body": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{font.family.bilo}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      },
+      "size-base": {
+        "$type": "dimension",
+        "$value": "{font.size.scale-02}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      },
+      "size-small": {
+        "$type": "dimension",
+        "$value": "{font.size.scale-01}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      },
+      "font-weight-base": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      },
+      "font-weight-strong": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.bold}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      },
+      "font-style-emphasis": {
+        "$type": "other",
+        "$value": "{font.style.italic}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      },
+      "line-height-base": {
+        "$type": "dimension",
+        "$value": "{font.line-height.lh-02}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      },
+      "line-height-small": {
+        "$type": "dimension",
+        "$value": "{font.line-height.lh-02}",
+        "$description": "À justifier. Rôle observé dans Figma : style « Body »."
+      }
+    }
+  }
+}

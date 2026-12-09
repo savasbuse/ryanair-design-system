@@ -6,7 +6,7 @@
     "storybook": "storybook dev -p 6006 --disable-telemetry",
     "build-storybook": "storybook build",
     "analyze": "cem analyze --globs 'src/components/**/*.js' --exclude 'src/**/*.stories.js'",
-    "tokens": "style-dictionary build --config sd.config.js"
+    "tokens": "node scripts/build-tokens.js"
   },
   "keywords": [],
   "author": "",

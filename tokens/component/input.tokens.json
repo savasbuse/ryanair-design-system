@@ -1,0 +1,63 @@
+{
+  "input": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.default}",
+      "$description": "Figma : input/bg"
+    },
+    "label": {
+      "$type": "color",
+      "$value": "{color.text.default}",
+      "$description": "Figma : input/label"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text.default}",
+      "$description": "Figma : input/text"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{color.text.disabled}",
+      "$description": "Figma : input/placeholder"
+    },
+    "border": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.background.dark}",
+        "$description": "Figma : input/border/primary"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.feedback.focus}",
+        "$description": "Figma : input/border/focus"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.feedback.error}",
+        "$description": "Figma : input/border/error"
+      },
+      "error-text": {
+        "$type": "color",
+        "$value": "{color.text.inverse}",
+        "$description": "Figma : input/border/error-text"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.action.secondary}",
+        "$description": "Figma : input/border/secondary"
+      }
+    },
+    "help": {
+      "$type": "color",
+      "$value": "{color.text.secondary}",
+      "$description": "Figma : input/help"
+    },
+    "disabled": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.feedback.disabled-strong}",
+        "$description": "Figma : input/disabled/bg"
+      }
+    }
+  }
+}

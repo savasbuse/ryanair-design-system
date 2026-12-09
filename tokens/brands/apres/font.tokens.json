@@ -1,0 +1,10 @@
+{
+  "font": {
+    "family": {
+      "bilo": {
+        "$type": "fontFamily",
+        "$value": "Bilo"
+      }
+    }
+  }
+}

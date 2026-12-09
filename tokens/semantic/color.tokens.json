@@ -1,0 +1,122 @@
+{
+  "color": {
+    "feedback": {
+      "error": {
+        "$type": "color",
+        "$value": "{color.rouge.500}",
+        "$description": "À justifier. Rôle observé dans Figma : signaler une erreur."
+      },
+      "success": {
+        "$type": "color",
+        "$value": "{color.vert.500}",
+        "$description": "À justifier. Rôle observé dans Figma : signaler un succès."
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.gris.200}",
+        "$description": "À justifier. Rôle observé dans Figma : fond d’un élément désactivé."
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.violet.500}",
+        "$description": "À justifier. Rôle observé dans Figma : contour de focus."
+      },
+      "disabled-strong": {
+        "$type": "color",
+        "$value": "{color.gris.300}",
+        "$description": "À justifier. Rôle observé dans Figma : fond d’un champ désactivé. Ajouté : Figma pointait input/disabled/bg directement sur Gris/300."
+      }
+    },
+    "text": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.noir}",
+        "$description": "À justifier. Rôle observé dans Figma : texte courant."
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.bleu.800}",
+        "$description": "À justifier. Rôle observé dans Figma : texte d’accent bleu (titres, libellés de boutons jaunes)."
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.yellow.400}",
+        "$description": "À justifier. Rôle observé dans Figma : texte jaune de marque sur fond bleu."
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.blanc}",
+        "$description": "À justifier. Rôle observé dans Figma : texte sur fond foncé."
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{color.bleu.500}",
+        "$description": "À justifier. Rôle observé dans Figma : liens."
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{color.bleu.600}",
+        "$description": "À justifier. Rôle observé dans Figma : lien survolé."
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.gris.500}",
+        "$description": "À justifier. Rôle observé dans Figma : texte désactivé ou indicatif."
+      }
+    },
+    "background": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.gris.50}",
+        "$description": "À justifier. Rôle observé dans Figma : fond de page et de champ."
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.bleu.800}",
+        "$description": "À justifier. Rôle observé dans Figma : fond bleu de marque (header, réservation, cartes)."
+      },
+      "dark": {
+        "$type": "color",
+        "$value": "{color.noir}",
+        "$description": "À justifier. Rôle observé dans Figma : fond foncé, bordure de champ."
+      }
+    },
+    "action": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.yellow.400}",
+        "$description": "À justifier. Rôle observé dans Figma : action principale (bouton jaune)."
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{color.yellow.200}",
+        "$description": "À justifier. Rôle observé dans Figma : action principale survolée."
+      },
+      "primary-press": {
+        "$type": "color",
+        "$value": "{color.yellow.600}",
+        "$description": "À justifier. Rôle observé dans Figma : action principale pressée."
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.bleu.800}",
+        "$description": "À justifier. Rôle observé dans Figma : action secondaire (bouton bleu)."
+      },
+      "secondary-hover": {
+        "$type": "color",
+        "$value": "{color.bleu.500}",
+        "$description": "À justifier. Rôle observé dans Figma : action secondaire survolée."
+      },
+      "secondary-press": {
+        "$type": "color",
+        "$value": "{color.bleu.950}",
+        "$description": "À justifier. Rôle observé dans Figma : action secondaire pressée."
+      },
+      "erro-secondary": {
+        "$type": "color",
+        "$value": "{color.rouge.300}",
+        "$description": "À justifier. Rôle observé dans Figma : bouton secondaire en erreur."
+      }
+    }
+  }
+}

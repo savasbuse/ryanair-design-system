@@ -1,0 +1,34 @@
+{
+  "checkbox": {
+    "border": {
+      "$type": "color",
+      "$value": "{input.border.primary}",
+      "$description": "Figma : checkbox/border"
+    },
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.default}",
+      "$description": "Figma : checkbox/bg"
+    },
+    "bg-coché": {
+      "$type": "color",
+      "$value": "{color.background.brand}",
+      "$description": "Figma : checkbox/bg-coché"
+    },
+    "label": {
+      "$type": "color",
+      "$value": "{color.background.default}",
+      "$description": "Figma : checkbox/label"
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{button.focus.ring}",
+      "$description": "Figma : checkbox/focus-ring"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{button.disabled.bg}",
+      "$description": "Figma : checkbox/disabled"
+    }
+  }
+}

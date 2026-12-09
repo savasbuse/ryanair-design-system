@@ -1,0 +1,89 @@
+{
+  "font": {
+    "size": {
+      "scale-01": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "scale-02": {
+        "$type": "dimension",
+        "$value": "18px"
+      },
+      "scale-03": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "scale-04": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "scale-05": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "scale-06": {
+        "$type": "dimension",
+        "$value": "48px"
+      },
+      "scale-07": {
+        "$type": "dimension",
+        "$value": "64px"
+      }
+    },
+    "line-height": {
+      "lh-01": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "lh-02": {
+        "$type": "dimension",
+        "$value": "28px"
+      },
+      "lh-03": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "lh-04": {
+        "$type": "dimension",
+        "$value": "40px"
+      },
+      "lh-05": {
+        "$type": "dimension",
+        "$value": "56px"
+      },
+      "lh-06": {
+        "$type": "dimension",
+        "$value": "72px"
+      }
+    },
+    "weight": {
+      "extra-bold": {
+        "$type": "fontWeight",
+        "$value": 800,
+        "$description": "Figma : ExtraBold"
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$description": "Figma : Bold"
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500,
+        "$description": "Figma : Medium"
+      },
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$description": "Figma : Regular"
+      }
+    },
+    "style": {
+      "italic": {
+        "$type": "other",
+        "$value": "italic",
+        "$description": "Figma : Italic (rangé dans les graisses, c’est un style)"
+      }
+    }
+  }
+}

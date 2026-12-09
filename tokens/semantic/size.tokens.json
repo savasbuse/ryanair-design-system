@@ -1,0 +1,72 @@
+{
+  "space": {
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{space.4}",
+      "$description": "À justifier. Rôle observé dans Figma : espacement 4px (niveau absent de Figma, nom proposé)."
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{space.8}",
+      "$description": "À justifier. Rôle observé dans Figma : espacement 8px (niveau absent de Figma, nom proposé)."
+    },
+    "s": {
+      "$type": "dimension",
+      "$value": "{space.12}",
+      "$description": "À justifier. Rôle observé dans Figma : espacement 12px (niveau absent de Figma, nom proposé)."
+    },
+    "m": {
+      "$type": "dimension",
+      "$value": "{space.16}",
+      "$description": "À justifier. Rôle observé dans Figma : espacement 16px (niveau absent de Figma, nom proposé)."
+    },
+    "l": {
+      "$type": "dimension",
+      "$value": "{space.24}",
+      "$description": "À justifier. Rôle observé dans Figma : espacement 24px (niveau absent de Figma, nom proposé)."
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{space.32}",
+      "$description": "À justifier. Rôle observé dans Figma : espacement 32px (niveau absent de Figma, nom proposé)."
+    }
+  },
+  "shape": {
+    "corner": {
+      "small": {
+        "$type": "dimension",
+        "$value": "{radius.sm}",
+        "$description": "À justifier. Rôle observé dans Figma : arrondi radius/sm (niveau absent de Figma, nom proposé)."
+      },
+      "medium": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$description": "À justifier. Rôle observé dans Figma : arrondi radius/md (niveau absent de Figma, nom proposé)."
+      },
+      "full": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$description": "À justifier. Rôle observé dans Figma : arrondi radius/full (niveau absent de Figma, nom proposé)."
+      }
+    }
+  },
+  "size": {
+    "control": {
+      "small": {
+        "$type": "dimension",
+        "$value": "{height.small}",
+        "$description": "À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/small (niveau absent de Figma, nom proposé)."
+      },
+      "base": {
+        "$type": "dimension",
+        "$value": "{height.base}",
+        "$description": "À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/base (niveau absent de Figma, nom proposé)."
+      },
+      "large": {
+        "$type": "dimension",
+        "$value": "{height.large}",
+        "$description": "À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/large (niveau absent de Figma, nom proposé)."
+      }
+    }
+  }
+}

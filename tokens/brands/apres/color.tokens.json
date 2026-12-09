@@ -1,0 +1,171 @@
+{
+  "color": {
+    "vert": {
+      "300": {
+        "$type": "color",
+        "$value": "#aff298"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#61d739"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#37a711"
+      }
+    },
+    "violet": {
+      "300": {
+        "$type": "color",
+        "$value": "#dc62f1"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#9e13b6"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#910fa8"
+      }
+    },
+    "gris": {
+      "50": {
+        "$type": "color",
+        "$value": "#f4f4f4",
+        "$description": "Valeur brute trouvée dans un token sémantique Figma (#f4f4f4), remontée en primitif. Nom provisoire."
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#e9e9e9"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#dbdbdb"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#afaeae"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#434343"
+      }
+    },
+    "rouge": {
+      "300": {
+        "$type": "color",
+        "$value": "#e86767"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#df0505"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#820202"
+      }
+    },
+    "bleu": {
+      "50": {
+        "$type": "color",
+        "$value": "#edf7ff"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#d7ecff"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#b8dfff"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#87ccff"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#4eafff"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#258eff"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#0e72ff"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#075bee"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#0d49c0"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#114197"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#10295b"
+      }
+    },
+    "yellow": {
+      "50": {
+        "$type": "color",
+        "$value": "#fdfbe9"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#fbf6c6"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#f9eb8f"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#f5d94f"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#f1c931"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#e0ac12"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#c1850d"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#9a600e"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#804c13"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#6d3f16"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#3f2009"
+      }
+    },
+    "noir": {
+      "$type": "color",
+      "$value": "#000000",
+      "$description": "Valeur brute trouvée dans un token sémantique Figma (#000000), remontée en primitif. Nom provisoire."
+    },
+    "blanc": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "Valeur brute trouvée dans un token sémantique Figma (#ffffff), remontée en primitif. Nom provisoire."
+    }
+  }
+}

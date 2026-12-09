@@ -1,0 +1,67 @@
+{
+  "button": {
+    "disabled": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.feedback.disabled}",
+        "$description": "Figma : button/disabled/bg"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.disabled}",
+        "$description": "Figma : button/disabled/text"
+      }
+    },
+    "focus": {
+      "ring": {
+        "$type": "color",
+        "$value": "{color.feedback.focus}",
+        "$description": "Figma : button/focus/ring"
+      }
+    },
+    "secondry": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.background.brand}",
+        "$description": "Figma : button/secondry/bg"
+      },
+      "bg-hover": {
+        "$type": "color",
+        "$value": "{color.action.secondary-hover}",
+        "$description": "Figma : button/secondry/bg-hover"
+      },
+      "bg-press": {
+        "$type": "color",
+        "$value": "{color.action.secondary-press}",
+        "$description": "Figma : button/secondry/bg-press"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.brand}",
+        "$description": "Figma : button/secondry/text"
+      }
+    },
+    "primary": {
+      "bg": {
+        "$type": "color",
+        "$value": "{color.action.primary}",
+        "$description": "Figma : button/primary/bg"
+      },
+      "bg-hover": {
+        "$type": "color",
+        "$value": "{color.action.primary-hover}",
+        "$description": "Figma : button/primary/bg-hover"
+      },
+      "bg-press": {
+        "$type": "color",
+        "$value": "{color.action.primary-press}",
+        "$description": "Figma : button/primary/bg-press"
+      },
+      "text-primary": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$description": "Figma : button/primary/text-primary"
+      }
+    }
+  }
+}

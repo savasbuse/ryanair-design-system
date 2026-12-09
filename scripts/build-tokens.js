@@ -1,0 +1,49 @@
+/**
+ * Génère build/<identité>.css pour chaque identité de tokens/brands/.
+ *
+ * Ordre de lecture : primitifs communs → primitifs de l'identité → sémantiques → composants.
+ * Une identité peut donc redéfinir n'importe quel primitif (ou sémantique) : les noms de
+ * variables restent identiques, seules les valeurs changent.
+ *
+ * Une identité dont le dossier ne contient aucun token n'est pas générée : on ne produit
+ * jamais un CSS « avant » qui serait en réalité une copie de « après ».
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import StyleDictionary from 'style-dictionary';
+
+const IDENTITES = ['avant', 'apres'];
+const root = path.resolve(import.meta.dirname, '..');
+
+for (const id of IDENTITES) {
+  const dir = path.join(root, 'tokens/brands', id);
+  const fichiers = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.tokens.json')) : [];
+  if (fichiers.length === 0) {
+    console.warn(`⚠️  Identité « ${id} » : aucun token dans tokens/brands/${id}/, build/${id}.css non généré.`);
+    continue;
+  }
+
+  const sd = new StyleDictionary({
+    source: [
+      'tokens/primitives/**/*.tokens.json',
+      `tokens/brands/${id}/**/*.tokens.json`,
+      'tokens/semantic/**/*.tokens.json',
+      'tokens/component/**/*.tokens.json',
+    ],
+    log: { verbosity: 'default', warnings: 'warn' },
+    platforms: {
+      css: {
+        transformGroup: 'css',
+        buildPath: 'build/',
+        files: [
+          {
+            destination: `${id}.css`,
+            format: 'css/variables',
+            options: { outputReferences: true, selector: ':root' },
+          },
+        ],
+      },
+    },
+  });
+  await sd.buildAllPlatforms();
+}

@@ -1,0 +1,165 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-full: 999px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --height-large: 54px;
+  --height-base: 48px;
+  --height-small: 40px;
+  --font-size-scale-01: 16px;
+  --font-size-scale-02: 18px;
+  --font-size-scale-03: 20px;
+  --font-size-scale-04: 24px;
+  --font-size-scale-05: 32px;
+  --font-size-scale-06: 48px;
+  --font-size-scale-07: 64px;
+  --font-line-height-lh-01: 24px;
+  --font-line-height-lh-02: 28px;
+  --font-line-height-lh-03: 32px;
+  --font-line-height-lh-04: 40px;
+  --font-line-height-lh-05: 56px;
+  --font-line-height-lh-06: 72px;
+  --font-weight-extra-bold: 800; /** Figma : ExtraBold */
+  --font-weight-bold: 700; /** Figma : Bold */
+  --font-weight-medium: 500; /** Figma : Medium */
+  --font-weight-regular: 400; /** Figma : Regular */
+  --font-style-italic: italic; /** Figma : Italic (rangé dans les graisses, c’est un style) */
+  --font-family-bilo: Bilo;
+  --color-vert-300: #aff298;
+  --color-vert-500: #61d739;
+  --color-vert-700: #37a711;
+  --color-violet-300: #dc62f1;
+  --color-violet-500: #9e13b6;
+  --color-violet-700: #910fa8;
+  --color-gris-50: #f4f4f4; /** Valeur brute trouvée dans un token sémantique Figma (#f4f4f4), remontée en primitif. Nom provisoire. */
+  --color-gris-100: #e9e9e9;
+  --color-gris-200: #dbdbdb;
+  --color-gris-300: #afaeae;
+  --color-gris-500: #434343;
+  --color-rouge-300: #e86767;
+  --color-rouge-500: #df0505;
+  --color-rouge-700: #820202;
+  --color-bleu-50: #edf7ff;
+  --color-bleu-100: #d7ecff;
+  --color-bleu-200: #b8dfff;
+  --color-bleu-300: #87ccff;
+  --color-bleu-400: #4eafff;
+  --color-bleu-500: #258eff;
+  --color-bleu-600: #0e72ff;
+  --color-bleu-700: #075bee;
+  --color-bleu-800: #0d49c0;
+  --color-bleu-900: #114197;
+  --color-bleu-950: #10295b;
+  --color-yellow-50: #fdfbe9;
+  --color-yellow-100: #fbf6c6;
+  --color-yellow-200: #f9eb8f;
+  --color-yellow-300: #f5d94f;
+  --color-yellow-400: #f1c931;
+  --color-yellow-500: #e0ac12;
+  --color-yellow-600: #c1850d;
+  --color-yellow-700: #9a600e;
+  --color-yellow-800: #804c13;
+  --color-yellow-900: #6d3f16;
+  --color-yellow-950: #3f2009;
+  --color-noir: #000000; /** Valeur brute trouvée dans un token sémantique Figma (#000000), remontée en primitif. Nom provisoire. */
+  --color-blanc: #ffffff; /** Valeur brute trouvée dans un token sémantique Figma (#ffffff), remontée en primitif. Nom provisoire. */
+  --space-2xs: var(--space-4); /** À justifier. Rôle observé dans Figma : espacement 4px (niveau absent de Figma, nom proposé). */
+  --space-xs: var(--space-8); /** À justifier. Rôle observé dans Figma : espacement 8px (niveau absent de Figma, nom proposé). */
+  --space-s: var(--space-12); /** À justifier. Rôle observé dans Figma : espacement 12px (niveau absent de Figma, nom proposé). */
+  --space-m: var(--space-16); /** À justifier. Rôle observé dans Figma : espacement 16px (niveau absent de Figma, nom proposé). */
+  --space-l: var(--space-24); /** À justifier. Rôle observé dans Figma : espacement 24px (niveau absent de Figma, nom proposé). */
+  --space-xl: var(--space-32); /** À justifier. Rôle observé dans Figma : espacement 32px (niveau absent de Figma, nom proposé). */
+  --color-feedback-error: var(--color-rouge-500); /** À justifier. Rôle observé dans Figma : signaler une erreur. */
+  --color-feedback-success: var(--color-vert-500); /** À justifier. Rôle observé dans Figma : signaler un succès. */
+  --color-feedback-disabled: var(--color-gris-200); /** À justifier. Rôle observé dans Figma : fond d’un élément désactivé. */
+  --color-feedback-focus: var(--color-violet-500); /** À justifier. Rôle observé dans Figma : contour de focus. */
+  --color-feedback-disabled-strong: var(--color-gris-300); /** À justifier. Rôle observé dans Figma : fond d’un champ désactivé. Ajouté : Figma pointait input/disabled/bg directement sur Gris/300. */
+  --color-text-default: var(--color-noir); /** À justifier. Rôle observé dans Figma : texte courant. */
+  --color-text-secondary: var(--color-bleu-800); /** À justifier. Rôle observé dans Figma : texte d’accent bleu (titres, libellés de boutons jaunes). */
+  --color-text-brand: var(--color-yellow-400); /** À justifier. Rôle observé dans Figma : texte jaune de marque sur fond bleu. */
+  --color-text-inverse: var(--color-blanc); /** À justifier. Rôle observé dans Figma : texte sur fond foncé. */
+  --color-text-link: var(--color-bleu-500); /** À justifier. Rôle observé dans Figma : liens. */
+  --color-text-hover: var(--color-bleu-600); /** À justifier. Rôle observé dans Figma : lien survolé. */
+  --color-text-disabled: var(--color-gris-500); /** À justifier. Rôle observé dans Figma : texte désactivé ou indicatif. */
+  --color-background-default: var(--color-gris-50); /** À justifier. Rôle observé dans Figma : fond de page et de champ. */
+  --color-background-brand: var(--color-bleu-800); /** À justifier. Rôle observé dans Figma : fond bleu de marque (header, réservation, cartes). */
+  --color-background-dark: var(--color-noir); /** À justifier. Rôle observé dans Figma : fond foncé, bordure de champ. */
+  --color-action-primary: var(--color-yellow-400); /** À justifier. Rôle observé dans Figma : action principale (bouton jaune). */
+  --color-action-primary-hover: var(--color-yellow-200); /** À justifier. Rôle observé dans Figma : action principale survolée. */
+  --color-action-primary-press: var(--color-yellow-600); /** À justifier. Rôle observé dans Figma : action principale pressée. */
+  --color-action-secondary: var(--color-bleu-800); /** À justifier. Rôle observé dans Figma : action secondaire (bouton bleu). */
+  --color-action-secondary-hover: var(--color-bleu-500); /** À justifier. Rôle observé dans Figma : action secondaire survolée. */
+  --color-action-secondary-press: var(--color-bleu-950); /** À justifier. Rôle observé dans Figma : action secondaire pressée. */
+  --color-action-erro-secondary: var(--color-rouge-300); /** À justifier. Rôle observé dans Figma : bouton secondaire en erreur. */
+  --shape-corner-small: var(--radius-sm); /** À justifier. Rôle observé dans Figma : arrondi radius/sm (niveau absent de Figma, nom proposé). */
+  --shape-corner-medium: var(--radius-md); /** À justifier. Rôle observé dans Figma : arrondi radius/md (niveau absent de Figma, nom proposé). */
+  --shape-corner-full: var(--radius-full); /** À justifier. Rôle observé dans Figma : arrondi radius/full (niveau absent de Figma, nom proposé). */
+  --size-control-small: var(--height-small); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/small (niveau absent de Figma, nom proposé). */
+  --size-control-base: var(--height-base); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/base (niveau absent de Figma, nom proposé). */
+  --size-control-large: var(--height-large); /** À justifier. Rôle observé dans Figma : hauteur des boutons et champs, height/large (niveau absent de Figma, nom proposé). */
+  --text-title-hero-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
+  --text-title-hero-size: var(--font-size-scale-07); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
+  --text-title-hero-font-weight: var(--font-weight-extra-bold); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
+  --text-title-hero-line-height: var(--font-line-height-lh-06); /** À justifier. Rôle observé dans Figma : style « Title hero ». */
+  --text-title-page-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Title page ». */
+  --text-title-page-size: var(--font-size-scale-06); /** À justifier. Rôle observé dans Figma : style « Title page ». */
+  --text-title-page-font-weight: var(--font-weight-bold); /** À justifier. Rôle observé dans Figma : style « Title page ». */
+  --text-title-page-line-height: var(--font-line-height-lh-05); /** À justifier. Rôle observé dans Figma : style « Title page ». */
+  --text-subtitle-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Subtitle ». */
+  --text-subtitle-size: var(--font-size-scale-05); /** À justifier. Rôle observé dans Figma : style « Subtitle ». */
+  --text-subtitle-font-weight: var(--font-weight-regular); /** À justifier. Rôle observé dans Figma : style « Subtitle ». */
+  --text-subtitle-line-height: var(--font-line-height-lh-04); /** À justifier. Rôle observé dans Figma : style « Subtitle ». */
+  --text-header-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Header ». */
+  --text-header-size: var(--font-size-scale-05); /** À justifier. Rôle observé dans Figma : style « Header ». */
+  --text-header-font-weight: var(--font-weight-bold); /** À justifier. Rôle observé dans Figma : style « Header ». */
+  --text-header-line-height: var(--font-line-height-lh-04); /** À justifier. Rôle observé dans Figma : style « Header ». */
+  --text-sub-heading-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Sub Heading ». */
+  --text-sub-heading-size: var(--font-size-scale-03); /** À justifier. Rôle observé dans Figma : style « Sub Heading ». */
+  --text-sub-heading-font-weight: var(--font-weight-medium); /** À justifier. Rôle observé dans Figma : style « Sub Heading ». */
+  --text-sub-heading-line-height: var(--font-line-height-lh-02); /** À justifier. Rôle observé dans Figma : style « Sub Heading ». */
+  --text-body-font-family: var(--font-family-bilo); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-size-base: var(--font-size-scale-02); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-size-small: var(--font-size-scale-01); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-font-weight-base: var(--font-weight-regular); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-font-weight-strong: var(--font-weight-bold); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-font-style-emphasis: var(--font-style-italic); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-line-height-base: var(--font-line-height-lh-02); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --text-body-line-height-small: var(--font-line-height-lh-02); /** À justifier. Rôle observé dans Figma : style « Body ». */
+  --button-disabled-bg: var(--color-feedback-disabled); /** Figma : button/disabled/bg */
+  --button-disabled-text: var(--color-text-disabled); /** Figma : button/disabled/text */
+  --button-focus-ring: var(--color-feedback-focus); /** Figma : button/focus/ring */
+  --button-secondry-bg: var(--color-background-brand); /** Figma : button/secondry/bg */
+  --button-secondry-bg-hover: var(--color-action-secondary-hover); /** Figma : button/secondry/bg-hover */
+  --button-secondry-bg-press: var(--color-action-secondary-press); /** Figma : button/secondry/bg-press */
+  --button-secondry-text: var(--color-text-brand); /** Figma : button/secondry/text */
+  --button-primary-bg: var(--color-action-primary); /** Figma : button/primary/bg */
+  --button-primary-bg-hover: var(--color-action-primary-hover); /** Figma : button/primary/bg-hover */
+  --button-primary-bg-press: var(--color-action-primary-press); /** Figma : button/primary/bg-press */
+  --button-primary-text-primary: var(--color-text-secondary); /** Figma : button/primary/text-primary */
+  --checkbox-bg: var(--color-background-default); /** Figma : checkbox/bg */
+  --checkbox-bg-coché: var(--color-background-brand); /** Figma : checkbox/bg-coché */
+  --checkbox-label: var(--color-background-default); /** Figma : checkbox/label */
+  --input-bg: var(--color-background-default); /** Figma : input/bg */
+  --input-label: var(--color-text-default); /** Figma : input/label */
+  --input-text: var(--color-text-default); /** Figma : input/text */
+  --input-placeholder: var(--color-text-disabled); /** Figma : input/placeholder */
+  --input-border-primary: var(--color-background-dark); /** Figma : input/border/primary */
+  --input-border-focus: var(--color-feedback-focus); /** Figma : input/border/focus */
+  --input-border-error: var(--color-feedback-error); /** Figma : input/border/error */
+  --input-border-error-text: var(--color-text-inverse); /** Figma : input/border/error-text */
+  --input-border-secondary: var(--color-action-secondary); /** Figma : input/border/secondary */
+  --input-help: var(--color-text-secondary); /** Figma : input/help */
+  --input-disabled-bg: var(--color-feedback-disabled-strong); /** Figma : input/disabled/bg */
+  --checkbox-border: var(--input-border-primary); /** Figma : checkbox/border */
+  --checkbox-focus-ring: var(--button-focus-ring); /** Figma : checkbox/focus-ring */
+  --checkbox-disabled: var(--button-disabled-bg); /** Figma : checkbox/disabled */
+}
