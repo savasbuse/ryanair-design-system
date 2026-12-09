@@ -133,3 +133,11 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 71. **Bouton d'inversion** : cercle de 40px gris clair dans un anneau jaune de 45px (en dur), flèches `#0D49C0` en dur. L'anneau est arrondi à 2px de chaque côté (44px). Les deux flèches Figma (même tracé, tournées) sont réunies dans l'icône `src/assets/icons/swap.svg`. Elle inverse réellement les villes de départ et d'arrivée.
 72. **Écarts mesurés** : hauteurs des 5 variantes identiques à Figma (336, 270, 336, 336, 284). Largeurs : champs de 746px (745), « Qui voyage » 181px (184,5), Filtres 354px (347). Marges du formulaire de 16px (17 × 16 dans Figma).
 73. **Types des champs** : les dates et les heures sont des champs texte, comme dans Figma. Un sélecteur de date natif changerait l'apparence : à décider.
+
+## Phase 3 : ds-booking
+
+74. **Deux propriétés Figma synchronisées** : `reservation` (onglets : `vol_aller_simple`, `vol_a/r`, `voiture_01`, `voiture_02`, `hotel`) et `réservation` du formulaire (`avion_aller simple`, `avion_a/r`, `voiture_1`, `voiture_2`, `hotel`). Mêmes intentions sous deux noms et deux orthographes : à harmoniser dans Figma ?
+75. **Onglet par défaut** : cliquer « Réserver un vol » ouvre `vol_aller_simple` (variante par défaut dans Figma), et non l'aller-retour. Est-ce voulu ?
+76. **Valeurs en dur** : fond `#0d49c0` (= `background/brand`), marges latérales de 38px (arrondies à `space/32` : le formulaire fait donc 1564px de large au lieu de 1552px), icônes jaunes `#F1C931` / gris clair `#F4F4F4`, soulignement jaune de 2px visibles.
+77. **Icônes d'onglet** : chaque icône Figma existe en deux couleurs. J'en ai fait une seule version par icône (`avion`, `voiture`, `hotel`) qui suit la couleur du texte : blanc quand l'onglet est actif (Figma : `#F4F4F4`, très légèrement gris), jaune sinon.
+78. **Accessibilité** : motif ARIA « tabs » (flèches, Début / Fin, `aria-selected`, panneau relié à l'onglet actif). Figma ne définit pas le focus : contour violet `feedback/focus`.

@@ -155,6 +155,26 @@
   --text-body-font-style-emphasis: var(--font-style-italic); /** À justifier. Rôle observé dans Figma : style « Body ». */
   --text-body-line-height-base: var(--font-line-height-lh-02); /** À justifier. Rôle observé dans Figma : style « Body ». */
   --text-body-line-height-small: var(--font-line-height-lh-01); /** À justifier. Rôle observé dans Figma : style « Body ». Aligné sur le style Desktop_BodySmall (24px) ; la variable Figma Body/line_height_small disait 28px. */
+  --booking-bg: var(--color-background-brand); /** Figma : fond #0d49c0 en dur (= Bleu/800 = background/brand) */
+  --booking-radius: var(--shape-corner-medium); /** Figma : radius/md */
+  --booking-padding-inline: var(--space-xl); /** Figma : 38px en dur ; arrondi à space/32 — voir DECISIONS */
+  --booking-padding-bottom: var(--space-xl); /** Figma : space/32 */
+  --booking-gap: var(--space-m); /** Figma : space/16 entre les onglets et le formulaire */
+  --booking-tabs-gap: var(--space-xl); /** Figma : space/32 entre les onglets */
+  --booking-tabs-padding-block: var(--space-m); /** Figma : space/16 */
+  --booking-tab-gap: var(--space-xs); /** Figma : space/8 entre icône et libellé */
+  --booking-tab-padding-inline: var(--space-xs); /** Figma : space/8 */
+  --booking-tab-padding-block: var(--space-s); /** Figma : space/12 */
+  --booking-tab-radius: var(--shape-corner-small); /** Figma : radius/sm sur l'onglet actif */
+  --booking-tab-text: var(--color-text-brand); /** Figma : onglet inactif, libellé lié à text/brand et icône #F1C931 */
+  --booking-tab-text-active: var(--color-text-inverse); /** Figma : onglet actif, libellé lié à text/inverse (icône #F4F4F4 en dur) */
+  --booking-tab-underline: var(--color-text-brand); /** Figma : soulignement #F1C931 en dur */
+  --booking-tab-underline-width: var(--border-width-control); /** Figma : trait de 4px coupé à moitié, 2px visibles */
+  --booking-tab-focus-ring: var(--color-feedback-focus); /** Absent de Figma : reprend feedback/focus */
+  --booking-tab-font-family: var(--text-sub-heading-font-family); /** Figma : Desktop_SubHeading */
+  --booking-tab-size: var(--text-sub-heading-size); /** Figma : 20px */
+  --booking-tab-weight: var(--text-sub-heading-font-weight); /** Figma : Medium */
+  --booking-tab-line-height: var(--text-sub-heading-line-height); /** Figma : 28px */
   --button-disabled-bg: var(--color-feedback-disabled); /** Figma : button/disabled/bg */
   --button-disabled-text: var(--color-text-disabled); /** Figma : button/disabled/text */
   --button-focus-ring: var(--color-feedback-focus); /** Figma : button/focus/ring */

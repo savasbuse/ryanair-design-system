@@ -4,6 +4,135 @@
   "modules": [
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-booking/ds-booking.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Bloc de réservation : onglets Vol / Voiture / Hôtel et formulaire de recherche.\nComposant Figma : `reservation` (149:5639).\n\nLa propriété Figma `reservation` devient l'attribut `reservation`, avec les mêmes valeurs.\nElle reste synchronisée avec le formulaire intérieur : choisir « Aller - retour » dans le\nformulaire passe `reservation` à `vol_a/r`, etc. Motif ARIA « tabs » : flèches gauche / droite,\nDébut / Fin.",
+          "name": "DsBooking",
+          "cssParts": [
+            {
+              "description": "Le bloc bleu.",
+              "name": "booking"
+            },
+            {
+              "description": "La rangée d'onglets.",
+              "name": "tabs"
+            },
+            {
+              "description": "Un onglet.",
+              "name": "tab"
+            },
+            {
+              "description": "La zone du formulaire.",
+              "name": "panel"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "#count",
+              "privacy": "private",
+              "type": {
+                "text": "number"
+              },
+              "static": true,
+              "default": "0"
+            },
+            {
+              "kind": "method",
+              "name": "_choisir",
+              "parameters": [
+                {
+                  "name": "onglet"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_onKey",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"booking\"] { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--booking-gap); padding-inline: var(--booking-padding-inline); padding-block-end: var(--booking-padding-bottom); border-radius: var(--booking-radius); background: var(--booking-bg); } [part=\"tabs\"] { display: flex; gap: var(--booking-tabs-gap); padding-block: var(--booking-tabs-padding-block); } [part=\"tab\"] { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--booking-tab-gap); padding-block: var(--booking-tab-padding-block); padding-inline: var(--booking-tab-padding-inline); border-block-end: var(--booking-tab-underline-width) solid transparent; border-radius: var(--booking-tab-radius); color: var(--booking-tab-text); font-family: var(--booking-tab-font-family); font-size: var(--booking-tab-size); font-weight: var(--booking-tab-weight); line-height: var(--booking-tab-line-height); white-space: nowrap; cursor: pointer; } [part=\"tab\"][aria-selected=\"true\"] { color: var(--booking-tab-text-active); border-block-end-color: var(--booking-tab-underline); cursor: default; } [part=\"tab\"]:focus-visible { outline: medium solid var(--booking-tab-focus-ring); } .icon, .icon svg { display: block; } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsBooking.styles}</style> <section part=\"booking\"> <div part=\"tabs\" role=\"tablist\" aria-label=\"Type de réservation\"> ${ONGLETS.map( (o) => `<button part=\"tab\" role=\"tab\" type=\"button\" id=\"${uid}-${o.id}\" data-onglet=\"${o.id}\" aria-controls=\"${uid}-panel\"> <span class=\"icon\" aria-hidden=\"true\">${o.icone}</span>${o.libelle}</button>`, ).join('')} </div> <div part=\"panel\" role=\"tabpanel\" id=\"${uid}-panel\"><ds-search-form></ds-search-form></div> </section>`"
+            },
+            {
+              "kind": "field",
+              "name": "_tabs",
+              "type": {
+                "text": "array"
+              },
+              "default": "[...root.querySelectorAll('[role=\"tab\"]')]"
+            },
+            {
+              "kind": "field",
+              "name": "_panel"
+            },
+            {
+              "kind": "field",
+              "name": "_form"
+            }
+          ],
+          "events": [
+            {
+              "description": "Relayé depuis le formulaire. `detail: { réservation, valeurs }`.",
+              "name": "search"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "reservation",
+              "type": {
+                "text": "\"vol_aller_simple\"|\"vol_a/r\"|\"voiture_01\"|\"voiture_02\"|\"hotel\""
+              },
+              "description": "Variante Figma."
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-booking",
+          "customElement": true,
+          "summary": "Onglets de réservation et formulaire de recherche."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsBooking",
+          "declaration": {
+            "name": "DsBooking",
+            "module": "src/components/ds-booking/ds-booking.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-booking",
+          "declaration": {
+            "name": "DsBooking",
+            "module": "src/components/ds-booking/ds-booking.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-button/ds-button.js",
       "declarations": [
         {
@@ -800,6 +929,229 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-offer/ds-offer.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Ligne d'offre de destination (Agadir, Faro, Barcelone…). Composant Figma : `menu pays` (73:2257).\n\nLe composant Figma n'a ni propriété ni variante. Les colonnes ont des largeurs fixes\npour que les lignes empilées restent alignées.",
+          "name": "DsOffer",
+          "cssParts": [
+            {
+              "description": "La ligne.",
+              "name": "row"
+            },
+            {
+              "description": "La zone photo.",
+              "name": "media"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Photo de la destination (`<img>`), recadrée.",
+              "name": "image"
+            },
+            {
+              "description": "Ville (ex. `<h3>`).",
+              "name": "city"
+            },
+            {
+              "description": "Pays (ex. « (Maroc) »).",
+              "name": "country"
+            },
+            {
+              "description": "Badge (Figma : un `ds-button` « promo »).",
+              "name": "badge"
+            },
+            {
+              "description": "Type de trajet (ex. « Aller-retour »).",
+              "name": "trip"
+            },
+            {
+              "description": "Prix (ex. « À partir de 30 EUR »).",
+              "name": "price"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"row\"] { box-sizing: border-box; display: flex; align-items: center; padding: var(--offer-padding); background: var(--offer-bg); color: var(--offer-text); font-family: var(--offer-font-family); } .place { display: flex; align-items: center; gap: var(--offer-media-gap); } [part=\"media\"] { flex: none; inline-size: var(--offer-media-size); block-size: var(--offer-media-size); border-radius: var(--offer-media-radius); overflow: hidden; } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } .names { display: flex; flex-direction: column; inline-size: var(--offer-col-place); } ::slotted([slot=\"city\"]) { margin: 0; font-size: var(--offer-city-size); font-weight: var(--offer-city-weight); line-height: var(--offer-city-line-height); } ::slotted([slot=\"country\"]) { margin: 0; font-size: var(--offer-country-size); font-weight: var(--offer-country-weight); line-height: var(--offer-country-line-height); } .badge { flex: none; display: flex; justify-content: center; inline-size: var(--offer-col-badge); } .trip { flex: none; inline-size: var(--offer-col-trip); font-size: var(--offer-trip-size); font-weight: var(--offer-trip-weight); line-height: var(--offer-trip-line-height); } .price { flex: 1; font-size: var(--offer-price-size); font-weight: var(--offer-price-weight); line-height: var(--offer-price-line-height); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsOffer.styles}</style> <div part=\"row\"> <div class=\"place\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div class=\"names\"><slot name=\"city\"></slot><slot name=\"country\"></slot></div> </div> <div class=\"badge\"><slot name=\"badge\"></slot></div> <div class=\"trip\"><slot name=\"trip\"></slot></div> <div class=\"price\"><slot name=\"price\"></slot></div> </div>`"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-offer",
+          "customElement": true,
+          "summary": "Ligne d'offre : photo, ville, pays, badge, type de trajet et prix."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsOffer",
+          "declaration": {
+            "name": "DsOffer",
+            "module": "src/components/ds-offer/ds-offer.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-offer",
+          "declaration": {
+            "name": "DsOffer",
+            "module": "src/components/ds-offer/ds-offer.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-radio/ds-radio.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Choix exclusif (ex. « Aller - retour » / « Aller simple »). Composant Figma : `bouton` (121:3171).\n\nLes `ds-radio` qui partagent le même `name` forment un groupe : en sélectionner un\ndésélectionne les autres. Clavier : Tab entre dans le groupe, flèches pour changer,\nEspace pour sélectionner (motif ARIA « radio group »).",
+          "name": "DsRadio",
+          "cssParts": [
+            {
+              "description": "Le cercle.",
+              "name": "indicator"
+            },
+            {
+              "description": "Le libellé.",
+              "name": "label"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Libellé.",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "checked",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "select",
+              "description": "Sélectionne ce radio et désélectionne les autres du groupe."
+            },
+            {
+              "kind": "method",
+              "name": "_emitChange"
+            },
+            {
+              "kind": "method",
+              "name": "_group"
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "method",
+              "name": "_updateTabIndex",
+              "description": "Tabulation « itinérante » : seul le radio coché (ou le premier) reçoit le focus par Tab."
+            },
+            {
+              "kind": "method",
+              "name": "_onKey",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--radio-gap); block-size: var(--radio-height); padding-inline: var(--radio-padding-inline); color: var(--radio-text); font-family: var(--radio-font-family); font-size: var(--radio-font-size); font-weight: var(--radio-font-weight); line-height: var(--radio-line-height); white-space: nowrap; cursor: pointer; user-select: none; } :host(:focus-visible) { outline: medium solid var(--radio-focus-ring); } [part=\"indicator\"] { box-sizing: border-box; flex: none; inline-size: var(--radio-indicator-size); block-size: var(--radio-indicator-size); border: var(--radio-indicator-border-width) solid var(--radio-indicator-border); border-radius: var(--shape-corner-full); } :host([état=\"sélectionné\"]) [part=\"indicator\"] { background: var(--radio-indicator-fill-checked); } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsRadio.styles}</style><span part=\"indicator\"></span><span part=\"label\"><slot></slot></span>`"
+            }
+          ],
+          "events": [
+            {
+              "name": "change",
+              "type": {
+                "text": "CustomEvent"
+              },
+              "description": "Quand ce radio devient sélectionné (ou, en mode `toggle`, coché / décoché). `detail: { name, value, checked }`."
+            }
+          ],
+          "attributes": [
+            {
+              "name": "état",
+              "type": {
+                "text": "\"Default\"|\"sélectionné\""
+              },
+              "description": "État Figma. `sélectionné` = coché."
+            },
+            {
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom du groupe.",
+              "name": "name"
+            },
+            {
+              "type": {
+                "text": "string"
+              },
+              "description": "Valeur transmise dans l'événement `change`.",
+              "name": "value"
+            },
+            {
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Option indépendante (case à cocher) : même dessin Figma, mais rôle `checkbox` ; un clic coche ou décoche.",
+              "name": "toggle"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-radio",
+          "customElement": true,
+          "summary": "Bouton radio : un cercle et un libellé."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsRadio",
+          "declaration": {
+            "name": "DsRadio",
+            "module": "src/components/ds-radio/ds-radio.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-radio",
+          "declaration": {
+            "name": "DsRadio",
+            "module": "src/components/ds-radio/ds-radio.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-search-form/ds-search-form.js",
       "declarations": [
         {
@@ -1171,229 +1523,6 @@
           "declaration": {
             "name": "DsRange",
             "module": "src/components/ds-range/ds-range.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-radio/ds-radio.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Choix exclusif (ex. « Aller - retour » / « Aller simple »). Composant Figma : `bouton` (121:3171).\n\nLes `ds-radio` qui partagent le même `name` forment un groupe : en sélectionner un\ndésélectionne les autres. Clavier : Tab entre dans le groupe, flèches pour changer,\nEspace pour sélectionner (motif ARIA « radio group »).",
-          "name": "DsRadio",
-          "cssParts": [
-            {
-              "description": "Le cercle.",
-              "name": "indicator"
-            },
-            {
-              "description": "Le libellé.",
-              "name": "label"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Libellé.",
-              "name": ""
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "checked",
-              "readonly": true
-            },
-            {
-              "kind": "method",
-              "name": "select",
-              "description": "Sélectionne ce radio et désélectionne les autres du groupe."
-            },
-            {
-              "kind": "method",
-              "name": "_emitChange"
-            },
-            {
-              "kind": "method",
-              "name": "_group"
-            },
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "method",
-              "name": "_updateTabIndex",
-              "description": "Tabulation « itinérante » : seul le radio coché (ou le premier) reçoit le focus par Tab."
-            },
-            {
-              "kind": "method",
-              "name": "_onKey",
-              "parameters": [
-                {
-                  "name": "e"
-                }
-              ]
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--radio-gap); block-size: var(--radio-height); padding-inline: var(--radio-padding-inline); color: var(--radio-text); font-family: var(--radio-font-family); font-size: var(--radio-font-size); font-weight: var(--radio-font-weight); line-height: var(--radio-line-height); white-space: nowrap; cursor: pointer; user-select: none; } :host(:focus-visible) { outline: medium solid var(--radio-focus-ring); } [part=\"indicator\"] { box-sizing: border-box; flex: none; inline-size: var(--radio-indicator-size); block-size: var(--radio-indicator-size); border: var(--radio-indicator-border-width) solid var(--radio-indicator-border); border-radius: var(--shape-corner-full); } :host([état=\"sélectionné\"]) [part=\"indicator\"] { background: var(--radio-indicator-fill-checked); } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsRadio.styles}</style><span part=\"indicator\"></span><span part=\"label\"><slot></slot></span>`"
-            }
-          ],
-          "events": [
-            {
-              "name": "change",
-              "type": {
-                "text": "CustomEvent"
-              },
-              "description": "Quand ce radio devient sélectionné (ou, en mode `toggle`, coché / décoché). `detail: { name, value, checked }`."
-            }
-          ],
-          "attributes": [
-            {
-              "name": "état",
-              "type": {
-                "text": "\"Default\"|\"sélectionné\""
-              },
-              "description": "État Figma. `sélectionné` = coché."
-            },
-            {
-              "type": {
-                "text": "string"
-              },
-              "description": "Nom du groupe.",
-              "name": "name"
-            },
-            {
-              "type": {
-                "text": "string"
-              },
-              "description": "Valeur transmise dans l'événement `change`.",
-              "name": "value"
-            },
-            {
-              "type": {
-                "text": "boolean"
-              },
-              "description": "Option indépendante (case à cocher) : même dessin Figma, mais rôle `checkbox` ; un clic coche ou décoche.",
-              "name": "toggle"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-radio",
-          "customElement": true,
-          "summary": "Bouton radio : un cercle et un libellé."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsRadio",
-          "declaration": {
-            "name": "DsRadio",
-            "module": "src/components/ds-radio/ds-radio.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-radio",
-          "declaration": {
-            "name": "DsRadio",
-            "module": "src/components/ds-radio/ds-radio.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-offer/ds-offer.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Ligne d'offre de destination (Agadir, Faro, Barcelone…). Composant Figma : `menu pays` (73:2257).\n\nLe composant Figma n'a ni propriété ni variante. Les colonnes ont des largeurs fixes\npour que les lignes empilées restent alignées.",
-          "name": "DsOffer",
-          "cssParts": [
-            {
-              "description": "La ligne.",
-              "name": "row"
-            },
-            {
-              "description": "La zone photo.",
-              "name": "media"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Photo de la destination (`<img>`), recadrée.",
-              "name": "image"
-            },
-            {
-              "description": "Ville (ex. `<h3>`).",
-              "name": "city"
-            },
-            {
-              "description": "Pays (ex. « (Maroc) »).",
-              "name": "country"
-            },
-            {
-              "description": "Badge (Figma : un `ds-button` « promo »).",
-              "name": "badge"
-            },
-            {
-              "description": "Type de trajet (ex. « Aller-retour »).",
-              "name": "trip"
-            },
-            {
-              "description": "Prix (ex. « À partir de 30 EUR »).",
-              "name": "price"
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: block; } [part=\"row\"] { box-sizing: border-box; display: flex; align-items: center; padding: var(--offer-padding); background: var(--offer-bg); color: var(--offer-text); font-family: var(--offer-font-family); } .place { display: flex; align-items: center; gap: var(--offer-media-gap); } [part=\"media\"] { flex: none; inline-size: var(--offer-media-size); block-size: var(--offer-media-size); border-radius: var(--offer-media-radius); overflow: hidden; } ::slotted(img) { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; } .names { display: flex; flex-direction: column; inline-size: var(--offer-col-place); } ::slotted([slot=\"city\"]) { margin: 0; font-size: var(--offer-city-size); font-weight: var(--offer-city-weight); line-height: var(--offer-city-line-height); } ::slotted([slot=\"country\"]) { margin: 0; font-size: var(--offer-country-size); font-weight: var(--offer-country-weight); line-height: var(--offer-country-line-height); } .badge { flex: none; display: flex; justify-content: center; inline-size: var(--offer-col-badge); } .trip { flex: none; inline-size: var(--offer-col-trip); font-size: var(--offer-trip-size); font-weight: var(--offer-trip-weight); line-height: var(--offer-trip-line-height); } .price { flex: 1; font-size: var(--offer-price-size); font-weight: var(--offer-price-weight); line-height: var(--offer-price-line-height); } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsOffer.styles}</style> <div part=\"row\"> <div class=\"place\"> <div part=\"media\"><slot name=\"image\"></slot></div> <div class=\"names\"><slot name=\"city\"></slot><slot name=\"country\"></slot></div> </div> <div class=\"badge\"><slot name=\"badge\"></slot></div> <div class=\"trip\"><slot name=\"trip\"></slot></div> <div class=\"price\"><slot name=\"price\"></slot></div> </div>`"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-offer",
-          "customElement": true,
-          "summary": "Ligne d'offre : photo, ville, pays, badge, type de trajet et prix."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsOffer",
-          "declaration": {
-            "name": "DsOffer",
-            "module": "src/components/ds-offer/ds-offer.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-offer",
-          "declaration": {
-            "name": "DsOffer",
-            "module": "src/components/ds-offer/ds-offer.js"
           }
         }
       ]

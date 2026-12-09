@@ -1,0 +1,108 @@
+{
+  "booking": {
+    "bg": {
+      "$type": "color",
+      "$value": "{color.background.brand}",
+      "$description": "Figma : fond #0d49c0 en dur (= Bleu/800 = background/brand)"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{shape.corner.medium}",
+      "$description": "Figma : radius/md"
+    },
+    "padding-inline": {
+      "$type": "dimension",
+      "$value": "{space.xl}",
+      "$description": "Figma : 38px en dur ; arrondi à space/32 — voir DECISIONS"
+    },
+    "padding-bottom": {
+      "$type": "dimension",
+      "$value": "{space.xl}",
+      "$description": "Figma : space/32"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.m}",
+      "$description": "Figma : space/16 entre les onglets et le formulaire"
+    },
+    "tabs": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.xl}",
+        "$description": "Figma : space/32 entre les onglets"
+      },
+      "padding-block": {
+        "$type": "dimension",
+        "$value": "{space.m}",
+        "$description": "Figma : space/16"
+      }
+    },
+    "tab": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.xs}",
+        "$description": "Figma : space/8 entre icône et libellé"
+      },
+      "padding-inline": {
+        "$type": "dimension",
+        "$value": "{space.xs}",
+        "$description": "Figma : space/8"
+      },
+      "padding-block": {
+        "$type": "dimension",
+        "$value": "{space.s}",
+        "$description": "Figma : space/12"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{shape.corner.small}",
+        "$description": "Figma : radius/sm sur l'onglet actif"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.brand}",
+        "$description": "Figma : onglet inactif, libellé lié à text/brand et icône #F1C931"
+      },
+      "text-active": {
+        "$type": "color",
+        "$value": "{color.text.inverse}",
+        "$description": "Figma : onglet actif, libellé lié à text/inverse (icône #F4F4F4 en dur)"
+      },
+      "underline": {
+        "$type": "color",
+        "$value": "{color.text.brand}",
+        "$description": "Figma : soulignement #F1C931 en dur"
+      },
+      "underline-width": {
+        "$type": "dimension",
+        "$value": "{border.width.control}",
+        "$description": "Figma : trait de 4px coupé à moitié, 2px visibles"
+      },
+      "focus-ring": {
+        "$type": "color",
+        "$value": "{color.feedback.focus}",
+        "$description": "Absent de Figma : reprend feedback/focus"
+      },
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{text.sub-heading.font-family}",
+        "$description": "Figma : Desktop_SubHeading"
+      },
+      "size": {
+        "$type": "dimension",
+        "$value": "{text.sub-heading.size}",
+        "$description": "Figma : 20px"
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{text.sub-heading.font-weight}",
+        "$description": "Figma : Medium"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{text.sub-heading.line-height}",
+        "$description": "Figma : 28px"
+      }
+    }
+  }
+}
