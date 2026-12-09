@@ -1,0 +1,12 @@
+[build]
+command = "npm run build:site"
+publish = "dist"
+
+[build.environment]
+NODE_VERSION = "22"
+
+# Projet d'étude (rebranding fictif) : ne pas indexer dans les moteurs de recherche.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

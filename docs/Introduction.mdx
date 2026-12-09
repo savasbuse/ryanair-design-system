@@ -4,10 +4,21 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 # RYANAIR : design system
 
-Design system du rebranding de la page ACCUEIL.
+Design system du rebranding de la page ACCUEIL. Projet d'étude : la page reconstruit la maquette Figma `Altitude_DesignSystem`.
 
-- **Tokens** : `tokens/` (primitifs, sémantiques, composants), générés en CSS dans `build/`.
-- **Composants** : `src/components/ds-*`, Web Components natifs.
-- **Identités** : `avant` et `apres`.
+## Où regarder
 
-_Phase 0 : environnement en place. Le contenu arrive aux phases suivantes._
+- **Pages / ACCUEIL** : la page complète, assemblée uniquement avec des composants `ds-*`.
+- **Composants** : 15 Web Components natifs, chacun avec une story par variante, une story « Tous les états » et une page « Docs » qui contient la section **Décisions**.
+- **Documentation / Tokens** : tous les tokens, générés depuis les fichiers (valeur avant, valeur après, description).
+- **Documentation / Stratégie** : positionnement, raison du rebranding et principes (contenu à fournir par le designer).
+
+## Changer d'identité
+
+Le sélecteur **Identité** de la barre d'outils charge `build/avant.css` ou `build/apres.css`. Les composants ne changent pas : seules les valeurs des variables CSS changent.
+
+L'identité `avant` est **indisponible** tant que ses valeurs ne sont pas dans Figma (voir `DECISIONS-MANQUANTES.md`).
+
+## Accessibilité
+
+L'onglet **Accessibility** (addon a11y) audite chaque story. Les violations restantes sont listées et argumentées dans `DECISIONS-MANQUANTES.md`.

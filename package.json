@@ -8,7 +8,8 @@
     "analyze": "cem analyze --globs \"src/components/**/*.js\" --exclude \"src/**/*.stories.js\"",
     "tokens": "node scripts/build-tokens.js",
     "check:tokens": "node scripts/check-tokens.js",
-    "dev": "npm run tokens && vite --port 5173 --strictPort"
+    "dev": "npm run tokens && vite --port 5173 --strictPort",
+    "build:site": "vite build && storybook build -o dist/storybook"
   },
   "keywords": [],
   "author": "",
