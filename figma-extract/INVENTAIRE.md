@@ -105,8 +105,8 @@ Les trois niveaux sont **bien séparés dans l'ensemble**. Voici les exceptions 
 
 | Mode Figma | Identité |
 |---|---|
-| `Mode 1` | `avant` **ou** `apres`, à toi de décider |
-| *(absent)* | l'autre identité : **valeurs à fournir** |
+| `Mode 1` | **`apres`** (validé par le designer le 2026-12-09) |
+| *(absent)* | `avant` : **valeurs à fournir** |
 
 Côté technique, les deux identités auront **les mêmes noms de variables**. Seules les valeurs des primitifs (et éventuellement des sémantiques) changeront, dans `tokens/brands/avant/` et `tokens/brands/apres/`.
 

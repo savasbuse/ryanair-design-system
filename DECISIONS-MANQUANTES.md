@@ -4,9 +4,9 @@ Chaque entrée indique ce qui manque, où, et la question posée au designer.
 
 ## Bloquant pour la Phase 2
 
-1. **Identités `avant` / `apres`** : le fichier Figma n'a qu'un mode (`Mode 1`) par collection.
-   - À quelle identité correspondent les valeurs actuelles de Figma ?
-   - Où sont les valeurs de l'autre identité : un autre fichier, un autre mode à créer dans Figma, une liste à me donner ?
+1. **Identité `avant`** : le fichier Figma n'a qu'un mode (`Mode 1`) par collection.
+   - ✅ Tranché (2026-12-09) : `Mode 1` = `apres`.
+   - ❓ Où sont les valeurs de `avant` : un second mode à créer dans Figma, un autre fichier, une liste à me donner ?
 2. **Principes et stratégie** : `CLAUDE.md` (ligne 12) désigne le lien Figma comme source de la stratégie et des principes, mais le fichier n'en contient aucun (la page `PPT` n'a pas été lue). Où sont-ils rédigés ? Sans eux, toutes les `$description` sémantiques seront « À justifier ».
 
 ## Structure des tokens
