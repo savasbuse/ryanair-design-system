@@ -203,8 +203,7 @@
   --booking-gap: var(--space-m); /** Figma : space/16 entre les onglets et le formulaire */
   --booking-tabs-gap: var(--space-xl); /** Figma : space/32 entre les onglets */
   --booking-tabs-padding-block: var(--space-m); /** Figma : space/16 */
-  --booking-tab-gap: var(--space-s); /** Figma (mise à jour du 10/12/2026) : space/12 entre icône et libellé, onglets « Louer une voiture » et « Réserver un hôtel » (auparavant space/8). */
-  --booking-tab-gap-vol: var(--space-xs); /** Figma : l'onglet « Réserver un vol » reste à space/8 — écart avec les deux autres onglets, voir DECISIONS n° 98. */
+  --booking-tab-gap: var(--space-s); /** Figma (mise à jour du 10/12/2026) : space/12 entre icône et libellé (auparavant space/8). Appliqué aux trois onglets, « Réserver un vol » compris, sur décision du designer (DECISIONS n° 98). */
   --booking-tab-padding-inline: var(--space-xs); /** Figma : space/8 */
   --booking-tab-padding-block: var(--space-s); /** Figma : space/12 */
   --booking-tab-radius: var(--shape-corner-small); /** Figma : radius/sm sur l'onglet actif */

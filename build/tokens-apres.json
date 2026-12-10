@@ -1605,15 +1605,7 @@
     "niveau": "composant",
     "reference": "{space.s}",
     "valeur": "12px",
-    "description": "Figma (mise à jour du 10/12/2026) : space/12 entre icône et libellé, onglets « Louer une voiture » et « Réserver un hôtel » (auparavant space/8)."
-  },
-  {
-    "nom": "--booking-tab-gap-vol",
-    "chemin": "booking.tab.gap-vol",
-    "niveau": "composant",
-    "reference": "{space.xs}",
-    "valeur": "8px",
-    "description": "Figma : l'onglet « Réserver un vol » reste à space/8 — écart avec les deux autres onglets, voir DECISIONS n° 98."
+    "description": "Figma (mise à jour du 10/12/2026) : space/12 entre icône et libellé (auparavant space/8). Appliqué aux trois onglets, « Réserver un vol » compris, sur décision du designer (DECISIONS n° 98)."
   },
   {
     "nom": "--booking-tab-padding-inline",

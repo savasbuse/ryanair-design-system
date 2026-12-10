@@ -7,7 +7,6 @@
   "--booking-tab-focus-ring": "composant",
   "--booking-tab-font-family": "composant",
   "--booking-tab-gap": "composant",
-  "--booking-tab-gap-vol": "composant",
   "--booking-tab-line-height": "composant",
   "--booking-tab-padding-block": "composant",
   "--booking-tab-padding-inline": "composant",

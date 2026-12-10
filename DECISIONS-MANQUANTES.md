@@ -204,7 +204,7 @@ Relu dans Figma : `header` (109:2426), `Component 1` (101:4791), `reservation` (
 - **Drapeau** : réduit (52,7 × 28,2, contre 89,7 × 48), SVG remplacé.
 - **Onglets de réservation** : l'écart entre l'icône et le libellé passe de `space/8` à `space/12`.
 
-98. **Onglets de réservation incohérents** : dans Figma, l'écart passe à `space/12` pour « Louer une voiture » et « Réserver un hôtel », mais reste à `space/8` pour « Réserver un vol ». J'ai reproduit Figma avec deux tokens (`booking.tab.gap` et `booking.tab.gap-vol`). Est-ce voulu, ou faut-il mettre `space/12` partout ? Dans ce cas, il suffira de supprimer `gap-vol`.
+98. ✅ **Onglets de réservation** : Figma mettait `space/12` pour « voiture » et « hôtel », mais `space/8` pour « vol ». **Décision du designer : `space/12` partout.** Le token `booking.tab.gap-vol` a été supprimé. Il faudra aussi corriger l'onglet « vol » dans Figma.
 99. **Logo plus large que sa zone** : le cadre du logo mesure 494px, mais la colonne qui le contient n'en mesure que 340 (avec 32px de marge). Le dessin n'occupe qu'une partie du cadre, ce qui laisse un vide à droite du logo. J'ai gardé le cadre de Figma tel quel. Faut-il le recadrer sur le dessin ?
 100. **Tailles du logo et du drapeau** : ce sont des valeurs en dur dans Figma, portées par les fichiers SVG et non par des tokens (comme auparavant). Faut-il des tokens `size.logo` et `size.flag` ?
 
