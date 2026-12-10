@@ -68,8 +68,8 @@
     "panel": {
       "text": {
         "$type": "color",
-        "$value": "{color.text.inverse}",
-        "$description": "Figma : textes du panneau en blanc en dur (text-white) — contraste très faible sur jaune, voir DECISIONS"
+        "$value": "{color.text.secondary}",
+        "$description": "Figma (mise à jour du 10/12/2026) : textes du panneau liés à text/secondary (auparavant blanc en dur). Corrige la violation A6."
       },
       "padding": {
         "$type": "dimension",

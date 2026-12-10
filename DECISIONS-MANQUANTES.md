@@ -166,7 +166,7 @@ Audit axe-core (moteur de l'addon a11y), règles WCAG 2.1 A et AA, sur les 48 st
 | A3 | `ds-button` tertiary, survol (3 tailles) | `#258eff` sur blanc | 3,28:1 (4,5:1) ; ≈ 3:1 sur le fond de page `#f4f4f4` | `button.tertiary.text-hover` → `action.secondary-hover` (Bleu/500) |
 | A4 | `ds-button` secondary, error (3 tailles) | `#dbdbdb` sur `#e86767` | 2,3:1 (4,5:1) | `button.secondry.text-error` → `feedback.disabled` (Gris/200) sur `action.erro-secondary` (Rouge/300) |
 | A5 | `ds-tile` Variant2 (survol) | `#0e72ff` sur `#f9eb8f` | 3,55:1 (4,5:1) | `tile.text-hover` → `text.hover` (Bleu/600) sur `tile.bg-hover` → `action.primary-hover` (yellow/200) |
-| A6 | `ds-filters` ouvert et `ds-range` : titres, libellés, bornes | blanc sur `#f1c931` | **1,59:1** (4,5:1) | `filters.panel.text` et `range.text` → `text.inverse` sur `filters.bg` → `action.primary` (yellow/400) |
+| ~~A6~~ ✅ **Résolu par Figma le 10/12/2026** (texte passé en `text/secondary`, 4,8:1) | `ds-filters` ouvert et `ds-range` : titres, libellés, bornes | blanc sur `#f1c931` | **1,59:1** (4,5:1) | `filters.panel.text` et `range.text` → `text.inverse` sur `filters.bg` → `action.primary` (yellow/400) |
 | A7 | `ds-footer`, bandeau application : texte et lien | blanc sur `#258eff` | 3,28:1 (4,5:1) | `footer.app.text` → `text.inverse` sur `footer.app.bg` → `background.highlight` (Bleu/500). Le titre (24px gras) passe : 3:1 suffit pour un grand texte. |
 
 Questions :
@@ -194,3 +194,17 @@ Hors règle : les états **désactivés** sont exemptés par les WCAG, mais leur
 95. **Page non adaptée aux petits écrans** : la maquette n'existe qu'en version bureau (1728px). Sur un écran étroit, la page se resserre sans mise en page dédiée. Une maquette mobile est-elle prévue ? (Les styles de texte `mobile/*` existent dans Figma.)
 96. **Identité par l'adresse** : `?identite=apres` (par défaut) ou `?identite=avant`. Sans valeurs `avant`, la page reste en `apres` et l'indique seulement dans la console du navigateur (aucun élément d'interface, comme demandé).
 97. **Accessibilité de la page complète** (identité `apres`, au repos) : une seule violation visible, A7 (texte blanc sur le bandeau bleu clair du pied de page, 3,28:1). Les autres (A1 – A6) apparaissent au survol ou avec les filtres ouverts.
+
+## Mise à jour Figma du 10/12/2026 (en-tête, filtres, réservation)
+
+Relu dans Figma : `header` (109:2426), `Component 1` (101:4791), `reservation` (149:5639). Les valeurs des variables n'ont pas changé.
+
+- **Filtres** : textes du panneau et des curseurs passés de blanc à `text/secondary`, ce qui résout A6.
+- **Logo** : agrandi (cadre de 494 × 44, contre 116 × 14 auparavant), SVG remplacé.
+- **Drapeau** : réduit (52,7 × 28,2, contre 89,7 × 48), SVG remplacé.
+- **Onglets de réservation** : l'écart entre l'icône et le libellé passe de `space/8` à `space/12`.
+
+98. **Onglets de réservation incohérents** : dans Figma, l'écart passe à `space/12` pour « Louer une voiture » et « Réserver un hôtel », mais reste à `space/8` pour « Réserver un vol ». J'ai reproduit Figma avec deux tokens (`booking.tab.gap` et `booking.tab.gap-vol`). Est-ce voulu, ou faut-il mettre `space/12` partout ? Dans ce cas, il suffira de supprimer `gap-vol`.
+99. **Logo plus large que sa zone** : le cadre du logo mesure 494px, mais la colonne qui le contient n'en mesure que 340 (avec 32px de marge). Le dessin n'occupe qu'une partie du cadre, ce qui laisse un vide à droite du logo. J'ai gardé le cadre de Figma tel quel. Faut-il le recadrer sur le dessin ?
+100. **Tailles du logo et du drapeau** : ce sont des valeurs en dur dans Figma, portées par les fichiers SVG et non par des tokens (comme auparavant). Faut-il des tokens `size.logo` et `size.flag` ?
+

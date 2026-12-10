@@ -1603,9 +1603,17 @@
     "nom": "--booking-tab-gap",
     "chemin": "booking.tab.gap",
     "niveau": "composant",
+    "reference": "{space.s}",
+    "valeur": "12px",
+    "description": "Figma (mise à jour du 10/12/2026) : space/12 entre icône et libellé, onglets « Louer une voiture » et « Réserver un hôtel » (auparavant space/8)."
+  },
+  {
+    "nom": "--booking-tab-gap-vol",
+    "chemin": "booking.tab.gap-vol",
+    "niveau": "composant",
     "reference": "{space.xs}",
     "valeur": "8px",
-    "description": "Figma : space/8 entre icône et libellé"
+    "description": "Figma : l'onglet « Réserver un vol » reste à space/8 — écart avec les deux autres onglets, voir DECISIONS n° 98."
   },
   {
     "nom": "--booking-tab-padding-inline",
@@ -2355,9 +2363,9 @@
     "nom": "--filters-panel-text",
     "chemin": "filters.panel.text",
     "niveau": "composant",
-    "reference": "{color.text.inverse}",
-    "valeur": "#ffffff",
-    "description": "Figma : textes du panneau en blanc en dur (text-white) — contraste très faible sur jaune, voir DECISIONS"
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma (mise à jour du 10/12/2026) : textes du panneau liés à text/secondary (auparavant blanc en dur). Corrige la violation A6."
   },
   {
     "nom": "--filters-panel-padding",
@@ -3499,9 +3507,9 @@
     "nom": "--range-text",
     "chemin": "range.text",
     "niveau": "composant",
-    "reference": "{color.text.inverse}",
-    "valeur": "#ffffff",
-    "description": "Figma : libellés en blanc en dur (text-white) — voir DECISIONS"
+    "reference": "{color.text.secondary}",
+    "valeur": "#0d49c0",
+    "description": "Figma (mise à jour du 10/12/2026) : libellés et bornes liés à text/secondary (auparavant blanc en dur). Corrige la violation A6."
   },
   {
     "nom": "--range-font-family",

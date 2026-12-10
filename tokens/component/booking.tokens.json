@@ -40,8 +40,13 @@
     "tab": {
       "gap": {
         "$type": "dimension",
+        "$value": "{space.s}",
+        "$description": "Figma (mise à jour du 10/12/2026) : space/12 entre icône et libellé, onglets « Louer une voiture » et « Réserver un hôtel » (auparavant space/8)."
+      },
+      "gap-vol": {
+        "$type": "dimension",
         "$value": "{space.xs}",
-        "$description": "Figma : space/8 entre icône et libellé"
+        "$description": "Figma : l'onglet « Réserver un vol » reste à space/8 — écart avec les deux autres onglets, voir DECISIONS n° 98."
       },
       "padding-inline": {
         "$type": "dimension",

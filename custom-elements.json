@@ -4,6 +4,135 @@
   "modules": [
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-booking/ds-booking.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Bloc de réservation : onglets Vol / Voiture / Hôtel et formulaire de recherche.\nComposant Figma : `reservation` (149:5639).\n\nLa propriété Figma `reservation` devient l'attribut `reservation`, avec les mêmes valeurs.\nElle reste synchronisée avec le formulaire intérieur : choisir « Aller - retour » dans le\nformulaire passe `reservation` à `vol_a/r`, etc. Motif ARIA « tabs » : flèches gauche / droite,\nDébut / Fin.",
+          "name": "DsBooking",
+          "cssParts": [
+            {
+              "description": "Le bloc bleu.",
+              "name": "booking"
+            },
+            {
+              "description": "La rangée d'onglets.",
+              "name": "tabs"
+            },
+            {
+              "description": "Un onglet.",
+              "name": "tab"
+            },
+            {
+              "description": "La zone du formulaire.",
+              "name": "panel"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "#count",
+              "privacy": "private",
+              "type": {
+                "text": "number"
+              },
+              "static": true,
+              "default": "0"
+            },
+            {
+              "kind": "method",
+              "name": "_choisir",
+              "parameters": [
+                {
+                  "name": "onglet"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_onKey",
+              "parameters": [
+                {
+                  "name": "e"
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"booking\"] { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--booking-gap); padding-inline: var(--booking-padding-inline); padding-block-end: var(--booking-padding-bottom); border-radius: var(--booking-radius); background: var(--booking-bg); } [part=\"tabs\"] { display: flex; gap: var(--booking-tabs-gap); padding-block: var(--booking-tabs-padding-block); } [part=\"tab\"] { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--booking-tab-gap); padding-block: var(--booking-tab-padding-block); padding-inline: var(--booking-tab-padding-inline); border-radius: var(--booking-tab-radius); color: var(--booking-tab-text); font-family: var(--booking-tab-font-family); font-size: var(--booking-tab-size); font-weight: var(--booking-tab-weight); line-height: var(--booking-tab-line-height); white-space: nowrap; cursor: pointer; } [part=\"tab\"][data-onglet=\"vol\"] { gap: var(--booking-tab-gap-vol); } [part=\"tab\"][aria-selected=\"true\"] { color: var(--booking-tab-text-active); /* Soulignement dessiné à l'intérieur de l'onglet : n'ajoute pas de hauteur (72px comme Figma) */ box-shadow: inset 0 calc(-1 * var(--booking-tab-underline-width)) 0 var(--booking-tab-underline); cursor: default; } [part=\"tab\"]:focus-visible { outline: medium solid var(--booking-tab-focus-ring); } .icon, .icon svg { display: block; } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsBooking.styles}</style> <section part=\"booking\"> <div part=\"tabs\" role=\"tablist\" aria-label=\"Type de réservation\"> ${ONGLETS.map( (o) => `<button part=\"tab\" role=\"tab\" type=\"button\" id=\"${uid}-${o.id}\" data-onglet=\"${o.id}\" aria-controls=\"${uid}-panel\"> <span class=\"icon\" aria-hidden=\"true\">${o.icone}</span>${o.libelle}</button>`, ).join('')} </div> <div part=\"panel\" role=\"tabpanel\" id=\"${uid}-panel\"><ds-search-form></ds-search-form></div> </section>`"
+            },
+            {
+              "kind": "field",
+              "name": "_tabs",
+              "type": {
+                "text": "array"
+              },
+              "default": "[...root.querySelectorAll('[role=\"tab\"]')]"
+            },
+            {
+              "kind": "field",
+              "name": "_panel"
+            },
+            {
+              "kind": "field",
+              "name": "_form"
+            }
+          ],
+          "events": [
+            {
+              "description": "Relayé depuis le formulaire. `detail: { réservation, valeurs }`.",
+              "name": "search"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "reservation",
+              "type": {
+                "text": "\"vol_aller_simple\"|\"vol_a/r\"|\"voiture_01\"|\"voiture_02\"|\"hotel\""
+              },
+              "description": "Variante Figma."
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-booking",
+          "customElement": true,
+          "summary": "Onglets de réservation et formulaire de recherche."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsBooking",
+          "declaration": {
+            "name": "DsBooking",
+            "module": "src/components/ds-booking/ds-booking.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-booking",
+          "declaration": {
+            "name": "DsBooking",
+            "module": "src/components/ds-booking/ds-booking.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-button/ds-button.js",
       "declarations": [
         {
@@ -102,135 +231,6 @@
           "declaration": {
             "name": "DsButton",
             "module": "src/components/ds-button/ds-button.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-booking/ds-booking.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Bloc de réservation : onglets Vol / Voiture / Hôtel et formulaire de recherche.\nComposant Figma : `reservation` (149:5639).\n\nLa propriété Figma `reservation` devient l'attribut `reservation`, avec les mêmes valeurs.\nElle reste synchronisée avec le formulaire intérieur : choisir « Aller - retour » dans le\nformulaire passe `reservation` à `vol_a/r`, etc. Motif ARIA « tabs » : flèches gauche / droite,\nDébut / Fin.",
-          "name": "DsBooking",
-          "cssParts": [
-            {
-              "description": "Le bloc bleu.",
-              "name": "booking"
-            },
-            {
-              "description": "La rangée d'onglets.",
-              "name": "tabs"
-            },
-            {
-              "description": "Un onglet.",
-              "name": "tab"
-            },
-            {
-              "description": "La zone du formulaire.",
-              "name": "panel"
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "#count",
-              "privacy": "private",
-              "type": {
-                "text": "number"
-              },
-              "static": true,
-              "default": "0"
-            },
-            {
-              "kind": "method",
-              "name": "_choisir",
-              "parameters": [
-                {
-                  "name": "onglet"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "_onKey",
-              "parameters": [
-                {
-                  "name": "e"
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: block; } [part=\"booking\"] { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--booking-gap); padding-inline: var(--booking-padding-inline); padding-block-end: var(--booking-padding-bottom); border-radius: var(--booking-radius); background: var(--booking-bg); } [part=\"tabs\"] { display: flex; gap: var(--booking-tabs-gap); padding-block: var(--booking-tabs-padding-block); } [part=\"tab\"] { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--booking-tab-gap); padding-block: var(--booking-tab-padding-block); padding-inline: var(--booking-tab-padding-inline); border-radius: var(--booking-tab-radius); color: var(--booking-tab-text); font-family: var(--booking-tab-font-family); font-size: var(--booking-tab-size); font-weight: var(--booking-tab-weight); line-height: var(--booking-tab-line-height); white-space: nowrap; cursor: pointer; } [part=\"tab\"][aria-selected=\"true\"] { color: var(--booking-tab-text-active); /* Soulignement dessiné à l'intérieur de l'onglet : n'ajoute pas de hauteur (72px comme Figma) */ box-shadow: inset 0 calc(-1 * var(--booking-tab-underline-width)) 0 var(--booking-tab-underline); cursor: default; } [part=\"tab\"]:focus-visible { outline: medium solid var(--booking-tab-focus-ring); } .icon, .icon svg { display: block; } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsBooking.styles}</style> <section part=\"booking\"> <div part=\"tabs\" role=\"tablist\" aria-label=\"Type de réservation\"> ${ONGLETS.map( (o) => `<button part=\"tab\" role=\"tab\" type=\"button\" id=\"${uid}-${o.id}\" data-onglet=\"${o.id}\" aria-controls=\"${uid}-panel\"> <span class=\"icon\" aria-hidden=\"true\">${o.icone}</span>${o.libelle}</button>`, ).join('')} </div> <div part=\"panel\" role=\"tabpanel\" id=\"${uid}-panel\"><ds-search-form></ds-search-form></div> </section>`"
-            },
-            {
-              "kind": "field",
-              "name": "_tabs",
-              "type": {
-                "text": "array"
-              },
-              "default": "[...root.querySelectorAll('[role=\"tab\"]')]"
-            },
-            {
-              "kind": "field",
-              "name": "_panel"
-            },
-            {
-              "kind": "field",
-              "name": "_form"
-            }
-          ],
-          "events": [
-            {
-              "description": "Relayé depuis le formulaire. `detail: { réservation, valeurs }`.",
-              "name": "search"
-            }
-          ],
-          "attributes": [
-            {
-              "name": "reservation",
-              "type": {
-                "text": "\"vol_aller_simple\"|\"vol_a/r\"|\"voiture_01\"|\"voiture_02\"|\"hotel\""
-              },
-              "description": "Variante Figma."
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-booking",
-          "customElement": true,
-          "summary": "Onglets de réservation et formulaire de recherche."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsBooking",
-          "declaration": {
-            "name": "DsBooking",
-            "module": "src/components/ds-booking/ds-booking.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-booking",
-          "declaration": {
-            "name": "DsBooking",
-            "module": "src/components/ds-booking/ds-booking.js"
           }
         }
       ]
@@ -723,6 +723,158 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/components/ds-input/ds-input.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Champ de saisie avec libellé intégré (ex. « Départ », « Date de retour »).\nComposant Figma : `espace_à_remplir` (121:3241).\n\nLe champ prend toute la largeur de son conteneur. `taille` (Figma) est reflété en\nattribut : c'est la mise en page (ex. ds-booking) qui donne la largeur correspondante.\nLe champ participe aux formulaires (`<form>`) comme un `<input>` natif.",
+          "name": "DsInput",
+          "cssParts": [
+            {
+              "description": "Le conteneur (fond blanc arrondi).",
+              "name": "field"
+            },
+            {
+              "description": "Le libellé.",
+              "name": "label"
+            },
+            {
+              "description": "L'`<input>` natif.",
+              "name": "input"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "formAssociated",
+              "type": {
+                "text": "boolean"
+              },
+              "static": true,
+              "default": "true"
+            },
+            {
+              "kind": "field",
+              "name": "value"
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { display: block; } [part=\"field\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: var(--input-height); padding-block-start: var(--input-padding-top); padding-inline-start: var(--input-padding-inline-start); border-radius: var(--input-radius); background: var(--input-surface); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); cursor: text; } [part=\"label\"] { color: var(--input-label-inline); white-space: nowrap; } input { all: unset; flex: 1; min-inline-size: 0; color: var(--input-text); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); } input::placeholder { color: var(--input-placeholder); } /* Focus : couleur Figma input/border/focus ; épaisseur non définie dans Figma → valeur par défaut du navigateur */ [part=\"field\"]:focus-within { outline: medium solid var(--input-border-focus); } /* Désactivé : absent des variantes Figma ; fond = variable Figma input/disabled/bg */ :host([disabled]) [part=\"field\"] { background: var(--input-disabled-bg); cursor: default; } `"
+            },
+            {
+              "kind": "field",
+              "name": "_internals"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsInput.styles}</style> <label part=\"field\"> <span part=\"label\"></span> <input part=\"input\" /> </label>`"
+            },
+            {
+              "kind": "field",
+              "name": "_label"
+            },
+            {
+              "kind": "field",
+              "name": "_input"
+            }
+          ],
+          "events": [
+            {
+              "description": "À chaque frappe (natif).",
+              "name": "input"
+            },
+            {
+              "description": "À la validation (natif).",
+              "name": "change"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Libellé affiché dans le champ."
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "string"
+              },
+              "description": "Valeur."
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "string"
+              },
+              "description": "Type de l'input natif (text, date…). Défaut : text."
+            },
+            {
+              "name": "placeholder",
+              "type": {
+                "text": "string"
+              },
+              "description": "Texte indicatif."
+            },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Désactive le champ."
+            },
+            {
+              "name": "name",
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom du champ dans le formulaire."
+            },
+            {
+              "type": {
+                "text": "\"large\"|\"base\"|\"small\"|\"xsmall\""
+              },
+              "description": "Taille Figma (largeur dans la grille de réservation).",
+              "name": "taille"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-input",
+          "customElement": true,
+          "summary": "Champ de saisie : libellé en haut, valeur en dessous."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsInput",
+          "declaration": {
+            "name": "DsInput",
+            "module": "src/components/ds-input/ds-input.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-input",
+          "declaration": {
+            "name": "DsInput",
+            "module": "src/components/ds-input/ds-input.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/components/ds-nav-link/ds-nav-link.js",
       "declarations": [
         {
@@ -801,159 +953,6 @@
           "declaration": {
             "name": "DsNavLink",
             "module": "src/components/ds-nav-link/ds-nav-link.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-nav-menu/ds-nav-menu.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Menu déroulant de l'en-tête (« Suppléments de voyage », « Explorer nos offres »).\nRéunit trois composants Figma :\n- `supplément de voyage` (116:3004), le déclencheur : `click` = Default / Variant2 (survol) / Variant3 (ouvert) ;\n- `Menu suppléments de voyage` (116:3143) et `Menu explorer nos offres` (116:3271), le menu :\n  « Property 1 » = Default (fermé) / Variant2 (ouvert).\n\nMotif ARIA « disclosure » : le bouton porte `aria-expanded` ; Échap ferme le menu et\nrend le focus au bouton ; un clic à l'extérieur le ferme.",
-          "name": "DsNavMenu",
-          "cssParts": [
-            {
-              "description": "Le bouton déclencheur.",
-              "name": "trigger"
-            },
-            {
-              "description": "Le panneau blanc.",
-              "name": "panel"
-            }
-          ],
-          "slots": [
-            {
-              "description": "Contenu du déclencheur à la place du texte (ex. un drapeau pour le choix de langue). Donner alors `accessible-label`.",
-              "name": "label"
-            },
-            {
-              "description": "Les liens du menu (`<ds-nav-link>`).",
-              "name": ""
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "#count",
-              "privacy": "private",
-              "type": {
-                "text": "number"
-              },
-              "static": true,
-              "default": "0"
-            },
-            {
-              "kind": "field",
-              "name": "open",
-              "readonly": true
-            },
-            {
-              "kind": "method",
-              "name": "toggle",
-              "parameters": [
-                {
-                  "name": "force",
-                  "default": "!this.open"
-                }
-              ],
-              "description": "Ouvre, ferme ou inverse l'état du menu."
-            },
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { position: relative; display: inline-block; font-family: var(--nav-menu-font-family); } [part=\"trigger\"] { all: unset; display: inline-flex; align-items: center; gap: var(--nav-menu-trigger-gap); padding: var(--nav-menu-trigger-padding); color: var(--nav-menu-trigger-text); font-size: var(--nav-menu-trigger-size); line-height: var(--nav-menu-trigger-line-height); font-weight: var(--nav-menu-trigger-weight); white-space: nowrap; cursor: pointer; } .chevron, .chevron svg { display: block; } .label { display: flex; } ::slotted([slot=\"label\"]) { display: block; } /* Variant2 du déclencheur = survol : souligné */ :host([click=\"Variant2\"]) .label, [part=\"trigger\"]:hover .label { text-decoration: underline; } /* Variant3 du déclencheur = ouvert : gras, chevron vers le haut */ :host([click=\"Variant3\"]) [part=\"trigger\"] { font-weight: var(--nav-menu-trigger-weight-open); } :host([click=\"Variant3\"]) .label { text-decoration: none; } :host([click=\"Variant3\"]) .chevron { transform: scaleY(-1); } [part=\"trigger\"]:focus-visible { outline: medium solid var(--nav-menu-focus-ring); } [part=\"panel\"] { position: absolute; z-index: 1; inset-inline-start: 0; inset-block-start: calc(100% + var(--nav-menu-panel-offset)); display: flex; flex-direction: column; gap: var(--nav-menu-panel-gap); padding-block: var(--nav-menu-panel-padding-block); padding-inline: var(--nav-menu-panel-padding-inline); border-radius: var(--nav-menu-panel-radius); background: var(--nav-menu-panel-bg); box-sizing: border-box; min-inline-size: 100%; inline-size: max-content; } [part=\"panel\"][hidden] { display: none; } `"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsNavMenu.styles}</style> <button part=\"trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"${id}\"> <span class=\"label\"><slot name=\"label\"><span class=\"text\"></span></slot></span><span class=\"chevron\" aria-hidden=\"true\">${chevron}</span> </button> <div part=\"panel\" id=\"${id}\" hidden><slot></slot></div>`"
-            },
-            {
-              "kind": "field",
-              "name": "_trigger"
-            },
-            {
-              "kind": "field",
-              "name": "_label"
-            },
-            {
-              "kind": "field",
-              "name": "_panel"
-            },
-            {
-              "kind": "field",
-              "name": "_onDocClick"
-            }
-          ],
-          "events": [
-            {
-              "name": "toggle",
-              "type": {
-                "text": "CustomEvent"
-              },
-              "description": "À l'ouverture et à la fermeture. `detail: { open }`."
-            }
-          ],
-          "attributes": [
-            {
-              "name": "label",
-              "type": {
-                "text": "string"
-              },
-              "description": "Texte du déclencheur."
-            },
-            {
-              "name": "accessible-label",
-              "type": {
-                "text": "string"
-              },
-              "description": "Nom du bouton pour les lecteurs d'écran, quand le déclencheur est une image."
-            },
-            {
-              "name": "property-1",
-              "type": {
-                "text": "\"Default\"|\"Variant2\""
-              },
-              "description": "Variante Figma du menu. Variant2 = ouvert."
-            },
-            {
-              "type": {
-                "text": "\"Default\"|\"Variant2\"|\"Variant3\""
-              },
-              "description": "Variante Figma du déclencheur, pour la documentation (Variant2 = survol, Variant3 = ouvert). Calculée automatiquement à l'usage.",
-              "name": "click"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-nav-menu",
-          "customElement": true,
-          "summary": "Bouton qui ouvre une liste de liens."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsNavMenu",
-          "declaration": {
-            "name": "DsNavMenu",
-            "module": "src/components/ds-nav-menu/ds-nav-menu.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-nav-menu",
-          "declaration": {
-            "name": "DsNavMenu",
-            "module": "src/components/ds-nav-menu/ds-nav-menu.js"
           }
         }
       ]
@@ -1177,6 +1176,159 @@
           "declaration": {
             "name": "DsRadio",
             "module": "src/components/ds-radio/ds-radio.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/components/ds-nav-menu/ds-nav-menu.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Menu déroulant de l'en-tête (« Suppléments de voyage », « Explorer nos offres »).\nRéunit trois composants Figma :\n- `supplément de voyage` (116:3004), le déclencheur : `click` = Default / Variant2 (survol) / Variant3 (ouvert) ;\n- `Menu suppléments de voyage` (116:3143) et `Menu explorer nos offres` (116:3271), le menu :\n  « Property 1 » = Default (fermé) / Variant2 (ouvert).\n\nMotif ARIA « disclosure » : le bouton porte `aria-expanded` ; Échap ferme le menu et\nrend le focus au bouton ; un clic à l'extérieur le ferme.",
+          "name": "DsNavMenu",
+          "cssParts": [
+            {
+              "description": "Le bouton déclencheur.",
+              "name": "trigger"
+            },
+            {
+              "description": "Le panneau blanc.",
+              "name": "panel"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Contenu du déclencheur à la place du texte (ex. un drapeau pour le choix de langue). Donner alors `accessible-label`.",
+              "name": "label"
+            },
+            {
+              "description": "Les liens du menu (`<ds-nav-link>`).",
+              "name": ""
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "#count",
+              "privacy": "private",
+              "type": {
+                "text": "number"
+              },
+              "static": true,
+              "default": "0"
+            },
+            {
+              "kind": "field",
+              "name": "open",
+              "readonly": true
+            },
+            {
+              "kind": "method",
+              "name": "toggle",
+              "parameters": [
+                {
+                  "name": "force",
+                  "default": "!this.open"
+                }
+              ],
+              "description": "Ouvre, ferme ou inverse l'état du menu."
+            },
+            {
+              "kind": "method",
+              "name": "_sync"
+            },
+            {
+              "kind": "field",
+              "name": "styles",
+              "static": true,
+              "default": "` :host { position: relative; display: inline-block; font-family: var(--nav-menu-font-family); } [part=\"trigger\"] { all: unset; display: inline-flex; align-items: center; gap: var(--nav-menu-trigger-gap); padding: var(--nav-menu-trigger-padding); color: var(--nav-menu-trigger-text); font-size: var(--nav-menu-trigger-size); line-height: var(--nav-menu-trigger-line-height); font-weight: var(--nav-menu-trigger-weight); white-space: nowrap; cursor: pointer; } .chevron, .chevron svg { display: block; } .label { display: flex; } ::slotted([slot=\"label\"]) { display: block; } /* Variant2 du déclencheur = survol : souligné */ :host([click=\"Variant2\"]) .label, [part=\"trigger\"]:hover .label { text-decoration: underline; } /* Variant3 du déclencheur = ouvert : gras, chevron vers le haut */ :host([click=\"Variant3\"]) [part=\"trigger\"] { font-weight: var(--nav-menu-trigger-weight-open); } :host([click=\"Variant3\"]) .label { text-decoration: none; } :host([click=\"Variant3\"]) .chevron { transform: scaleY(-1); } [part=\"trigger\"]:focus-visible { outline: medium solid var(--nav-menu-focus-ring); } [part=\"panel\"] { position: absolute; z-index: 1; inset-inline-start: 0; inset-block-start: calc(100% + var(--nav-menu-panel-offset)); display: flex; flex-direction: column; gap: var(--nav-menu-panel-gap); padding-block: var(--nav-menu-panel-padding-block); padding-inline: var(--nav-menu-panel-padding-inline); border-radius: var(--nav-menu-panel-radius); background: var(--nav-menu-panel-bg); box-sizing: border-box; min-inline-size: 100%; inline-size: max-content; } [part=\"panel\"][hidden] { display: none; } `"
+            },
+            {
+              "kind": "field",
+              "name": "innerHTML",
+              "default": "`<style>${DsNavMenu.styles}</style> <button part=\"trigger\" type=\"button\" aria-expanded=\"false\" aria-controls=\"${id}\"> <span class=\"label\"><slot name=\"label\"><span class=\"text\"></span></slot></span><span class=\"chevron\" aria-hidden=\"true\">${chevron}</span> </button> <div part=\"panel\" id=\"${id}\" hidden><slot></slot></div>`"
+            },
+            {
+              "kind": "field",
+              "name": "_trigger"
+            },
+            {
+              "kind": "field",
+              "name": "_label"
+            },
+            {
+              "kind": "field",
+              "name": "_panel"
+            },
+            {
+              "kind": "field",
+              "name": "_onDocClick"
+            }
+          ],
+          "events": [
+            {
+              "name": "toggle",
+              "type": {
+                "text": "CustomEvent"
+              },
+              "description": "À l'ouverture et à la fermeture. `detail: { open }`."
+            }
+          ],
+          "attributes": [
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Texte du déclencheur."
+            },
+            {
+              "name": "accessible-label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Nom du bouton pour les lecteurs d'écran, quand le déclencheur est une image."
+            },
+            {
+              "name": "property-1",
+              "type": {
+                "text": "\"Default\"|\"Variant2\""
+              },
+              "description": "Variante Figma du menu. Variant2 = ouvert."
+            },
+            {
+              "type": {
+                "text": "\"Default\"|\"Variant2\"|\"Variant3\""
+              },
+              "description": "Variante Figma du déclencheur, pour la documentation (Variant2 = survol, Variant3 = ouvert). Calculée automatiquement à l'usage.",
+              "name": "click"
+            }
+          ],
+          "superclass": {
+            "name": "HTMLElement"
+          },
+          "tagName": "ds-nav-menu",
+          "customElement": true,
+          "summary": "Bouton qui ouvre une liste de liens."
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "DsNavMenu",
+          "declaration": {
+            "name": "DsNavMenu",
+            "module": "src/components/ds-nav-menu/ds-nav-menu.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "ds-nav-menu",
+          "declaration": {
+            "name": "DsNavMenu",
+            "module": "src/components/ds-nav-menu/ds-nav-menu.js"
           }
         }
       ]
@@ -1639,158 +1791,6 @@
           "declaration": {
             "name": "DsTile",
             "module": "src/components/ds-tile/ds-tile.js"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/components/ds-input/ds-input.js",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "Champ de saisie avec libellé intégré (ex. « Départ », « Date de retour »).\nComposant Figma : `espace_à_remplir` (121:3241).\n\nLe champ prend toute la largeur de son conteneur. `taille` (Figma) est reflété en\nattribut : c'est la mise en page (ex. ds-booking) qui donne la largeur correspondante.\nLe champ participe aux formulaires (`<form>`) comme un `<input>` natif.",
-          "name": "DsInput",
-          "cssParts": [
-            {
-              "description": "Le conteneur (fond blanc arrondi).",
-              "name": "field"
-            },
-            {
-              "description": "Le libellé.",
-              "name": "label"
-            },
-            {
-              "description": "L'`<input>` natif.",
-              "name": "input"
-            }
-          ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "formAssociated",
-              "type": {
-                "text": "boolean"
-              },
-              "static": true,
-              "default": "true"
-            },
-            {
-              "kind": "field",
-              "name": "value"
-            },
-            {
-              "kind": "method",
-              "name": "_sync"
-            },
-            {
-              "kind": "field",
-              "name": "styles",
-              "static": true,
-              "default": "` :host { display: block; } [part=\"field\"] { box-sizing: border-box; display: flex; flex-direction: column; inline-size: 100%; block-size: var(--input-height); padding-block-start: var(--input-padding-top); padding-inline-start: var(--input-padding-inline-start); border-radius: var(--input-radius); background: var(--input-surface); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); cursor: text; } [part=\"label\"] { color: var(--input-label-inline); white-space: nowrap; } input { all: unset; flex: 1; min-inline-size: 0; color: var(--input-text); font-family: var(--input-font-family); font-size: var(--input-font-size); font-weight: var(--input-font-weight); line-height: var(--input-line-height); } input::placeholder { color: var(--input-placeholder); } /* Focus : couleur Figma input/border/focus ; épaisseur non définie dans Figma → valeur par défaut du navigateur */ [part=\"field\"]:focus-within { outline: medium solid var(--input-border-focus); } /* Désactivé : absent des variantes Figma ; fond = variable Figma input/disabled/bg */ :host([disabled]) [part=\"field\"] { background: var(--input-disabled-bg); cursor: default; } `"
-            },
-            {
-              "kind": "field",
-              "name": "_internals"
-            },
-            {
-              "kind": "field",
-              "name": "innerHTML",
-              "default": "`<style>${DsInput.styles}</style> <label part=\"field\"> <span part=\"label\"></span> <input part=\"input\" /> </label>`"
-            },
-            {
-              "kind": "field",
-              "name": "_label"
-            },
-            {
-              "kind": "field",
-              "name": "_input"
-            }
-          ],
-          "events": [
-            {
-              "description": "À chaque frappe (natif).",
-              "name": "input"
-            },
-            {
-              "description": "À la validation (natif).",
-              "name": "change"
-            }
-          ],
-          "attributes": [
-            {
-              "name": "label",
-              "type": {
-                "text": "string"
-              },
-              "description": "Libellé affiché dans le champ."
-            },
-            {
-              "name": "value",
-              "type": {
-                "text": "string"
-              },
-              "description": "Valeur."
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "string"
-              },
-              "description": "Type de l'input natif (text, date…). Défaut : text."
-            },
-            {
-              "name": "placeholder",
-              "type": {
-                "text": "string"
-              },
-              "description": "Texte indicatif."
-            },
-            {
-              "name": "disabled",
-              "type": {
-                "text": "boolean"
-              },
-              "description": "Désactive le champ."
-            },
-            {
-              "name": "name",
-              "type": {
-                "text": "string"
-              },
-              "description": "Nom du champ dans le formulaire."
-            },
-            {
-              "type": {
-                "text": "\"large\"|\"base\"|\"small\"|\"xsmall\""
-              },
-              "description": "Taille Figma (largeur dans la grille de réservation).",
-              "name": "taille"
-            }
-          ],
-          "superclass": {
-            "name": "HTMLElement"
-          },
-          "tagName": "ds-input",
-          "customElement": true,
-          "summary": "Champ de saisie : libellé en haut, valeur en dessous."
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "DsInput",
-          "declaration": {
-            "name": "DsInput",
-            "module": "src/components/ds-input/ds-input.js"
-          }
-        },
-        {
-          "kind": "custom-element-definition",
-          "name": "ds-input",
-          "declaration": {
-            "name": "DsInput",
-            "module": "src/components/ds-input/ds-input.js"
           }
         }
       ]

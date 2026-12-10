@@ -141,6 +141,7 @@ export class DsBooking extends HTMLElement {
       white-space: nowrap;
       cursor: pointer;
     }
+    [part="tab"][data-onglet="vol"] { gap: var(--booking-tab-gap-vol); }
     [part="tab"][aria-selected="true"] {
       color: var(--booking-tab-text-active);
       /* Soulignement dessiné à l'intérieur de l'onglet : n'ajoute pas de hauteur (72px comme Figma) */

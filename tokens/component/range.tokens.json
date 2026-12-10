@@ -2,8 +2,8 @@
   "range": {
     "text": {
       "$type": "color",
-      "$value": "{color.text.inverse}",
-      "$description": "Figma : libellés en blanc en dur (text-white) — voir DECISIONS"
+      "$value": "{color.text.secondary}",
+      "$description": "Figma (mise à jour du 10/12/2026) : libellés et bornes liés à text/secondary (auparavant blanc en dur). Corrige la violation A6."
     },
     "font-family": {
       "$type": "fontFamily",

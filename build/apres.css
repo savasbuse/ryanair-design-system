@@ -203,7 +203,8 @@
   --booking-gap: var(--space-m); /** Figma : space/16 entre les onglets et le formulaire */
   --booking-tabs-gap: var(--space-xl); /** Figma : space/32 entre les onglets */
   --booking-tabs-padding-block: var(--space-m); /** Figma : space/16 */
-  --booking-tab-gap: var(--space-xs); /** Figma : space/8 entre icône et libellé */
+  --booking-tab-gap: var(--space-s); /** Figma (mise à jour du 10/12/2026) : space/12 entre icône et libellé, onglets « Louer une voiture » et « Réserver un hôtel » (auparavant space/8). */
+  --booking-tab-gap-vol: var(--space-xs); /** Figma : l'onglet « Réserver un vol » reste à space/8 — écart avec les deux autres onglets, voir DECISIONS n° 98. */
   --booking-tab-padding-inline: var(--space-xs); /** Figma : space/8 */
   --booking-tab-padding-block: var(--space-s); /** Figma : space/12 */
   --booking-tab-radius: var(--shape-corner-small); /** Figma : radius/sm sur l'onglet actif */
@@ -294,7 +295,7 @@
   --filters-line-height: var(--text-body-line-height-small); /** Figma : 24px */
   --filters-weight: var(--text-body-font-weight-base); /** Figma : Regular */
   --filters-focus-ring: var(--color-feedback-focus); /** Absent de Figma pour ce composant : reprend feedback/focus */
-  --filters-panel-text: var(--color-text-inverse); /** Figma : textes du panneau en blanc en dur (text-white) — contraste très faible sur jaune, voir DECISIONS */
+  --filters-panel-text: var(--color-text-secondary); /** Figma (mise à jour du 10/12/2026) : textes du panneau liés à text/secondary (auparavant blanc en dur). Corrige la violation A6. */
   --filters-panel-padding: var(--space-l); /** Figma : ≈ 28px (positions absolues) ; arrondi à space/24 — voir DECISIONS */
   --filters-panel-gap: var(--space-l); /** Figma : ≈ 25px entre la gamme de prix et les heures ; arrondi à space/24 */
   --filters-panel-title-weight: var(--text-body-font-weight-strong); /** Figma : titres en Desktop_BodySmallStrong (Bold) */
@@ -437,7 +438,7 @@
   --radio-font-size: var(--text-body-size-small); /** Figma : 16px */
   --radio-font-weight: var(--text-body-font-weight-base); /** Figma : Regular */
   --radio-line-height: var(--text-body-line-height-small); /** Figma : 24px (style Desktop_BodySmall) */
-  --range-text: var(--color-text-inverse); /** Figma : libellés en blanc en dur (text-white) — voir DECISIONS */
+  --range-text: var(--color-text-secondary); /** Figma (mise à jour du 10/12/2026) : libellés et bornes liés à text/secondary (auparavant blanc en dur). Corrige la violation A6. */
   --range-font-family: var(--text-body-font-family); /** Figma : Bilo */
   --range-size: var(--text-body-size-small); /** Figma : Desktop_BodySmall 16px */
   --range-line-height: var(--text-body-line-height-small); /** Figma : 24px */
